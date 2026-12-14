@@ -1,0 +1,16 @@
+{
+  "name": "kef-clothing-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KEF CLOTHING — designer limited-edition storefront (static, data snapshot of kef.mn)",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "lint": "node --check src/app.js && node --check scripts/build.mjs && node --check scripts/validate.mjs && node --check scripts/serve.mjs",
+    "typecheck": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
