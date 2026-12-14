@@ -56,7 +56,12 @@ function readCart() {
   try {
     const raw = localStorage.getItem(CART_KEY);
     const parsed = raw ? JSON.parse(raw) : [];
-    return Array.isArray(parsed) ? parsed : [];
+    if (!Array.isArray(parsed)) return [];
+    return parsed.flatMap((item) => {
+      const product = state.products.find(p => p.id === item?.id);
+      if (!product?.stock || !Number.isSafeInteger(item.qty) || item.qty <= 0) return [];
+      return [{ ...item, name: product.name, image: imgOf(product), price: effectivePrice(product) }];
+    });
   } catch {
     return [];
   }
@@ -70,6 +75,10 @@ function writeCart(cart) {
 
 function addToCart(product, options, qty) {
   const cart = readCart();
+  if (cart.filter(item => item.id === product.id).reduce((sum, item) => sum + item.qty, qty) > product.stock) {
+    toast('Үлдэгдлээс олон ширхэг сонгосон байна.');
+    return false;
+  }
   const optionKey = Object.entries(options)
     .map(([k, v]) => `${k}:${v}`)
     .join('|');
@@ -90,6 +99,7 @@ function addToCart(product, options, qty) {
   }
   writeCart(cart);
   toast('Сагсанд нэмэгдлээ');
+  return true;
 }
 
 function cartCount(cart = readCart()) {
@@ -111,6 +121,9 @@ function changeQty(key, delta) {
   const cart = readCart();
   const item = cart.find((entry) => entry.key === key);
   if (!item) return;
+  const stock = state.products.find(p => p.id === item.id).stock;
+  const count = cart.filter(row => row.id === item.id).reduce((sum, row) => sum + row.qty, 0);
+  if (delta > 0 && count >= stock) return toast('Үлдэгдэл хүрэлцэхгүй байна.');
   item.qty += delta;
   const next = item.qty <= 0 ? cart.filter((entry) => entry.key !== key) : cart;
   writeCart(next);
@@ -184,6 +197,7 @@ function openLayer(overlay, panel) {
   overlay.hidden = false;
   requestAnimationFrame(() => overlay.classList.add('open'));
   panel.classList.add('open');
+  panel.scrollTop = 0;
   panel.setAttribute('aria-hidden', 'false');
   document.body.classList.add('no-scroll');
 }
@@ -194,7 +208,7 @@ function closeLayer(overlay, panel) {
   panel.setAttribute('aria-hidden', 'true');
   document.body.classList.remove('no-scroll');
   window.setTimeout(() => {
-    overlay.hidden = true;
+    if (!panel.classList.contains('open')) overlay.hidden = true;
   }, 300);
 }
 
@@ -214,13 +228,14 @@ function bindLayer(overlayId, panelId, closeId) {
 /* ---------------- Product card ---------------- */
 function cardMarkup(product) {
   const hasSale = product.sale_price && product.sale_price < product.price;
-  const second = product.images && product.images[1];
+  const thumbnail = (url) => url.replace(/(?<!_t500)\.jpg$/i, '_t500.jpg');
+  const second = product.images[1];
   return `
     <button class="product-card" type="button" data-id="${product.id}" aria-label="${esc(product.name)}">
       <div class="card-media">
-        ${hasSale ? '<span class="badge sale">Хямдрал</span>' : product.featured ? '<span class="badge">Онцлох</span>' : ''}
-        <img class="img-primary" src="${esc(imgOf(product))}" alt="${esc(product.name)}" loading="lazy" />
-        ${second ? `<img class="img-secondary" src="${esc(second)}" alt="" loading="lazy" />` : ''}
+        ${!product.stock ? '<span class="badge">Дууссан</span>' : hasSale ? '<span class="badge sale">Хямдрал</span>' : ''}
+        <img class="img-primary" src="${esc(thumbnail(imgOf(product)))}" data-original="${esc(imgOf(product))}" alt="${esc(product.name)}" loading="lazy" />
+        ${second ? `<img class="img-secondary" src="${esc(thumbnail(second))}" data-original="${esc(second)}" alt="" loading="lazy" />` : ''}
         <span class="card-quick">Түргэн үзэх</span>
       </div>
       <div class="card-info">
@@ -231,8 +246,14 @@ function cardMarkup(product) {
 }
 
 function renderFeatured() {
-  const featured = state.products.filter((p) => p.featured).slice(0, 8);
-  const list = featured.length >= 4 ? featured : state.products.slice(0, 8);
+  const styles = new Set();
+  const list = state.products.filter((product) => {
+    const style = product.name.split('/')[0].trim();
+    if (!product.featured || !product.stock || styles.has(style)) return false;
+    styles.add(style);
+    return true;
+  }).slice(0, 4);
+  if (!list.length) list.push(...state.products.slice(0, 4));
   $('#featuredGrid').innerHTML = list.map(cardMarkup).join('');
 }
 
@@ -297,6 +318,7 @@ function renderGrid() {
   grid.innerHTML = visible.map(cardMarkup).join('');
   empty.hidden = list.length !== 0;
   resultCount.textContent = `${list.length} бүтээгдэхүүн`;
+  loadMore.hidden = false;
   loadMore.parentElement.hidden = state.shown >= list.length;
 }
 
@@ -346,15 +368,15 @@ function openProduct(product) {
       }
       ${product.short_description ? `<p class="modal-desc">${esc(product.short_description)}</p>` : '<div class="modal-desc"></div>'}
       <div class="modal-add">
-        <div class="qty" id="modalQty">
+        <div class="qty" id="modalQty" ${product.stock ? '' : 'hidden'}>
           <button type="button" data-act="dec" aria-label="Хасах">−</button>
           <span>1</span>
           <button type="button" data-act="inc" aria-label="Нэмэх">+</button>
         </div>
-        <button type="button" class="btn btn-dark" id="addToCartBtn">Сагсанд нэмэх</button>
+        <button type="button" class="btn btn-dark" id="addToCartBtn" ${product.stock ? '' : 'disabled'}>${product.stock ? 'Сагсанд нэмэх' : 'Дууссан'}</button>
       </div>
       <p class="stock-note">${
-        Number(product.stock) > 0 ? `Үлдэгдэл: ${product.stock} ширхэг` : 'Урьдчилан захиалах боломжтой'
+        Number(product.stock) > 0 ? `Үлдэгдэл: ${product.stock} ширхэг` : 'Одоогоор үлдэгдэлгүй'
       }</p>
     </div>`;
 
@@ -388,12 +410,12 @@ function openProduct(product) {
   qtyWrap.addEventListener('click', (event) => {
     const btn = event.target.closest('button');
     if (!btn) return;
-    qty = btn.dataset.act === 'inc' ? qty + 1 : Math.max(1, qty - 1);
+    qty = btn.dataset.act === 'inc' ? Math.min(product.stock, qty + 1) : Math.max(1, qty - 1);
     qtyLabel.textContent = String(qty);
   });
 
   $('#addToCartBtn').addEventListener('click', () => {
-    addToCart(product, selected, qty);
+    if (!addToCart(product, selected, qty)) return;
     productLayer.close();
     cartLayer.open();
   });
@@ -564,7 +586,6 @@ function renderShopMeta() {
     ['#igContact', shop.instagram],
     ['#fbFooter', shop.facebook],
     ['#igFooter', shop.instagram],
-    ['#ytFooter', shop.youtube],
   ];
   links.forEach(([sel, url]) => {
     const el = $(sel);
@@ -629,8 +650,9 @@ function bindCatalog() {
   });
 
   document.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) return;
     const card = event.target.closest('.product-card');
-    if (!card) return;
+    if (!(card instanceof HTMLElement)) return;
     const id = Number(card.dataset.id);
     const product = state.products.find((p) => p.id === id);
     if (product) openProduct(product);
@@ -645,11 +667,19 @@ async function init() {
   state.shop = data.shop;
   state.products = data.products;
   state.categories = data.categories;
+  $('#productCount').textContent = String(state.products.length);
+  $('#categoryCount').textContent = String(state.categories.length);
 
   productLayer = bindLayer('#productOverlay', '#productModal', '#productClose');
   cartLayer = bindLayer('#cartOverlay', '#cartDrawer', '#cartClose');
   checkoutLayer = bindLayer('#checkoutOverlay', '#checkoutModal', '#checkoutClose');
 
+  document.addEventListener('error', (event) => {
+    const image = event.target;
+    if (!(image instanceof HTMLImageElement) || image.src === PLACEHOLDER) return;
+    image.src = image.dataset.original || PLACEHOLDER;
+    delete image.dataset.original;
+  }, true);
   bindNavigation();
   bindCatalog();
   renderShopMeta();
@@ -668,7 +698,7 @@ async function init() {
   $('#year').textContent = String(new Date().getFullYear());
 }
 
-init().catch((error) => {
-  console.error(error);
+init().catch(() => {
+  $('#featuredGrid').textContent = 'Каталог ачаалж чадсангүй. Хуудсаа дахин ачаална уу.';
   toast('Алдаа гарлаа. Хуудсыг дахин ачаална уу.');
 });
