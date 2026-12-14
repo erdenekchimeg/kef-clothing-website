@@ -216,7 +216,10 @@ function bindLayer(overlayId, panelId, closeId) {
   const overlay = $(overlayId);
   const panel = $(panelId);
   const close = $(closeId);
-  const closeFn = () => closeLayer(overlay, panel);
+  const closeFn = () => {
+    closeLayer(overlay, panel);
+    if (panelId === '#checkoutModal') $('#checkoutBody').replaceChildren();
+  };
   overlay.addEventListener('click', closeFn);
   close.addEventListener('click', closeFn);
   document.addEventListener('keydown', (event) => {
@@ -424,6 +427,11 @@ function openProduct(product) {
 }
 
 /* ---------------- Checkout ---------------- */
+function itemLabel(item) {
+  const options = Object.values(item.options || {}).join(' / ');
+  return [item.name, options, '× ' + item.qty].filter(Boolean).join(' · ');
+}
+
 function renderCheckoutForm() {
   const cart = readCart();
   const body = $('#checkoutBody');
@@ -435,14 +443,14 @@ function renderCheckoutForm() {
   const rows = cart
     .map(
       (item) =>
-        `<div class="row"><span>${esc(item.name)} × ${item.qty}</span><span>${money(item.price * item.qty)}</span></div>`
+        `<div class="row"><span>${esc(itemLabel(item))}</span><span>${money(item.price * item.qty)}</span></div>`
     )
     .join('');
   const total = cartTotal(cart);
 
   body.innerHTML = `
     <h2>Захиалга хийх</h2>
-    <p class="lede">Мэдээллээ бөглөсний дараа төлбөрийн заавар харагдана.</p>
+    <p class="lede">Захиалгаа хянаад Messenger-ээр KEF-д илгээнэ үү. Энд төлбөр авахгүй.</p>
     <form id="checkoutForm" novalidate>
       <div class="field" data-field="name">
         <label for="coName">Нэр</label>
@@ -467,91 +475,77 @@ function renderCheckoutForm() {
         ${rows}
         <div class="row total"><span>Нийт</span><span>${money(total)}</span></div>
       </div>
-      <button class="btn btn-dark btn-block" type="submit">Захиалгыг баталгаажуулах</button>
+      <button class="btn btn-dark btn-block" type="submit">Захиалгаа хянах</button>
     </form>`;
 
   const form = $('#checkoutForm');
   form.addEventListener('submit', (event) => {
     event.preventDefault();
     if (!validateCheckout(form)) return;
-    const formData = new FormData(form);
-    showOrderSuccess({
-      name: String(formData.get('name') || '').trim(),
-      phone: String(formData.get('phone') || '').trim(),
-      address: String(formData.get('address') || '').trim(),
-      total,
-      items: cart,
-    });
+    const message = [
+      'KEF CLOTHING — Захиалгын хүсэлт',
+      ...cart.map(item => `#${item.id} ${itemLabel(item)} — ${money(item.price * item.qty)}`),
+      'Барааны дүн: ' + money(total),
+      'Нэр: ' + $('#coName').value.trim(),
+      'Утас: ' + $('#coPhone').value.trim(),
+      'Хаяг: ' + $('#coAddress').value.trim(),
+      $('#coNote').value.trim(),
+      'Үлдэгдэл, хүргэлт болон төлбөрийн дүнг баталгаажуулж өгнө үү.',
+    ].filter(Boolean).join('\n');
+    showOrderRequest(form, message);
   });
 }
 
 function validateCheckout(form) {
-  let ok = true;
   const name = $('#coName');
   const phone = $('#coPhone');
   const address = $('#coAddress');
-
   const setValid = (input, valid) => {
-    const field = input.closest('.field');
-    field.classList.toggle('invalid', !valid);
-    if (!valid) ok = false;
+    input.closest('.field').classList.toggle('invalid', !valid);
+    input.setAttribute('aria-invalid', String(!valid));
   };
 
   setValid(name, name.value.trim().length >= 2);
   setValid(phone, /^\d{8}$/.test(phone.value.replace(/[\s-]/g, '')));
   setValid(address, address.value.trim().length >= 5);
-  return ok;
+  const invalid = form.querySelector('[aria-invalid="true"]');
+  invalid?.focus();
+  return !invalid;
 }
 
-function showOrderSuccess(order) {
-  const shop = state.shop || {};
-  const accountMatch = String(shop.payment_rule || '').match(/MN\d+/);
-  const account = accountMatch ? accountMatch[0] : '';
-  const orderId = 'KEF-' + Date.now().toString().slice(-6);
-
-  $('#checkoutBody').innerHTML = `
-    <div class="checkout-done">
-      <div class="check"><span>✓</span></div>
-      <h2>Захиалга бүртгэгдлээ</h2>
-      <p>Баярлалаа, ${esc(order.name)}. Захиалгын дугаар: <strong>${orderId}</strong></p>
+function showOrderRequest(form, message) {
+  const review = document.createElement('section');
+  review.innerHTML = `
+    <div class="field">
+      <label for="requestText">Захиалгын хүсэлт</label>
+      <textarea id="requestText" rows="10" readonly></textarea>
     </div>
-    <div class="bank-box">
-      <strong>Төлбөрийн мэдээлэл</strong>
-      <p>${esc(shop.payment_rule || 'Захиалгаа баталгаажуулахын тулд төлбөрөө шилжүүлнэ үү.')}</p>
-      ${
-        account
-          ? `<p class="acct">Данс: ${esc(account)}</p><button class="btn btn-dark btn-block" type="button" id="copyAccount">Дансны дугаар хуулах</button>`
-          : ''
-      }
-    </div>
-    <div class="checkout-summary">
-      <div class="row total"><span>Нийт төлөх</span><span>${money(order.total)}</span></div>
-      <div class="row"><span>Хүргэлт</span><span>${money(order.total)}-д ороогүй</span></div>
-      <div class="row"><span>Утас</span><span>${esc(order.phone)}</span></div>
-    </div>
-    <p class="cart-hint">
-      Тэмдэглэл: энэ нь демо хувилбар тул захиалга автоматаар бүртгэгдэхгүй. Баталгаажуулахын тулд
-      бидэнтэй доорх сувгаар холбогдоно уу.
-    </p>
+    <p class="lede">Хүсэлт илгээгдээгүй байна. Текстээ хуулж, KEF-ийн Messenger чатад оруулаад илгээнэ үү. Дэлгүүрээс хариу ирсний дараа төлбөрөө хийнэ үү.</p>
+    <button class="btn btn-dark btn-block" id="copyRequest" type="button">Хүсэлт хуулах</button>
     <div class="checkout-actions">
-      ${shop.facebook ? `<a class="btn btn-dark" href="${esc(shop.facebook)}" target="_blank" rel="noopener">Facebook-ээр баталгаажуулах</a>` : ''}
-      <button class="btn btn-ghost" type="button" id="finishOrder" style="color:var(--ink)">Хаах</button>
+      <a class="btn btn-dark" href="https://m.me/kefclothingofficial" target="_blank" rel="noopener noreferrer">Messenger нээх ↗</a>
+      <button class="btn btn-ghost" type="button" id="editRequest">Засах</button>
     </div>`;
-
-  $('#copyAccount')?.addEventListener('click', async () => {
+  form.hidden = true;
+  form.after(review);
+  const text = $('#requestText');
+  text.value = message;
+  $('#checkoutModal').scrollTop = 0;
+  $('#copyRequest').focus();
+  $('#copyRequest').addEventListener('click', async () => {
     try {
-      await navigator.clipboard.writeText(account);
-      toast('Дансны дугаар хуулагдлаа');
+      await navigator.clipboard.writeText(text.value);
+      toast('Хүсэлт хуулагдлаа. Messenger-т оруулаад илгээнэ үү.');
     } catch {
-      toast('Хуулах боломжгүй: ' + account);
+      text.focus();
+      text.select();
+      toast('Сонгосон текстийг хуулна уу.');
     }
   });
-  $('#finishOrder')?.addEventListener('click', () => {
-    localStorage.removeItem(CART_KEY);
-    renderCart();
-    updateCartCount();
-    checkoutLayer.close();
-    toast('Баярлалаа!');
+  $('#editRequest').addEventListener('click', () => {
+    review.remove();
+    form.hidden = false;
+    $('#coName').focus();
   });
 }
 
@@ -595,7 +589,7 @@ function renderShopMeta() {
   const infoGrid = $('#infoGrid');
   const cards = [
     { title: 'Хүргэлт', text: shop.delivery_rule, icon: '🚚' },
-    { title: 'Төлбөр', text: shop.payment_rule, icon: '💳' },
+    { title: 'Төлбөр', text: 'Үлдэгдэл, захиалгын дүнг KEF-ээс баталгаажуулсны дараа төлбөрийн мэдээллээ авна уу.', icon: '💳' },
     { title: 'Үйлчилгээний нөхцөл', text: shop.terms, icon: '✓' },
   ];
   infoGrid.innerHTML = cards

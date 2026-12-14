@@ -1134,6 +1134,7 @@ p {
   padding: 34px 30px 30px;
 }
 .checkout-body h2 {
+  padding-right: 28px;
   font-size: 1.6rem;
   margin-bottom: 6px;
 }
@@ -1213,50 +1214,9 @@ p {
 .checkout-summary .row span:first-child {
   color: var(--muted);
 }
-.bank-box {
-  background: #efeae0;
-  border: 1px dashed var(--line-strong);
-  border-radius: 2px;
-  padding: 16px 18px;
-  margin: 16px 0;
-  font-size: 0.88rem;
-  line-height: 1.7;
-}
-.bank-box strong {
-  display: block;
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 6px;
-}
-.bank-box .acct {
-  font-family: ui-monospace, "SFMono-Regular", Menlo, monospace;
-  font-size: 0.92rem;
-  letter-spacing: 0.02em;
-}
 .checkout-done {
   text-align: center;
   padding: 18px 0 6px;
-}
-.checkout-done .check {
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  background: var(--ink);
-  color: #fff;
-  display: grid;
-  place-items: center;
-  margin: 0 auto 18px;
-  font-size: 1.5rem;
-}
-.checkout-done h2 {
-  margin-bottom: 10px;
-}
-.checkout-done p {
-  color: var(--muted);
-  font-size: 0.9rem;
-  margin-bottom: 16px;
 }
 .checkout-actions {
   display: flex;
