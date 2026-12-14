@@ -432,6 +432,13 @@ function itemLabel(item) {
   return [item.name, options, '× ' + item.qty].filter(Boolean).join(' · ');
 }
 
+// Published KEF delivery options. Other destinations need a quote from the shop.
+const deliveryOptions = [
+  { title: 'Улаанбаатар хотын бүс', fee: 6000, address: true },
+  { title: 'Дэлгүүрээс авах', fee: 0, address: false },
+  { title: 'Бусад байршил', fee: null, address: true },
+];
+
 function renderCheckoutForm() {
   const cart = readCart();
   const body = $('#checkoutBody');
@@ -462,6 +469,15 @@ function renderCheckoutForm() {
         <input id="coPhone" name="phone" type="tel" autocomplete="tel" placeholder="88001234" />
         <span class="field-error">Зөв утасны дугаар оруулна уу (8 орон).</span>
       </div>
+      <div class="field">
+        <label for="deliveryMethod">Хүлээн авах хэлбэр</label>
+        <select id="deliveryMethod">
+          ${deliveryOptions.map((option, i) =>
+            `<option value="${i}">${option.title} · ${option.fee === null ? 'Үнийг лавлах' : money(option.fee)}</option>`
+          ).join('')}
+        </select>
+        <p id="deliveryHint" class="cart-hint"></p>
+      </div>
       <div class="field" data-field="address">
         <label for="coAddress">Хүргэлтийн хаяг</label>
         <textarea id="coAddress" name="address" placeholder="Дүүрэг, хороо, байр, тоот"></textarea>
@@ -473,22 +489,43 @@ function renderCheckoutForm() {
       </div>
       <div class="checkout-summary">
         ${rows}
-        <div class="row total"><span>Нийт</span><span>${money(total)}</span></div>
+        <div class="row"><span>Хүргэлт</span><span id="deliveryFee"></span></div>
+        <div class="row total" aria-live="polite"><span id="totalTitle"></span><span id="orderTotal"></span></div>
       </div>
       <button class="btn btn-dark btn-block" type="submit">Захиалгаа хянах</button>
     </form>`;
 
   const form = $('#checkoutForm');
+  const method = $('#deliveryMethod');
+  const address = $('#coAddress');
+  const updateDelivery = () => {
+    const option = deliveryOptions[method.selectedIndex];
+    address.disabled = !option.address;
+    address.closest('.field').hidden = !option.address;
+    $('#deliveryHint').textContent = [
+      'Нисэхийн тойргоос Улаанхуаран, Зайсангаас 32-ын тойрог хүртэл.',
+      state.shop.address,
+      'Хүргэлтийн үнэ, хугацааг дэлгүүрээс лавлана уу.',
+    ][method.selectedIndex];
+    $('#deliveryFee').textContent = option.fee === null ? 'Лавлах' : money(option.fee);
+    $('#totalTitle').textContent = option.fee === null ? 'Барааны дүн' : 'Нийт';
+    $('#orderTotal').textContent = money(total + (option.fee ?? 0));
+  };
+  method.addEventListener('change', updateDelivery);
+  updateDelivery();
   form.addEventListener('submit', (event) => {
     event.preventDefault();
     if (!validateCheckout(form)) return;
+    const option = deliveryOptions[method.selectedIndex];
     const message = [
       'KEF CLOTHING — Захиалгын хүсэлт',
       ...cart.map(item => `#${item.id} ${itemLabel(item)} — ${money(item.price * item.qty)}`),
       'Барааны дүн: ' + money(total),
+      option.title + ' · ' + $('#deliveryFee').textContent,
+      option.fee === null ? '' : 'Нийт: ' + $('#orderTotal').textContent,
       'Нэр: ' + $('#coName').value.trim(),
       'Утас: ' + $('#coPhone').value.trim(),
-      'Хаяг: ' + $('#coAddress').value.trim(),
+      option.address ? 'Хаяг: ' + address.value.trim() : '',
       $('#coNote').value.trim(),
       'Үлдэгдэл, хүргэлт болон төлбөрийн дүнг баталгаажуулж өгнө үү.',
     ].filter(Boolean).join('\n');
@@ -507,7 +544,7 @@ function validateCheckout(form) {
 
   setValid(name, name.value.trim().length >= 2);
   setValid(phone, /^\d{8}$/.test(phone.value.replace(/[\s-]/g, '')));
-  setValid(address, address.value.trim().length >= 5);
+  setValid(address, address.disabled || address.value.trim().length >= 5);
   const invalid = form.querySelector('[aria-invalid="true"]');
   invalid?.focus();
   return !invalid;
@@ -588,7 +625,7 @@ function renderShopMeta() {
 
   const infoGrid = $('#infoGrid');
   const cards = [
-    { title: 'Хүргэлт', text: shop.delivery_rule, icon: '🚚' },
+    { title: 'Хүргэлт', text: 'Хотын заасан бүсэд ' + money(deliveryOptions[0].fee) + '. Дэлгүүрээс үнэгүй авна. Хүргэлт 24–72 цагт очно.', icon: '🚚' },
     { title: 'Төлбөр', text: 'Үлдэгдэл, захиалгын дүнг KEF-ээс баталгаажуулсны дараа төлбөрийн мэдээллээ авна уу.', icon: '💳' },
     { title: 'Үйлчилгээний нөхцөл', text: shop.terms, icon: '✓' },
   ];

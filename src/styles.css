@@ -1191,6 +1191,8 @@ p {
 .field.invalid .field-error {
   display: block;
 }
+#deliveryHint { margin: 6px 0 0; }
+.checkout-summary .row span:last-child { white-space: nowrap; }
 .checkout-summary {
   background: var(--surface);
   border: 1px solid var(--line);
