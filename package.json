@@ -1,0 +1,21 @@
+{
+  "name": "kef-clothing-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KEF CLOTHING — designer limited-edition storefront (static, data snapshot of kef.mn)",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "lint": "node --check src/app.js && node --check scripts/build.mjs && node --check scripts/validate.mjs && node --check scripts/serve.mjs && node --check scripts/catalog.mjs && node --check scripts/__tests__/checkout.test.mjs",
+    "typecheck": "tsc --allowJs --checkJs --noEmit --target es2022 --module es2022 src/app.js && node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/__tests__/checkout.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.0",
+    "typescript": "5.7.3"
+  }
+}

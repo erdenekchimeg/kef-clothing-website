@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="mn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KEF CLOTHING — Designer's limited editions</title>
+    <meta
+      name="description"
+      content="KEF CLOTHING — Designer's limited editions. Шинэ коллекц, хязгаарлагдмал загварууд. Хүргэлт болон дэлгүүрээс авах боломжтой."
+    />
+    <meta name="theme-color" content="#0a0a0a" />
+    <link rel="icon" href="images/kef.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="home">
+    <a class="skip-link" href="#products">Бүтээгдэхүүн рүү шилжих</a>
+
+    <div class="announcement">
+      <a href="#info">Хүргэлт 24–72 цагт &nbsp; · &nbsp; Дэлгүүрээс үнэгүй авах боломжтой</a>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <button class="nav-toggle" id="navToggle" aria-label="Цэс нээх" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+
+        <a class="brand" href="#home" aria-label="KEF CLOTHING — Нүүр">
+          <img class="brand-logo" src="images/kef.webp" alt="KEF CLOTHING" />
+        </a>
+
+        <nav class="site-nav" id="siteNav" aria-label="Үндсэн цэс">
+          <a href="#featured">Шинэ загвар</a>
+          <a href="#products">Бүтээгдэхүүн</a>
+          <a href="#about">Бидний тухай</a>
+          <a href="#info">Хүргэлт</a>
+          <a href="#contact">Холбоо барих</a>
+        </nav>
+
+        <a class="header-search" href="#searchInput" aria-label="Бараа хайх">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="7.5" /><path d="m16 16 5 5" />
+          </svg>
+        </a>
+        <button class="cart-button" id="cartButton" aria-label="Сагс нээх">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4.5 7h15L21 21H3L4.5 7Z M9 10V6a3 3 0 0 1 6 0v4" />
+          </svg>
+          <span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-content">
+            <p class="eyebrow">KEF CLOTHING &nbsp; / &nbsp; 2026</p>
+            <h1 lang="en">Winter<br /><em>Collection</em></h1>
+            <p class="hero-sub">Өвлийн улиралд зориулсан цөөн тооны загварууд.</p>
+            <a class="btn btn-dark" href="#products">Коллекц үзэх <span aria-hidden="true">⟶</span></a>
+          </div>
+          <img class="hero-media" src="images/winter.webp" width="611" height="595"
+            alt="KEF-ийн өвлийн коллекцын хөх, хүрэн цамц болон хормой" fetchpriority="high" />
+        </div>
+      </section>
+
+      <section class="section featured" id="featured">
+        <div class="section-head">
+          <div>
+            <h2>Шинэ загварууд</h2>
+          </div>
+          <a class="text-link" href="#products">Бүгдийг үзэх →</a>
+        </div>
+        <div class="product-grid" id="featuredGrid" aria-live="polite">Загваруудыг ачаалж байна…</div>
+      </section>
+
+      <section class="section catalog" id="products">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Коллекц</p>
+            <h2>Бүх бүтээгдэхүүн</h2>
+          </div>
+          <p class="result-count" id="resultCount" aria-live="polite"></p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="chips" id="categoryChips" role="tablist" aria-label="Ангилал"></div>
+          <div class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.6" />
+              <path d="m16.5 16.5 4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+            <input id="searchInput" type="search" placeholder="Бүтээгдэхүүн хайх…" aria-label="Бүтээгдэхүүн хайх" />
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>Хайлтад тохирох бүтээгдэхүүн олдсонгүй.</p>
+
+        <div class="load-more-wrap">
+          <button class="btn btn-dark" hidden id="loadMore">Дараагийнхыг үзэх</button>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="about-grid">
+          <div class="about-media">
+            <img src="https://cdn.zochil.shop/fe3d8abd-4fd9-4193-842c-8980b7752f20_t500.jpg" alt="KEF CLOTHING баярын даашинз" loading="lazy" />
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow">Бидний тухай</p>
+            <h2>Загвар бүр — цөөн тооны урлал</h2>
+            <p>
+              KEF CLOTHING нь чанартай материал, эвтэйхэн загвар, хязгаарлагдмал тооны
+              коллекцоор өөрийн хэв маягийг онцлохыг хүсэгчдэд зориулагдсан.
+            </p>
+            <p>
+              Шинэ загваруудыг Instagram болон Facebook хуудаснаас үзэж, өөрт тохирох хэмжээг биднээс лавлаарай.
+            </p>
+            <ul class="about-stats">
+              <li><strong id="productCount"></strong><span>Загвар</span></li>
+              <li><strong id="categoryCount"></strong><span>Ангилал</span></li>
+              <li><strong>24–72ц</strong><span>Хүргэлт</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section info" id="info">
+        <div class="section-head center">
+          <div>
+            <p class="eyebrow">Үйлчилгээ</p>
+            <h2>Хүргэлт · Төлбөр · Нөхцөл</h2>
+          </div>
+        </div>
+        <div class="info-grid" id="infoGrid"></div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-inner">
+          <div class="contact-copy">
+            <p class="eyebrow">Холбоо барих</p>
+            <h2>Асуулт байна уу?</h2>
+            <p>Бидэнтэй холбогдоод захиалга, хэмжээ, хүргэлтийн талаар лавлаарай.</p>
+            <div class="contact-actions">
+              <a class="btn btn-light" id="fbContact" href="#" target="_blank" rel="noopener">Facebook-ээр холбогдох</a>
+              <a class="btn btn-ghost" id="igContact" href="#" target="_blank" rel="noopener">Instagram</a>
+            </div>
+          </div>
+          <ul class="contact-list">
+            <li><span>Утас</span><a id="contactPhone" href="tel:+97677040055">77040055</a></li>
+            <li><span>И-мэйл</span><a id="contactEmail" href="mailto:onon.gantomor@gmail.com">onon.gantomor@gmail.com</a></li>
+            <li><span>Хаяг</span><p id="contactAddress">Өглөөний гудамжны зүүн үзүүрт</p></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="images/kef.webp" alt="KEF CLOTHING" loading="lazy" />
+          <div>
+            <strong>KEF CLOTHING</strong>
+            <p>Designer's limited editions 🔥</p>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Хөл цэс">
+          <a href="#products">Бүтээгдэхүүн</a>
+          <a href="#about">Бидний тухай</a>
+          <a href="#info">Хүргэлт</a>
+          <a href="#contact">Холбоо барих</a>
+        </nav>
+        <div class="footer-social">
+          <a id="fbFooter" href="#" target="_blank" rel="noopener">Facebook</a>
+          <a id="igFooter" href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://kef.mn/products" target="_blank" rel="noopener">kef.mn</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> KEF CLOTHING. Бүх эрх хуулиар хамгаалагдсан.</span>
+        <span class="footer-note">Загвар · Хүргэлт · Баталгаа</span>
+      </div>
+    </footer>
+
+    <!-- Cart drawer -->
+    <div class="overlay" id="cartOverlay" hidden></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Сагс" aria-hidden="true">
+      <div class="drawer-head">
+        <h2>Таны сагс</h2>
+        <button class="icon-btn" id="cartClose" aria-label="Хаах">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-foot">
+        <div class="cart-total">
+          <span>Нийт</span>
+          <strong id="cartTotal">0₮</strong>
+        </div>
+        <p class="cart-hint">Хүргэлтийн төлбөрийг дараагийн алхамд тооцно.</p>
+        <button class="btn btn-dark btn-block" id="checkoutBtn" disabled>Захиалга хийх</button>
+      </div>
+    </aside>
+
+    <!-- Product modal -->
+    <div class="overlay" id="productOverlay" hidden></div>
+    <div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-hidden="true">
+      <button class="icon-btn modal-close" id="productClose" aria-label="Хаах">✕</button>
+      <div class="product-modal-body" id="productModalBody"></div>
+    </div>
+
+    <!-- Checkout modal -->
+    <div class="overlay" id="checkoutOverlay" hidden></div>
+    <div class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-hidden="true">
+      <button class="icon-btn modal-close" id="checkoutClose" aria-label="Хаах">✕</button>
+      <div class="checkout-body" id="checkoutBody"></div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

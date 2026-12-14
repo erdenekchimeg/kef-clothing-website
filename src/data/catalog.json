@@ -1,0 +1,5005 @@
+{
+  "shop": {
+    "name": "KEF CLOTHING",
+    "logo": "https://cdn.zochil.shop/a497f039-57b7-4b56-8d78-3082521f5c35.jpg",
+    "description": "Designer's limited editions 🔥",
+    "phone": "77040055",
+    "email": "onon.gantomor@gmail.com",
+    "address": "Өглөөний гудамжны зүүн үзүүрт",
+    "facebook": "https://www.facebook.com/kefclothingofficial/?epa=SEARCH_BOX",
+    "instagram": "https://instagram.com/kef.official?igshid=vezaeb4en0oh",
+    "delivery_rule": "Захиалга хийгдснээс хойш 24-72 цагийн хооронд хүргэгдэнэ. Зээлийн апп ашиглан худалдан авалт хийх гэж буй бол хүргэлтийн төлбөр тусд нь дансруу хийнэ үү.",
+    "terms": "Захиалга нь баталгаажаагүй тохиолдолд хүргэлтийн захиалганд орохгүй.\nБуцаалт болон солих нь худалдан авалт хийсэн цагаас хойш болон хүргэлт очсон цагаас хойш 24 цагийн дотор дэлгүүр дээр хүрэлцэн ирж хийгдэнэ. "
+  },
+  "categories": [
+    {
+      "id": 355445,
+      "name": "New year dress",
+      "image": "https://cdn.zochil.shop/fe3d8abd-4fd9-4193-842c-8980b7752f20_t500.jpg",
+      "is_featured": true
+    },
+    {
+      "id": 333790,
+      "name": "Урьдчилсан захиалга",
+      "image": "https://cdn.zochil.shop/890d43cb-5f3c-4848-9bed-27bd88a18976_t500.jpg",
+      "is_featured": true
+    },
+    {
+      "id": 331014,
+      "name": "Outlet",
+      "image": "https://cdn.zochil.shop/bd06492d-29ca-4a6d-8011-f6639a538eda_t500.jpg",
+      "is_featured": true
+    },
+    {
+      "id": 330596,
+      "name": "Pants",
+      "image": null,
+      "is_featured": false
+    },
+    {
+      "id": 277341,
+      "name": "Sweatshirt",
+      "image": null,
+      "is_featured": false
+    },
+    {
+      "id": 12879,
+      "name": "Gift Box",
+      "image": null,
+      "is_featured": false
+    },
+    {
+      "id": 207378,
+      "name": "BASICS by Kef",
+      "image": "https://cdn.zochil.shop/e2407519-6780-47cc-98c0-838e50e2ec76_t500.jpg",
+      "is_featured": true
+    },
+    {
+      "id": 182509,
+      "name": "Shirt",
+      "image": null,
+      "is_featured": false
+    },
+    {
+      "id": 94733,
+      "name": "Skirt",
+      "image": null,
+      "is_featured": false
+    },
+    {
+      "id": 124163,
+      "name": "Bomber & Jacket",
+      "image": null,
+      "is_featured": false
+    },
+    {
+      "id": 3187,
+      "name": "Gift Card",
+      "image": null,
+      "is_featured": false
+    },
+    {
+      "id": 3185,
+      "name": "Top",
+      "image": null,
+      "is_featured": false
+    },
+    {
+      "id": 3183,
+      "name": "Dress",
+      "image": "https://cdn.zochil.shop/75fca454-ab17-4bbd-a916-52bbb11a30bc_t500.jpg",
+      "is_featured": false
+    },
+    {
+      "id": 3179,
+      "name": "Bodysuit",
+      "image": null,
+      "is_featured": false
+    }
+  ],
+  "products": [
+    {
+      "id": 1015051,
+      "name": "Oversized Plaid shirt /хөх/",
+      "price": 105000,
+      "sale_price": null,
+      "stock": 32,
+      "image": "https://cdn.zochil.shop/e9415c1a-afe0-4148-944f-89efca49f8d3.jpg",
+      "images": [
+        "https://cdn.zochil.shop/e9415c1a-afe0-4148-944f-89efca49f8d3.jpg",
+        "https://cdn.zochil.shop/8c2ec995-d85b-4e16-bf3a-a574549086ec.jpg",
+        "https://cdn.zochil.shop/42f31c73-5199-4428-ac28-5160470358af.jpg",
+        "https://cdn.zochil.shop/fcbea373-fa21-4764-b64b-6a03254c1d70.jpg",
+        "https://cdn.zochil.shop/775bbd62-0a7d-41e2-a378-8bd7a72e982b.jpg"
+      ],
+      "short_description": "Oversized plaid shirt\nНэг цамц - Сул болон бариу гэсэн 2 өөр хэв маягаар өмсөх давуу талтай.\n\nБүсэлхийн тохируулгатайгаар хүссэн хэв маягаа бүрдүүлэх боломжтой.\n\nСул буюу oversized өмсгөлтэй \n\n- Материал: Хөвөн даавуун, даавуун холимог\nModel •M 173:56 M size өмссөн\n           •L 155:74 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        182509
+      ],
+      "featured": true
+    },
+    {
+      "id": 1015050,
+      "name": "Oversized Plaid shirt",
+      "price": 105000,
+      "sale_price": null,
+      "stock": 34,
+      "image": "https://cdn.zochil.shop/bafdcf9d-a5c0-4829-8b70-f9f3474e3e3d.jpg",
+      "images": [
+        "https://cdn.zochil.shop/bafdcf9d-a5c0-4829-8b70-f9f3474e3e3d.jpg",
+        "https://cdn.zochil.shop/2291e8d1-8fe8-4521-9805-e7bbf037ec5b.jpg",
+        "https://cdn.zochil.shop/2900b1b2-57b7-4d74-9559-3ced0eb05eee.jpg",
+        "https://cdn.zochil.shop/ccdf558d-7ae7-4dbc-b766-c0b9db6ebb50.jpg",
+        "https://cdn.zochil.shop/525bdfaf-47fa-45eb-b8c8-90169f167932.jpg",
+        "https://cdn.zochil.shop/d6a6a5e4-978d-477c-9b14-1b3c03cf0bfe.jpg"
+      ],
+      "short_description": "Oversized plaid shirt\nНэг цамц - Сул болон бариу гэсэн 2 өөр хэв маягаар өмсөх давуу талтай.\n\nБүсэлхийн тохируулгатайгаар хүссэн хэв маягаа бүрдүүлэх боломжтой.\n\nСул буюу oversized өмсгөлтэй \n\n- Материал: Хөвөн даавуун, даавуун холимог\nModel •M 173:56 M size өмссөн\n           •L 155:74 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            " XS",
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        182509
+      ],
+      "featured": true
+    },
+    {
+      "id": 1015048,
+      "name": "Oversized Plaid shirt",
+      "price": 105000,
+      "sale_price": null,
+      "stock": 34,
+      "image": "https://cdn.zochil.shop/7fc7ffcc-81a3-4929-a0c7-cf1982587581.jpg",
+      "images": [
+        "https://cdn.zochil.shop/7fc7ffcc-81a3-4929-a0c7-cf1982587581.jpg",
+        "https://cdn.zochil.shop/343fddf6-835a-48d1-9a2b-71bc33176096.jpg",
+        "https://cdn.zochil.shop/eba9efeb-748d-4958-8dfd-5810bbe69030.jpg",
+        "https://cdn.zochil.shop/450753f9-faa7-4a8f-ace7-05625dc96665.jpg",
+        "https://cdn.zochil.shop/16c9fcc8-9a00-418e-8268-cbfadc234c55.jpg"
+      ],
+      "short_description": "Oversized plaid shirt\nНэг цамц - Сул болон бариу гэсэн 2 өөр хэв маягаар өмсөх давуу талтай.\n\nБүсэлхийн тохируулгатайгаар хүссэн хэв маягаа бүрдүүлэх боломжтой.\n\nСул буюу oversized өмсгөлтэй \n\n- Материал: Хөвөн даавуун, даавуун холимог\nModel •M 173:56 M size өмссөн\n           •L 155:74 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        182509,
+        207378
+      ],
+      "featured": true
+    },
+    {
+      "id": 1015047,
+      "name": "Oversized Plaid shirt  /саарал/",
+      "price": 105000,
+      "sale_price": null,
+      "stock": 27,
+      "image": "https://cdn.zochil.shop/35d5bd69-8048-4fac-9577-0ae151dcc203.jpg",
+      "images": [
+        "https://cdn.zochil.shop/35d5bd69-8048-4fac-9577-0ae151dcc203.jpg",
+        "https://cdn.zochil.shop/3fac51f2-72fe-476f-8502-3da25ebce13c.jpg",
+        "https://cdn.zochil.shop/8b0987bb-cf83-4a14-8fac-f14f7920d78d.jpg",
+        "https://cdn.zochil.shop/4bc5e10b-4c97-4129-9490-7be84a47fb1c.jpg",
+        "https://cdn.zochil.shop/374cced1-51e8-400b-a377-2c75a65d4bf0.jpg"
+      ],
+      "short_description": "Oversized plaid shirt\nНэг цамц - Сул болон бариу гэсэн 2 өөр хэв маягаар өмсөх давуу талтай.\n\nБүсэлхийн тохируулгатайгаар хүссэн хэв маягаа бүрдүүлэх боломжтой.\n\nСул буюу oversized өмсгөлтэй \n\n- Материал: Хөвөн даавуун, даавуун холимог\nModel •M 173:56 M size өмссөн\n           •L 155:74 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        182509
+      ],
+      "featured": true
+    },
+    {
+      "id": 1013839,
+      "name": "V neck sweater",
+      "price": 95000,
+      "sale_price": null,
+      "stock": 19,
+      "image": "https://cdn.zochil.shop/89aa7703-2d79-410e-ab77-fe2cfe2b0555.jpg",
+      "images": [
+        "https://cdn.zochil.shop/89aa7703-2d79-410e-ab77-fe2cfe2b0555.jpg",
+        "https://cdn.zochil.shop/205d065c-1a93-47df-b5c7-816a1e467da4.jpg",
+        "https://cdn.zochil.shop/d6ea8a95-b973-4e90-90ee-ac5262fa31d0.jpg",
+        "https://cdn.zochil.shop/3a61d11f-54f5-457f-9b1c-d0b28c7f055d.jpg"
+      ],
+      "short_description": "•Дотуураа юу ч давхарлаж өмссөн биед хамгийн зөөлөн, тухтай мэдрэмж төрүүлэх хөвөн даавуун материалтай . \n•Сорочик болон бусад хувцастай загварлан өмсөх боломжтой .\n•Өвлийн улиралд дулаахан атлаа загварлаг харагдах нууц бол зөв layering ✨\nModel •M 173:56 M size өмссөн\n           •L 155:74 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378
+      ],
+      "featured": true
+    },
+    {
+      "id": 1013837,
+      "name": "V neck sweater",
+      "price": 95000,
+      "sale_price": null,
+      "stock": 14,
+      "image": "https://cdn.zochil.shop/eedc5daf-5cc2-48c4-8320-37745a0b80fe.jpg",
+      "images": [
+        "https://cdn.zochil.shop/eedc5daf-5cc2-48c4-8320-37745a0b80fe.jpg",
+        "https://cdn.zochil.shop/3f901027-60fa-48f6-bbf1-7a86899b820f.jpg",
+        "https://cdn.zochil.shop/ba4526b5-7993-4574-81ce-4a71589ec3f5.jpg",
+        "https://cdn.zochil.shop/b3c6e7bb-1383-41fe-aef0-ce8ce626fd81.jpg"
+      ],
+      "short_description": "•Дотуураа юу ч давхарлаж өмссөн биед хамгийн зөөлөн, тухтай мэдрэмж төрүүлэх хөвөн даавуун материалтай . \n•Сорочик болон бусад хувцастай загварлан өмсөх боломжтой .\n•Өвлийн улиралд дулаахан атлаа загварлаг харагдах нууц бол зөв layering ✨\nModel •M 173:56 M size өмссөн\n           •L 155:74 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378
+      ],
+      "featured": true
+    },
+    {
+      "id": 1013836,
+      "name": "V neck sweater",
+      "price": 95000,
+      "sale_price": null,
+      "stock": 16,
+      "image": "https://cdn.zochil.shop/b08e9a3a-7016-4ec9-bb6d-fd4aba5f6ea5.jpg",
+      "images": [
+        "https://cdn.zochil.shop/b08e9a3a-7016-4ec9-bb6d-fd4aba5f6ea5.jpg",
+        "https://cdn.zochil.shop/e89d63a4-34ff-4902-9541-582614cee67c.jpg",
+        "https://cdn.zochil.shop/b6208a0e-1e65-4414-bbcc-928896e63033.jpg",
+        "https://cdn.zochil.shop/0e038e2c-ec2e-41e7-a74b-0e2f4efc5dc5.jpg"
+      ],
+      "short_description": "•Дотуураа юу ч давхарлаж өмссөн биед хамгийн зөөлөн, тухтай мэдрэмж төрүүлэх хөвөн даавуун материалтай . \n•Сорочик болон бусад хувцастай загварлан өмсөх боломжтой .\n•Өвлийн улиралд дулаахан атлаа загварлаг харагдах нууц бол зөв layering ✨\nModel •M 173:56 M size өмссөн\n           •L 155:74 M size өмссөн",
+      "options": [
+        {
+          "title": "Size ",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        182509
+      ],
+      "featured": true
+    },
+    {
+      "id": 1013051,
+      "name": "Vintage warm midi skirt /хөх/",
+      "price": 75000,
+      "sale_price": 67500,
+      "stock": 36,
+      "image": "https://cdn.zochil.shop/6cfbc384-5e4c-4192-a4fe-3d358f8d6922.jpg",
+      "images": [
+        "https://cdn.zochil.shop/6cfbc384-5e4c-4192-a4fe-3d358f8d6922.jpg",
+        "https://cdn.zochil.shop/f5d68a73-7d0d-4763-a449-0989c7f5c0ba.jpg",
+        "https://cdn.zochil.shop/a0af1e73-a93a-429d-a491-614d8be4874d.jpg",
+        "https://cdn.zochil.shop/2ac42c4e-3497-4e3f-b00b-7ea13e049339.jpg",
+        "https://cdn.zochil.shop/d5fdf677-a6ba-49ae-bfcd-edb4c1293b8c.jpg"
+      ],
+      "short_description": "•Сонгодог хээ, орчин үеийн загварын төгс хослол.\n•Өдөр тутмын хувцаслалтад өвөрмөц өнгө төрх нэмэх бөгөөд ямар ч төрлийн загварт өөрийн онцлог, донжийг илтгэнэ.\n•Классик атлаа содон мэдрэмжийг нэг дор.\n-Өмсгөл:\nЗузаан тирко ,ноосон өмд дээр өмсөнө гэж тооцоод тухтай амсгөлтэй хийгдсэн.\nМатериал :Хөвөн даавуун , давуун 2н холимог \nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        94733,
+        333790
+      ],
+      "featured": true
+    },
+    {
+      "id": 1013047,
+      "name": "Vintage warm midi skirt /бор/",
+      "price": 75000,
+      "sale_price": 67500,
+      "stock": 43,
+      "image": "https://cdn.zochil.shop/748dab61-7544-483a-8f06-9e71bb40c035.jpg",
+      "images": [
+        "https://cdn.zochil.shop/748dab61-7544-483a-8f06-9e71bb40c035.jpg",
+        "https://cdn.zochil.shop/9fbdb92e-9053-4813-bc1e-5fcd42ed495f.jpg",
+        "https://cdn.zochil.shop/4d71e754-d5a7-4294-a338-19cd178f7911.jpg",
+        "https://cdn.zochil.shop/e3f5013f-8162-4ac8-b0bd-d2b1197649b6.jpg",
+        "https://cdn.zochil.shop/530c5596-93ff-4596-ad53-a26d56d7e422.jpg"
+      ],
+      "short_description": "•Сонгодог хээ, орчин үеийн загварын төгс хослол.\n•Өдөр тутмын хувцаслалтад өвөрмөц өнгө төрх нэмэх бөгөөд ямар ч төрлийн загварт өөрийн онцлог, донжийг илтгэнэ.\n•Классик атлаа содон мэдрэмжийг нэг дор.\n-Өмсгөл:\nЗузаан тирко ,ноосон өмд дээр өмсөнө гэж тооцоод тухтай амсгөлтэй хийгдсэн.\nМатериал :Хөвөн даавуун , давуун 2н холимог \nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        333790
+      ],
+      "featured": true
+    },
+    {
+      "id": 1013046,
+      "name": "Vintage warm midi skirt /хүрэн/",
+      "price": 75000,
+      "sale_price": 67500,
+      "stock": 44,
+      "image": "https://cdn.zochil.shop/11d2d8df-1eef-484e-86b9-408852260a50.jpg",
+      "images": [
+        "https://cdn.zochil.shop/11d2d8df-1eef-484e-86b9-408852260a50.jpg",
+        "https://cdn.zochil.shop/dfc6c1b4-fb24-4d0e-a6e3-c164a6b5ca32.jpg",
+        "https://cdn.zochil.shop/3583ae02-5484-4c4c-96ef-44798afdf231.jpg",
+        "https://cdn.zochil.shop/a0f09bcc-6da0-419a-90c7-e697b5a22c75.jpg",
+        "https://cdn.zochil.shop/8715bc88-f7e6-4747-84f5-83fb00adde8a.jpg"
+      ],
+      "short_description": "•Сонгодог хээ, орчин үеийн загварын төгс хослол.\n•Өдөр тутмын хувцаслалтад өвөрмөц өнгө төрх нэмэх бөгөөд ямар ч төрлийн загварт өөрийн онцлог, донжийг илтгэнэ.\n•Классик атлаа содон мэдрэмжийг нэг дор.\n-Өмсгөл:\nЗузаан тирко ,ноосон өмд дээр өмсөнө гэж тооцоод тухтай амсгөлтэй хийгдсэн.\nМатериал :Хөвөн даавуун , давуун 2н холимог \nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733,
+        207378,
+        333790
+      ],
+      "featured": true
+    },
+    {
+      "id": 1013043,
+      "name": "Vintage warm midi skirt /хар/",
+      "price": 75000,
+      "sale_price": 67500,
+      "stock": 42,
+      "image": "https://cdn.zochil.shop/55ab32b8-d762-42ca-830a-0e08d6996c01.jpg",
+      "images": [
+        "https://cdn.zochil.shop/55ab32b8-d762-42ca-830a-0e08d6996c01.jpg",
+        "https://cdn.zochil.shop/6a135643-20be-4aac-87a2-cd812441510d.jpg",
+        "https://cdn.zochil.shop/ddde7ff7-61ba-49e2-9e7f-2a5b25cd609d.jpg",
+        "https://cdn.zochil.shop/891cb314-27c8-48f2-840d-d0789c77363e.jpg",
+        "https://cdn.zochil.shop/39ae90cc-2c18-4f3a-864d-22030693762e.jpg"
+      ],
+      "short_description": "•Сонгодог хээ, орчин үеийн загварын төгс хослол.\n•Өдөр тутмын хувцаслалтад өвөрмөц өнгө төрх нэмэх бөгөөд ямар ч төрлийн загварт өөрийн онцлог, донжийг илтгэнэ.\n•Классик атлаа содон мэдрэмжийг нэг дор.\n-Өмсгөл:\nЗузаан тирко ,ноосон өмд дээр өмсөнө гэж тооцоод тухтай амсгөлтэй хийгдсэн.\nМатериал :Хөвөн даавуун , давуун 2н холимог \nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            " XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        333790
+      ],
+      "featured": true
+    },
+    {
+      "id": 1010843,
+      "name": "Turtleneck long sleeve top",
+      "price": 65000,
+      "sale_price": null,
+      "stock": 12,
+      "image": "https://cdn.zochil.shop/4988784e-3bfb-4813-8209-accb97ec4299.jpg",
+      "images": [
+        "https://cdn.zochil.shop/4988784e-3bfb-4813-8209-accb97ec4299.jpg",
+        "https://cdn.zochil.shop/8bc50d5a-13fc-4da0-a65a-b666e3089858.jpg",
+        "https://cdn.zochil.shop/3257ae58-287c-48b6-b338-ee7e78b86545.jpg",
+        "https://cdn.zochil.shop/845d3fe6-c520-4cca-a8ee-05fdc91f6c47.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1010830,
+      "name": "Turtleneck long sleeve top",
+      "price": 65000,
+      "sale_price": null,
+      "stock": 11,
+      "image": "https://cdn.zochil.shop/84a1383d-a8ef-4c8b-bda7-72c994d408c0.jpg",
+      "images": [
+        "https://cdn.zochil.shop/84a1383d-a8ef-4c8b-bda7-72c994d408c0.jpg",
+        "https://cdn.zochil.shop/5bc53c0e-30e7-442b-8f46-c3c041ee058c.jpg",
+        "https://cdn.zochil.shop/2047518a-c19b-40ca-b5d9-a97d98190cff.jpg",
+        "https://cdn.zochil.shop/14ba269f-8bfb-4deb-a2c8-ac3e1914a786.jpg",
+        "https://cdn.zochil.shop/ab592e25-1834-45e3-b67a-49645876df8a.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1010829,
+      "name": "Turtleneck long sleeve top",
+      "price": 65000,
+      "sale_price": null,
+      "stock": 17,
+      "image": "https://cdn.zochil.shop/460db577-b338-4dab-8413-0e9ffb00ccd7.jpg",
+      "images": [
+        "https://cdn.zochil.shop/460db577-b338-4dab-8413-0e9ffb00ccd7.jpg",
+        "https://cdn.zochil.shop/d49706ed-24ce-4f1b-94a2-8926ad1d96df.jpg",
+        "https://cdn.zochil.shop/afdc3b5e-7b53-4697-a292-ed53de179ace.jpg",
+        "https://cdn.zochil.shop/7cadbe4d-483e-49a9-8db3-7f5b829cf534.jpg",
+        "https://cdn.zochil.shop/ded6a809-46be-4a4b-8f51-2608b8f6b23c.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1010824,
+      "name": "Turtleneck midi top",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 14,
+      "image": "https://cdn.zochil.shop/5c668a51-baf9-4f00-b63f-24ae27845f53.jpg",
+      "images": [
+        "https://cdn.zochil.shop/5c668a51-baf9-4f00-b63f-24ae27845f53.jpg",
+        "https://cdn.zochil.shop/ec9706f4-ad45-4e0b-b9e2-31cb037b0b0f.jpg",
+        "https://cdn.zochil.shop/473ce2b2-d29a-4ef7-9274-3bcff11d4895.jpg",
+        "https://cdn.zochil.shop/1de812f9-2c7e-40f9-8d57-4afc7c5eedb6.jpg",
+        "https://cdn.zochil.shop/97a4c82b-a472-45c5-b019-f44ce5600ae3.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1010822,
+      "name": "Turtleneck midi top",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 13,
+      "image": "https://cdn.zochil.shop/146021e3-635e-4781-a5c0-92b8226131ae.jpg",
+      "images": [
+        "https://cdn.zochil.shop/146021e3-635e-4781-a5c0-92b8226131ae.jpg",
+        "https://cdn.zochil.shop/dd5de06e-9620-43d2-8843-2ba952e08ffd.jpg",
+        "https://cdn.zochil.shop/bd2c2e30-6528-4edf-ab32-44a12e5b183f.jpg",
+        "https://cdn.zochil.shop/13ac559d-8b22-43b0-ad76-dacbd3773c60.jpg",
+        "https://cdn.zochil.shop/17cf46b9-b55c-4a81-820f-8eb4265f7ad8.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1010690,
+      "name": "Turtleneck midi top",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 18,
+      "image": "https://cdn.zochil.shop/85fdbe9d-8763-4458-895f-f1ee14dbed2b.jpg",
+      "images": [
+        "https://cdn.zochil.shop/85fdbe9d-8763-4458-895f-f1ee14dbed2b.jpg",
+        "https://cdn.zochil.shop/f29b6768-05e7-42ad-aa56-635c3ece7ac5.jpg",
+        "https://cdn.zochil.shop/d654fa51-470f-4dbc-9b50-a20df43e3a38.jpg",
+        "https://cdn.zochil.shop/39267d22-5b35-463c-a79f-15c470483102.jpg",
+        "https://cdn.zochil.shop/79176c6f-3c69-417b-b048-d56b4314a1a4.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size ",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1010689,
+      "name": "Turtleneck Elle top",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 19,
+      "image": "https://cdn.zochil.shop/77443d94-2dbf-4a3b-a0a0-b3927b988faa.jpg",
+      "images": [
+        "https://cdn.zochil.shop/77443d94-2dbf-4a3b-a0a0-b3927b988faa.jpg",
+        "https://cdn.zochil.shop/33ef2984-8199-4ac0-a9e9-53d8eea251d4.jpg",
+        "https://cdn.zochil.shop/28ed3e8e-b560-45d1-84cb-b9cb49a45bcc.jpg",
+        "https://cdn.zochil.shop/f987c72a-d61c-4bac-b3cf-357ac7ea6e4b.jpg",
+        "https://cdn.zochil.shop/865b3e3c-8be7-4df3-a5b2-c187051d68c7.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1010688,
+      "name": "Turtleneck Elle top",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 15,
+      "image": "https://cdn.zochil.shop/ad5ee9ee-221c-47aa-9e7f-c37b3c453729.jpg",
+      "images": [
+        "https://cdn.zochil.shop/ad5ee9ee-221c-47aa-9e7f-c37b3c453729.jpg",
+        "https://cdn.zochil.shop/1250cdc3-7ae3-4f62-87d5-19c48fe055f3.jpg",
+        "https://cdn.zochil.shop/dacde86f-b326-4d8e-92f3-8023a7a12758.jpg",
+        "https://cdn.zochil.shop/b69ccd90-828c-4dcb-a783-ea0a4d1ca59e.jpg",
+        "https://cdn.zochil.shop/1a6be92a-64f2-41f7-bfbe-145d8a18db6e.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1010571,
+      "name": "Turtleneck Elle top",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 19,
+      "image": "https://cdn.zochil.shop/421aadcb-1769-4ebb-99d5-4af4fecb3894.jpg",
+      "images": [
+        "https://cdn.zochil.shop/421aadcb-1769-4ebb-99d5-4af4fecb3894.jpg",
+        "https://cdn.zochil.shop/af30def2-74bf-47d9-bc45-02165dcd985f.jpg",
+        "https://cdn.zochil.shop/f494003c-4fb5-44c7-b214-bedf662a42ac.jpg",
+        "https://cdn.zochil.shop/d3c81d50-f48a-4481-91d3-7474a0d0c6c7.jpg",
+        "https://cdn.zochil.shop/a3aee92e-4217-4570-9831-90a3e34de2a5.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1009463,
+      "name": "Vintage warm mini skort/хөх/",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 11,
+      "image": "https://cdn.zochil.shop/3d3bcd97-bec5-4397-8214-ac97d0aac8e2.jpg",
+      "images": [
+        "https://cdn.zochil.shop/3d3bcd97-bec5-4397-8214-ac97d0aac8e2.jpg",
+        "https://cdn.zochil.shop/4eb1e5f4-236e-4fb7-ac3f-bf37ca9bd936.jpg",
+        "https://cdn.zochil.shop/86f8c289-266e-4e63-9e28-f3f04e4f213c.jpg",
+        "https://cdn.zochil.shop/aedbfd64-a4b7-4103-a755-68cca583ec79.jpg"
+      ],
+      "short_description": "Vintage mini skort\n•Сонгодог хээ, орчин үеийн загварын төгс хослол.\n•Өдөр тутмын хувцаслалтад өвөрмөц өнгө төрх нэмэх бөгөөд ямар ч төрлийн загварт өөрийн онцлог, донжийг илтгэнэ.\n•Классик атлаа содон мэдрэмжийг нэг дор.\n-Өмсгөл:\nЗузаан тирко ,ноосон өмд дээр өмсөнө гэж тооцоод тухтай өмсгөлтэй хийгдсэн.\nМатериал :Хөвөн даавуун , давуун 2н холимог \nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            " XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        94733
+      ],
+      "featured": true
+    },
+    {
+      "id": 1009460,
+      "name": "Vintage warm mini skort/хүрэн/",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 19,
+      "image": "https://cdn.zochil.shop/d22f8627-e47e-45de-9228-1845cca4ae2e.jpg",
+      "images": [
+        "https://cdn.zochil.shop/d22f8627-e47e-45de-9228-1845cca4ae2e.jpg",
+        "https://cdn.zochil.shop/b524bbe8-757b-4fcd-9680-1fb623a79396.jpg",
+        "https://cdn.zochil.shop/87289a70-d617-488e-9eef-aa3287e4c262.jpg",
+        "https://cdn.zochil.shop/6659b4c4-9dbb-4f9e-b94b-26bad438dbfa.jpg",
+        "https://cdn.zochil.shop/a544bd7d-ab89-4657-9a5b-04185f8ff93d.jpg"
+      ],
+      "short_description": "Vintage mini skort\n•Сонгодог хээ, орчин үеийн загварын төгс хослол.\n•Өдөр тутмын хувцаслалтад өвөрмөц өнгө төрх нэмэх бөгөөд ямар ч төрлийн загварт өөрийн онцлог, донжийг илтгэнэ.\n•Классик атлаа содон мэдрэмжийг нэг дор.\n-Өмсгөл:\nЗузаан тирко ,ноосон өмд дээр өмсөнө гэж тооцоод тухтай амсгөлтэй хийгдсэн.\nМатериал :Хөвөн даавуун , давуун 2н холимог \nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        94733
+      ],
+      "featured": true
+    },
+    {
+      "id": 1009457,
+      "name": "Vintage warm mini skort /бор/",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 18,
+      "image": "https://cdn.zochil.shop/d3c58763-2559-4392-a0f3-0440a429fcd6.jpg",
+      "images": [
+        "https://cdn.zochil.shop/d3c58763-2559-4392-a0f3-0440a429fcd6.jpg",
+        "https://cdn.zochil.shop/a239818e-ce35-4503-8c7a-e8cf57e6b1de.jpg",
+        "https://cdn.zochil.shop/3b41ce6a-cb7c-48bf-82d5-80a42d757faa.jpg",
+        "https://cdn.zochil.shop/10aa0687-285c-4349-9884-13f8e8e31d50.jpg",
+        "https://cdn.zochil.shop/800f8984-d59d-4b75-b68b-bd7c3b081162.jpg"
+      ],
+      "short_description": "Vintage mini skort\n•Сонгодог хээ, орчин үеийн загварын төгс хослол.\n•Өдөр тутмын хувцаслалтад өвөрмөц өнгө төрх нэмэх бөгөөд ямар ч төрлийн загварт өөрийн онцлог, донжийг илтгэнэ.\n•Классик атлаа содон мэдрэмжийг нэг дор.\n-Өмсгөл:\nЗузаан тирко ,ноосон өмд дээр өмсөнө гэж тооцоод тухтай амсгөлтэй хийгдсэн.\nМатериал :Хөвөн даавуун , давуун 2н холимог \nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        94733
+      ],
+      "featured": true
+    },
+    {
+      "id": 1009454,
+      "name": "Vintage warm mini skort /хар/",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 10,
+      "image": "https://cdn.zochil.shop/383137ce-5da3-4e39-aaba-ba75c95c5f41.jpg",
+      "images": [
+        "https://cdn.zochil.shop/383137ce-5da3-4e39-aaba-ba75c95c5f41.jpg",
+        "https://cdn.zochil.shop/43fbb493-1c1b-46da-ac74-7182fc57a090.jpg",
+        "https://cdn.zochil.shop/51df59eb-4cd7-45ba-9389-f15ad1d46723.jpg",
+        "https://cdn.zochil.shop/f48c4fcd-c87d-4bfe-ad91-694116ebfcc6.jpg"
+      ],
+      "short_description": "•Сонгодог хээ, орчин үеийн загварын төгс хослол.\n•Өдөр тутмын хувцаслалтад өвөрмөц өнгө төрх нэмэх бөгөөд ямар ч төрлийн загварт өөрийн онцлог, донжийг илтгэнэ.\n•Классик атлаа содон мэдрэмжийг нэг дор.\n-Өмсгөл:\nЗузаан тирко ,ноосон өмд дээр өмсөнө гэж тооцоод тухтай амсгөлтэй хийгдсэн.\nМатериал :Хөвөн даавуун , давуун 2н холимог \nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        94733
+      ],
+      "featured": true
+    },
+    {
+      "id": 1005602,
+      "name": "Turtleneck Long/Grey/",
+      "price": 65000,
+      "sale_price": null,
+      "stock": 8,
+      "image": "https://cdn.zochil.shop/f02bf557-be54-4b05-83af-9d7e852df5ae.jpg",
+      "images": [
+        "https://cdn.zochil.shop/f02bf557-be54-4b05-83af-9d7e852df5ae.jpg",
+        "https://cdn.zochil.shop/0055cc94-b7a5-48fd-857f-98e2270342d0.jpg",
+        "https://cdn.zochil.shop/a141d967-90c0-4cf2-a535-3307a397f613.jpg",
+        "https://cdn.zochil.shop/b933648a-00a3-4af1-9b18-d3751de6a131.jpg",
+        "https://cdn.zochil.shop/cd9bef66-d7d7-46e4-8ec2-03e98da0e70f.jpg",
+        "https://cdn.zochil.shop/3a76c134-6e0f-4dd5-812c-f55a8c7673af.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1005601,
+      "name": "Turtleneck Long /Brown/",
+      "price": 65000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/8dac5148-857b-4c67-a215-8e15fb6bdfd9.jpg",
+      "images": [
+        "https://cdn.zochil.shop/8dac5148-857b-4c67-a215-8e15fb6bdfd9.jpg",
+        "https://cdn.zochil.shop/5f0ebe97-e413-4959-9357-5866a6ebb16e.jpg",
+        "https://cdn.zochil.shop/ae0a7ee0-2695-43de-a738-33c938cb3828.jpg",
+        "https://cdn.zochil.shop/5e4e3685-fb6a-4a03-9ea0-b2da34510972.jpg",
+        "https://cdn.zochil.shop/b90a4717-575f-472a-bdff-1e8f2d75909e.jpg",
+        "https://cdn.zochil.shop/1413b5e0-51ae-4dbf-bc3e-6f66538febb4.jpg",
+        "https://cdn.zochil.shop/9e3a4d82-04f4-4cdd-a55a-600ff0bc8687.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1005600,
+      "name": "Turtleneck Long /White/",
+      "price": 65000,
+      "sale_price": null,
+      "stock": 1,
+      "image": "https://cdn.zochil.shop/bf75b911-d242-4197-8054-999024c3819d.jpg",
+      "images": [
+        "https://cdn.zochil.shop/bf75b911-d242-4197-8054-999024c3819d.jpg",
+        "https://cdn.zochil.shop/a461a99a-f54b-4f81-a869-34e839bbd01e.jpg",
+        "https://cdn.zochil.shop/5c1a1fc9-bc0c-45bd-ad8f-c80f5bf42943.jpg",
+        "https://cdn.zochil.shop/9deacfcb-b3c7-4f96-a544-4ffff35ac8f0.jpg",
+        "https://cdn.zochil.shop/b558c839-61c2-4c89-b052-ea994590460e.jpg",
+        "https://cdn.zochil.shop/4cdc8ccc-6c97-427a-8731-5a3468043b3d.jpg",
+        "https://cdn.zochil.shop/0a5ab00a-7ad2-4d9f-b9ed-4947aeae2ac3.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185,
+        233573
+      ],
+      "featured": true
+    },
+    {
+      "id": 1005599,
+      "name": "Turtleneck Long /Black/",
+      "price": 65000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/e3279f01-649f-4432-8178-f3bc1a7ec6f0.jpg",
+      "images": [
+        "https://cdn.zochil.shop/e3279f01-649f-4432-8178-f3bc1a7ec6f0.jpg",
+        "https://cdn.zochil.shop/290be4a1-06a1-4f45-9aed-a79788cb2df0.jpg",
+        "https://cdn.zochil.shop/8ec4077e-2497-4079-a1e2-a42daad4f669.jpg",
+        "https://cdn.zochil.shop/1de1d47b-8f67-4724-93d5-c8fa3c09222a.jpg",
+        "https://cdn.zochil.shop/a70775c1-b305-4c75-b4b8-afb12a0f65bd.jpg",
+        "https://cdn.zochil.shop/6abef442-1d02-47d2-be13-b47eef1cb9ba.jpg",
+        "https://cdn.zochil.shop/0aeb464b-c3d8-4294-bd58-3949af8eaa2c.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1005598,
+      "name": "Turtleneck Midi /Grey/",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 6,
+      "image": "https://cdn.zochil.shop/2eafcead-62ee-4bad-8d15-57d7867010a8.jpg",
+      "images": [
+        "https://cdn.zochil.shop/2eafcead-62ee-4bad-8d15-57d7867010a8.jpg",
+        "https://cdn.zochil.shop/9034b4e2-c929-403b-94f2-d34e11ae970c.jpg",
+        "https://cdn.zochil.shop/532686ad-4625-47b7-aa13-8e6016405034.jpg",
+        "https://cdn.zochil.shop/d04770db-fea8-4a1b-b6f1-39eaeb4be9a0.jpg",
+        "https://cdn.zochil.shop/6802a772-e1e6-4bd6-84e5-c3798890adac.jpg",
+        "https://cdn.zochil.shop/9ac58619-7d51-4db9-95b4-df524346a30d.jpg",
+        "https://cdn.zochil.shop/69b7dc5b-a14f-4ca4-ae3a-04a7250fe9b4.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1005596,
+      "name": "Turtleneck Midi /Brown/",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 8,
+      "image": "https://cdn.zochil.shop/f606a7e6-cf1e-45bd-88ad-2df300ca53bb.jpg",
+      "images": [
+        "https://cdn.zochil.shop/f606a7e6-cf1e-45bd-88ad-2df300ca53bb.jpg",
+        "https://cdn.zochil.shop/eb6ee12f-743a-46a4-a894-4c272e5c25ba.jpg",
+        "https://cdn.zochil.shop/4c23fe19-110d-4f43-b500-b796f33bc89b.jpg",
+        "https://cdn.zochil.shop/626467d6-3869-4749-a593-97a7c4469356.jpg",
+        "https://cdn.zochil.shop/95101519-75d9-4caf-9b6a-64aff9c3df8e.jpg",
+        "https://cdn.zochil.shop/3b6c92ab-8582-4b2f-bc55-7fce7f787107.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1005583,
+      "name": "Turtleneck Midi /White/",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/df389956-69eb-48c1-bfad-1790e15bd66e.jpg",
+      "images": [
+        "https://cdn.zochil.shop/df389956-69eb-48c1-bfad-1790e15bd66e.jpg",
+        "https://cdn.zochil.shop/9921a28c-d712-43c8-a46b-00e85212b388.jpg",
+        "https://cdn.zochil.shop/d6842638-c2f3-4852-8a7a-85d18b4d119f.jpg",
+        "https://cdn.zochil.shop/d664c2d0-fb97-4ba4-97c1-52fcf1f606b7.jpg",
+        "https://cdn.zochil.shop/1ca47d74-1a9b-4c94-8b32-ecc2de350d40.jpg",
+        "https://cdn.zochil.shop/08e626a3-0932-4f16-a302-dd5393dfb2b6.jpg",
+        "https://cdn.zochil.shop/c6e797a5-1f82-4e4d-9cec-633599cb5827.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 1005567,
+      "name": "Turtleneck Midi /Black/",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/2d58543d-fb90-42af-b71a-965c8818c149.jpg",
+      "images": [
+        "https://cdn.zochil.shop/2d58543d-fb90-42af-b71a-965c8818c149.jpg",
+        "https://cdn.zochil.shop/92d42acc-54ca-4476-a1d3-2990563d29cb.jpg",
+        "https://cdn.zochil.shop/15ba4887-12f9-4bba-8053-cccd6d7df286.jpg",
+        "https://cdn.zochil.shop/574d1dc9-270d-469e-9961-994e297b58fb.jpg",
+        "https://cdn.zochil.shop/7aa7f752-0093-4f2c-a9c1-24d820f9fb53.jpg",
+        "https://cdn.zochil.shop/f3133473-9295-4b9f-bb5e-b30b465a3eab.jpg",
+        "https://cdn.zochil.shop/87d32685-4a38-47db-b280-478c14501cf5.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size ",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 996475,
+      "name": "R BASIC LONG SLEEVE TOP",
+      "price": 65000,
+      "sale_price": null,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/f9127697-e203-40d9-8ee9-b0dcd18b5d75.jpg",
+      "images": [
+        "https://cdn.zochil.shop/f9127697-e203-40d9-8ee9-b0dcd18b5d75.jpg",
+        "https://cdn.zochil.shop/e091d07f-9306-4a04-beec-d74bafafcb84.jpg",
+        "https://cdn.zochil.shop/666159bd-7a9c-4f36-85d0-43f21dc057dc.jpg",
+        "https://cdn.zochil.shop/c0609ddd-61ac-414a-8a53-c517597c4758.jpg"
+      ],
+      "short_description": "Regular BASICS LONG SLEEVE TOP\n\nӨдөр тутмын хэрэглээнд зориулсан шинэчлэгдсэн Regular Fit загвар.\n\n* Суналттай, зөөлөн материалтай\n     - 93%-ийн цэвэр даавуу 7% спандекс\n* Хэлбэрээ хадгалах давхар оёдолтой зах\n* Бэлхүүс тодотгосон эсгүүр\nЭнгийн атлаа цэгцтэй төрхийг бүрдүүлэх өдөр тутмын BASIC.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 996466,
+      "name": "R BASIC TEE",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 13,
+      "image": "https://cdn.zochil.shop/f5567d45-3b98-47b5-940d-75378fd457ce.jpg",
+      "images": [
+        "https://cdn.zochil.shop/f5567d45-3b98-47b5-940d-75378fd457ce.jpg",
+        "https://cdn.zochil.shop/62e79f27-b0c3-4a6d-a875-ced8bacf4e63.jpg",
+        "https://cdn.zochil.shop/2626ffb1-c19e-4f08-9cb9-63376bab2e6d.jpg",
+        "https://cdn.zochil.shop/006d6222-afd4-4bd2-93e8-4d1e1872a51c.jpg",
+        "https://cdn.zochil.shop/ddb5823d-af71-4b78-9597-4172b5a2f7f4.jpg"
+      ],
+      "short_description": "Regular BASICS TEE\n\nӨдөр тутмын хэрэглээнд зориулсан шинэчлэгдсэн Regular Fit загвар.\n\n* Суналттай, зөөлөн материалтай\n     - 93%-ийн цэвэр даавуу 7% спандекс\n* Хэлбэрээ хадгалах давхар оёдолтой зах\n* Бэлхүүс тодотгосон эсгүүр\nЭнгийн атлаа цэгцтэй төрхийг бүрдүүлэх өдөр тутмын BASIC.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 994382,
+      "name": "Striped basic top",
+      "price": 69000,
+      "sale_price": null,
+      "stock": 4,
+      "image": "https://cdn.zochil.shop/276b20fc-6cdf-453e-8152-7ee99add1e93.jpg",
+      "images": [
+        "https://cdn.zochil.shop/276b20fc-6cdf-453e-8152-7ee99add1e93.jpg",
+        "https://cdn.zochil.shop/50b73827-f49d-4ec8-a4e5-e7153b292b8e.jpg",
+        "https://cdn.zochil.shop/e5bb4164-65cf-4220-aa96-87d8d9b8293d.jpg",
+        "https://cdn.zochil.shop/5a4bb108-ee95-48bb-9c4d-8fc0edccf9ae.jpg",
+        "https://cdn.zochil.shop/1248ee47-b7e7-488d-9b8d-af8f9dfd6a57.jpg"
+      ],
+      "short_description": "•Суналттай , Зөөлөн даавуун материалтай \n•Мөр унасан сул загвартай \n•Ажил ,хичээл, чөлөөт цаг бүхий л үед төрөл бүрийн look бүрдүүлэн өмсөх боломжтой \n Model 173:56 M size өмссөн\n-M size  70k \n-L size 80kg хүртэл таарна 🤗",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 994379,
+      "name": "Striped basic top",
+      "price": 69000,
+      "sale_price": null,
+      "stock": 11,
+      "image": "https://cdn.zochil.shop/482f2057-2f59-480d-92e7-030a628e3a7a.jpg",
+      "images": [
+        "https://cdn.zochil.shop/482f2057-2f59-480d-92e7-030a628e3a7a.jpg",
+        "https://cdn.zochil.shop/e576f8f1-2919-45c1-88f6-047d54df2c67.jpg",
+        "https://cdn.zochil.shop/c91df01b-70aa-4a26-ab9c-bef65d39f961.jpg",
+        "https://cdn.zochil.shop/e02d7cd1-f070-43c6-876f-fece960a1c78.jpg",
+        "https://cdn.zochil.shop/de87a5eb-af87-48f8-9654-394ad99d1ac7.jpg"
+      ],
+      "short_description": "•Суналттай , Зөөлөн даавуун материалтай \n•Мөр унасан сул загвартай \n•Ажил ,хичээл, чөлөөт цаг бүхий л үед төрөл бүрийн look бүрдүүлэн өмсөх боломжтой \n Model 173:56 M size өмссөн \n-M size  70k \n-L size 80kg хүртэл таарна 🤗",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 986298,
+      "name": "Cute off shoulder top",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 4,
+      "image": "https://cdn.zochil.shop/8f8ef54f-d673-4e4f-9f3e-62fa71fda5ea.jpg",
+      "images": [
+        "https://cdn.zochil.shop/8f8ef54f-d673-4e4f-9f3e-62fa71fda5ea.jpg",
+        "https://cdn.zochil.shop/7c0823c8-8fda-4f0b-bf9f-62a460afbd17.jpg",
+        "https://cdn.zochil.shop/d339f530-a1cf-4874-8af4-6b6ed3ae8d9b.jpg",
+        "https://cdn.zochil.shop/e47f1729-0f8a-4e28-bd6a-35a234918fc8.jpg"
+      ],
+      "short_description": "•Мөр ил гаргасан өвөрмөц эсгүүр нь эгэм, мөрний хэсгийг гоёмсгоор тодотгож, энгийн хэрнээ дэгжин төрхийг бүрдүүлнэ. \n•Биед эвтэйхэн, зөөлөн материалтай тул өмсөхөд тухтайгаас гадна биеийн галбирыг үзэмжтэй харагдуулна.\nModel 155/74 L\n            168/51 S өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": true
+    },
+    {
+      "id": 978032,
+      "name": "COZY PANTS /дангаараа/",
+      "price": 119000,
+      "sale_price": null,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/fd4a1f24-405d-443f-bf80-8fec619605db.jpg",
+      "images": [
+        "https://cdn.zochil.shop/fd4a1f24-405d-443f-bf80-8fec619605db.jpg",
+        "https://cdn.zochil.shop/72136fad-0cf9-473f-9941-06a6c49e6326.jpg",
+        "https://cdn.zochil.shop/60329980-d18d-45b9-bbcf-2069d40b5d3c.jpg",
+        "https://cdn.zochil.shop/4e4fcee2-098f-42d8-82bb-7fb347d64a86.jpg",
+        "https://cdn.zochil.shop/0cc2fdd4-503c-45a8-aee3-5180639eebab.jpg",
+        "https://cdn.zochil.shop/68057a2a-b6ae-4d86-96fe-b017390f80f6.jpg"
+      ],
+      "short_description": "Материал: модал, даавуу болон тэнсэл материалын холимог орцтой\nМэдрэмж: Уналттай, хөдөлгөөнд намирсан, биед наалдахгүйгээр гулгасан мэдрэмжтэй \nӨмсгөл: Сул, том өмсгөлтэй\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378
+      ],
+      "featured": true
+    },
+    {
+      "id": 978031,
+      "name": "COZY SWEATSHIRT/дангаараа/",
+      "price": 99000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/7b0d772b-bddd-4852-9666-7436e01be3fd.jpg",
+      "images": [
+        "https://cdn.zochil.shop/7b0d772b-bddd-4852-9666-7436e01be3fd.jpg",
+        "https://cdn.zochil.shop/cd49748c-ac05-415f-9539-dca321c60a28.jpg",
+        "https://cdn.zochil.shop/6f5e3d7f-9dab-4022-833a-0083ed9adedb.jpg",
+        "https://cdn.zochil.shop/65ab4567-2820-4cc0-9243-e5d508a5d810.jpg",
+        "https://cdn.zochil.shop/da310c66-eed8-4683-8812-35b897925cc7.jpg",
+        "https://cdn.zochil.shop/2a2b7430-3af6-4b0c-9fa0-41706658831d.jpg",
+        "https://cdn.zochil.shop/4d0c0fa5-449a-46fe-af1c-5d23701b631b.jpg"
+      ],
+      "short_description": "Материал: модал, даавуу болон тэнсэл материалын холимог орцтой\nМэдрэмж: Уналттай, хөдөлгөөнд намирсан, биед наалдахгүйгээр гулгасан мэдрэмжтэй \nӨмсгөл: Сул, том өмсгөлтэй\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        182509
+      ],
+      "featured": true
+    },
+    {
+      "id": 978028,
+      "name": "COZY SWEATSHIRT/дангаараа/",
+      "price": 99000,
+      "sale_price": null,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/65be819e-b50d-4f0c-90ce-e032390a7363.jpg",
+      "images": [
+        "https://cdn.zochil.shop/65be819e-b50d-4f0c-90ce-e032390a7363.jpg",
+        "https://cdn.zochil.shop/a85679a2-284b-479a-9e71-0adebb4ad1d0.jpg",
+        "https://cdn.zochil.shop/17bd2d6f-f2c7-4132-984b-b14ac2c2a683.jpg",
+        "https://cdn.zochil.shop/7ce9a5e8-7da2-46ae-bf18-347a6c26b9b5.jpg",
+        "https://cdn.zochil.shop/81050d67-7ae9-427b-9d16-b2c853f426e8.jpg",
+        "https://cdn.zochil.shop/4170f151-7da6-4dd3-ae54-5cffeec6b6ba.jpg",
+        "https://cdn.zochil.shop/fbe4d813-b3e6-406d-b35c-a89a127a6988.jpg"
+      ],
+      "short_description": "Материал: модал, даавуу болон тэнсэл материалын холимог орцтой\nМэдрэмж: Уналттай, хөдөлгөөнд намирсан, биед наалдахгүйгээр гулгасан мэдрэмжтэй \nӨмсгөл: Сул, том өмсгөлтэй\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378
+      ],
+      "featured": true
+    },
+    {
+      "id": 978025,
+      "name": "COZY SWEATSHIRT/дангаараа/",
+      "price": 99000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/5f6697ef-8be5-43f8-adca-4a5d940d786d.jpg",
+      "images": [
+        "https://cdn.zochil.shop/5f6697ef-8be5-43f8-adca-4a5d940d786d.jpg",
+        "https://cdn.zochil.shop/835222ed-ae6d-486a-9ae8-8f67d183f24f.jpg",
+        "https://cdn.zochil.shop/6dd35577-ebb8-4da6-ba47-9e8a88d678c1.jpg",
+        "https://cdn.zochil.shop/f0f5f99f-f65a-4034-9cee-09040004b279.jpg",
+        "https://cdn.zochil.shop/a33ed5b3-28b1-48ca-ae68-5cfb79149cfa.jpg"
+      ],
+      "short_description": "Материал: модал, даавуу болон тэнсэл материалын холимог орцтой\nМэдрэмж: Уналттай, хөдөлгөөнд намирсан, биед наалдахгүйгээр гулгасан мэдрэмжтэй \nӨмсгөл: Сул, том өмсгөлтэй\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378
+      ],
+      "featured": true
+    },
+    {
+      "id": 968821,
+      "name": "OVERSIZED BASIC TOP /light gray/",
+      "price": 69000,
+      "sale_price": null,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/9d107c42-d80c-4e5d-bcf5-bc6f9cdbd1a3.jpg",
+      "images": [
+        "https://cdn.zochil.shop/9d107c42-d80c-4e5d-bcf5-bc6f9cdbd1a3.jpg",
+        "https://cdn.zochil.shop/5b6d9d02-944f-4c91-bb26-b48d7200bf6a.jpg",
+        "https://cdn.zochil.shop/a1a0b106-6f2d-4ef9-a511-c7a5be7552da.jpg",
+        "https://cdn.zochil.shop/1a8ecbef-2048-4703-91af-90dcb3a1b9e7.jpg",
+        "https://cdn.zochil.shop/f0f3a6b4-e3c6-44f8-99a0-07d4d32128b7.jpg",
+        "https://cdn.zochil.shop/b3f9fa78-d3d3-40a2-8520-9bac3c5adb0a.jpg"
+      ],
+      "short_description": "•Суналттай , Зөөлөн даавуун материалтай \n•Мөр унасан сул загвартай \n•Ажил ,хичээл, чөлөөт цаг бүхий л үед төрөл бүрийн look бүрдүүлэн өмсөх боломжтой \n Model 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        182509
+      ],
+      "featured": true
+    },
+    {
+      "id": 968817,
+      "name": "STRIPED BASIC TOP",
+      "price": 69000,
+      "sale_price": null,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/56d0f324-5a51-4dbe-b6f7-5fba4dd9e195.jpg",
+      "images": [
+        "https://cdn.zochil.shop/56d0f324-5a51-4dbe-b6f7-5fba4dd9e195.jpg",
+        "https://cdn.zochil.shop/fe1bd7a6-8bcf-4d06-b3c0-fb7147935533.jpg",
+        "https://cdn.zochil.shop/a2d8d7d1-50e1-4c96-8ac0-7b36e229eb31.jpg",
+        "https://cdn.zochil.shop/2fef4874-0cf1-4b0d-a9a9-57511206bcba.jpg",
+        "https://cdn.zochil.shop/235a94c3-d9c0-407f-8549-185053a1d4d7.jpg"
+      ],
+      "short_description": "•Суналттай , Зөөлөн даавуун материалтай \n•Мөр унасан сул загвартай \n•Ажил ,хичээл, чөлөөт цаг бүхий л үед төрөл бүрийн look бүрдүүлэн өмсөх боломжтой \n Model 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378
+      ],
+      "featured": true
+    },
+    {
+      "id": 956117,
+      "name": "Striped skort V2 /хар /",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 13,
+      "image": "https://cdn.zochil.shop/832381f7-c4eb-46d5-9d4f-7c451cae2886.jpg",
+      "images": [
+        "https://cdn.zochil.shop/832381f7-c4eb-46d5-9d4f-7c451cae2886.jpg",
+        "https://cdn.zochil.shop/42b7e725-9aa8-4df9-b4cd-2f4286322c7f.jpg",
+        "https://cdn.zochil.shop/738bd220-e3f2-418a-b765-e7cd3b6214d1.jpg",
+        "https://cdn.zochil.shop/81b10b77-8379-4086-bd2f-b0fa4a655ca8.jpg"
+      ],
+      "short_description": "Загварлаг, хажуудаа оноотой skort.\n\nОрчин үеийн мэдрэмжийг нэмэх бөгөөд хээ нь классик, хэрнээ өвөрмөц байдлыг илтгэнэ. \n\nБие барьсан цамц эсвэл сул свитертэй хослуулбал төгс зохицно. \n\nМодель: \n173:53 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": true
+    },
+    {
+      "id": 954060,
+      "name": "Gingham skort /оноогүй хар/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 25,
+      "image": "https://cdn.zochil.shop/e7ebf032-6857-4098-90b8-91a1e6cfe463.jpg",
+      "images": [
+        "https://cdn.zochil.shop/e7ebf032-6857-4098-90b8-91a1e6cfe463.jpg",
+        "https://cdn.zochil.shop/a5e0d1a9-0a7d-4e8f-9a66-3f0ba15d166f.jpg",
+        "https://cdn.zochil.shop/b7039892-995f-4df2-adbd-e9bf6ea0e882.jpg"
+      ],
+      "short_description": "Загварлаг, хажуудаа оноотой skort.\n\nОрчин үеийн мэдрэмжийг нэмэх бөгөөд хээ нь классик, хэрнээ өвөрмөц байдлыг илтгэнэ. \n\nБие барьсан цамц эсвэл сул свитертэй хослуулбал төгс зохицно. \n\nМодель: \n173:53 M size өмссөн\n180:80 xl size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": true
+    },
+    {
+      "id": 954059,
+      "name": "Gingham skort /оноогүй хөх/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 25,
+      "image": "https://cdn.zochil.shop/5b3b9d2e-cdb7-49d4-88f0-1db88b905423.jpg",
+      "images": [
+        "https://cdn.zochil.shop/5b3b9d2e-cdb7-49d4-88f0-1db88b905423.jpg",
+        "https://cdn.zochil.shop/4744308d-d457-4e54-a2d4-3b7176efe554.jpg",
+        "https://cdn.zochil.shop/04dec970-28fb-4ed9-b881-8e7edf2a2c61.jpg"
+      ],
+      "short_description": "Загварлаг, хажуудаа оноотой skort.\n\nОрчин үеийн мэдрэмжийг нэмэх бөгөөд хээ нь классик, хэрнээ өвөрмөц байдлыг илтгэнэ. \n\nБие барьсан цамц эсвэл сул свитертэй хослуулбал төгс зохицно. \n\nМодель: \n173:53 M size өмссөн\n180:80 xl size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": true
+    },
+    {
+      "id": 954058,
+      "name": "Gingham skort V2 /оноотой хөх/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 28,
+      "image": "https://cdn.zochil.shop/189c75f3-c6a8-48cc-b083-2ab090dd68ce.jpg",
+      "images": [
+        "https://cdn.zochil.shop/189c75f3-c6a8-48cc-b083-2ab090dd68ce.jpg",
+        "https://cdn.zochil.shop/beb56404-8563-4fe3-be31-fcdf1bf58b0b.jpg",
+        "https://cdn.zochil.shop/80bd501f-cada-4ed4-95c1-de8db2fdd6e6.jpg",
+        "https://cdn.zochil.shop/855b07a7-97b6-4eed-a418-0451442bf343.jpg",
+        "https://cdn.zochil.shop/7a2342bc-aa4c-4714-b28e-0bddafcd69e2.jpg",
+        "https://cdn.zochil.shop/ff2b1953-df9b-45a0-b5f4-31468a354c53.jpg"
+      ],
+      "short_description": "Загварлаг, хажуудаа оноотой skort.\n\nОрчин үеийн мэдрэмжийг нэмэх бөгөөд хээ нь классик, хэрнээ өвөрмөц байдлыг илтгэнэ. \n\nБие барьсан цамц эсвэл сул свитертэй хослуулбал төгс зохицно. \n\nМодель: \n173:53 M size өмссөн\n180:80 xl size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS ",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": true
+    },
+    {
+      "id": 954056,
+      "name": "Gingham skort V2  /оноотой хар/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 25,
+      "image": "https://cdn.zochil.shop/464fbeee-3a76-4ca7-abfe-af1ca49849a4.jpg",
+      "images": [
+        "https://cdn.zochil.shop/464fbeee-3a76-4ca7-abfe-af1ca49849a4.jpg",
+        "https://cdn.zochil.shop/caa29f70-0b81-4e71-a2d0-1490a73c333b.jpg",
+        "https://cdn.zochil.shop/1c88d203-a430-4fa3-8e68-3bbc8a882e26.jpg"
+      ],
+      "short_description": "Загварлаг, хажуудаа оноотой skort.\n\nОрчин үеийн мэдрэмжийг нэмэх бөгөөд хээ нь классик, хэрнээ өвөрмөц байдлыг илтгэнэ. \n\nБие барьсан цамц эсвэл сул свитертэй хослуулбал төгс зохицно. \n\nМодель: \n173:53 M size өмссөн\n180:80 xl size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": true
+    },
+    {
+      "id": 902311,
+      "name": "Wide leg pants /navy/",
+      "price": 119000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/0cff60d1-3514-48fa-9f1a-3d4e5cfbfc85.jpg",
+      "images": [
+        "https://cdn.zochil.shop/0cff60d1-3514-48fa-9f1a-3d4e5cfbfc85.jpg",
+        "https://cdn.zochil.shop/bd279bf3-7034-48a3-bb2a-7658c156fc02.jpg",
+        "https://cdn.zochil.shop/9a9034d8-f6cc-4309-aee8-1e1c8790408d.jpg",
+        "https://cdn.zochil.shop/205883b4-8242-49bf-9fd0-eac77887efb9.jpg",
+        "https://cdn.zochil.shop/3b65a7fb-7c1b-4e23-abc4-0def9caf6093.jpg",
+        "https://cdn.zochil.shop/bae5ae34-a7d1-48d6-a13a-495fa3d4c000.jpg"
+      ],
+      "short_description": "Сонгодог шулуун зураастай, өндөр суудалтай wide leg өмд. Хөлийг урт, галбирыг тэгш харагдуулах эсгүүртэй бөгөөд өдөр тутмын болон ажил хэрэгч төрхөд хялбар зохицно. Цэвэрхэн силуэт, timeless загвар нь олон улирал өмсөхөд тохиромжтой.\n\nОнцлог:\n\n* Өндөр суудалтай\n* Wide leg эсгүүртэй\n* Шулуун зураасан хээтэй\n* Тав тухтай өмсгөлтэй\n* Олон төрлийн топ, цамцтай зохицно\n* Өдөр тутам болон оффисын төрхөд тохиромжтой\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        330596
+      ],
+      "featured": true
+    },
+    {
+      "id": 900001,
+      "name": "Layer Strap top /rose pink/",
+      "price": 30000,
+      "sale_price": null,
+      "stock": 1,
+      "image": "https://cdn.zochil.shop/89c3287b-d8b2-4f9c-bc3d-d8c589502645.jpg",
+      "images": [
+        "https://cdn.zochil.shop/89c3287b-d8b2-4f9c-bc3d-d8c589502645.jpg",
+        "https://cdn.zochil.shop/9ab8f0e5-787e-4afb-be02-361203db5f3b.jpg",
+        "https://cdn.zochil.shop/2fec43f1-1b2f-47cb-a447-9482ad0a5126.jpg"
+      ],
+      "short_description": "“Дан нарийн мөртэй топ”\n• Хөнгөн жинтэй – Олон давхарласан ч биед хүнд мэдрэмж төрүүлэхгүй.\n• Зөөлөн, торгомсог гадаргуутай – Арьсанд эвтэйхэн, өдөржин тав тухтай.\n• Амьсгалдаг бүтэцтэй – Агаар сайн нэвтрүүлж, бүгчим мэдрэмж үүсгэхгүй.\n• Уян хатан унжицтай – Давхарласан хэсгүүдийг илүү урсгалтай, эмэгтэйлэг харагдуулна.\n• Чийг сайн шингээдэг – Халуун өдөр ч сэрүүн мэдрэмж хадгална.\n• Олон төрлийн стилинг хийх боломжтой – Дангаар нь эсвэл дотуур топ, цамцтай хослуулан өмсөж болно.\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185,
+        207378,
+        233587
+      ],
+      "featured": true
+    },
+    {
+      "id": 899998,
+      "name": "Layer tank top /rose pink/",
+      "price": 40000,
+      "sale_price": null,
+      "stock": 8,
+      "image": "https://cdn.zochil.shop/62dde377-ca22-4371-8ac0-36be5fb04d1b.jpg",
+      "images": [
+        "https://cdn.zochil.shop/62dde377-ca22-4371-8ac0-36be5fb04d1b.jpg",
+        "https://cdn.zochil.shop/cd6f3ff0-2c26-4695-89f2-b56dbe90f44b.jpg",
+        "https://cdn.zochil.shop/fe99c473-ed8c-4858-935f-b0dae41b6f02.jpg",
+        "https://cdn.zochil.shop/fcbe2217-1095-4f96-a744-eddf63715c57.jpg"
+      ],
+      "short_description": "“Дан өргөн мөртэй топ”\n• Хөнгөн жинтэй – Олон давхарласан ч биед хүнд мэдрэмж төрүүлэхгүй.\n• Зөөлөн, торгомсог гадаргуутай – Арьсанд эвтэйхэн, өдөржин тав тухтай.\n• Амьсгалдаг бүтэцтэй – Агаар сайн нэвтрүүлж, бүгчим мэдрэмж үүсгэхгүй.\n• Уян хатан унжицтай – Давхарласан хэсгүүдийг илүү урсгалтай, эмэгтэйлэг харагдуулна.\n• Чийг сайн шингээдэг – Халуун өдөр ч сэрүүн мэдрэмж хадгална.\n• Олон төрлийн стилинг хийх боломжтой – Дангаар нь эсвэл дотуур топ, цамцтай хослуулан өмсөж болно.\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185,
+        207378,
+        233587
+      ],
+      "featured": true
+    },
+    {
+      "id": 899976,
+      "name": "Layer basic top",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 6,
+      "image": "https://cdn.zochil.shop/2b5c930e-bf67-4dfd-928b-6e01acf5fb5e.jpg",
+      "images": [
+        "https://cdn.zochil.shop/2b5c930e-bf67-4dfd-928b-6e01acf5fb5e.jpg",
+        "https://cdn.zochil.shop/876933b1-7053-411c-8852-2f6fbc050a06.jpg",
+        "https://cdn.zochil.shop/b6448094-0c76-4730-9594-6d6121fe5651.jpg"
+      ],
+      "short_description": "“Дангаараа доторх цамц”\n• Хөнгөн жинтэй – Олон давхарласан ч биед хүнд мэдрэмж төрүүлэхгүй.\n• Зөөлөн, торгомсог гадаргуутай – Арьсанд эвтэйхэн, өдөржин тав тухтай.\n• Амьсгалдаг бүтэцтэй – Агаар сайн нэвтрүүлж, бүгчим мэдрэмж үүсгэхгүй.\n• Уян хатан унжицтай – Давхарласан хэсгүүдийг илүү урсгалтай, эмэгтэйлэг харагдуулна.\n• Чийг сайн шингээдэг – Халуун өдөр ч сэрүүн мэдрэмж хадгална.\n• Олон төрлийн стилинг хийх боломжтой – Дангаар нь эсвэл дотуур топ, цамцтай хослуулан өмсөж болно.\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185,
+        207378,
+        262879
+      ],
+      "featured": true
+    },
+    {
+      "id": 897061,
+      "name": "Striped shirt-Cropped",
+      "price": 79000,
+      "sale_price": null,
+      "stock": 11,
+      "image": "https://cdn.zochil.shop/61f201e9-a0d4-4118-94aa-17bd21b83c78.jpg",
+      "images": [
+        "https://cdn.zochil.shop/61f201e9-a0d4-4118-94aa-17bd21b83c78.jpg",
+        "https://cdn.zochil.shop/6e4b947f-8c9e-485d-ad46-e3c9ac5599e0.jpg",
+        "https://cdn.zochil.shop/192f6fd8-9ec7-4d47-93f8-dcaa933a04cd.jpg",
+        "https://cdn.zochil.shop/5ee5b337-519c-4a19-9d71-f3d6c0d37379.jpg"
+      ],
+      "short_description": "Striped shirt- Cropped\n•Том захтай тул задгай эсвэл товчлон өмсөхөд хоёуланд нь дэгжин харагдана ✨\n•Ханцуйны товчийг өөрийн хүссэнээр тохируулж өмсөх боломжтой бөгөөд нугалж эсвэл сул тавьж өөр өөр төрх бүрдүүлээрэй.\n\n✔️ 100% Polyester материал\n✔️ Арчилгаа хялбар, үрчийлт багатай\n✔️ Cropped урттай тул бэлхүүсийг цэгцтэй тодотгоно\n✔️ Зах болон ханцуйгаа өөрийн хэв маягт тохируулан загварчлах боломжтой\nModel 163:52 S size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185,
+        207378,
+        182509
+      ],
+      "featured": true
+    },
+    {
+      "id": 897060,
+      "name": "Striped shirt -Cropped",
+      "price": 79000,
+      "sale_price": null,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/a68a1132-8990-4c5e-8315-e7e2a86e22e3.jpg",
+      "images": [
+        "https://cdn.zochil.shop/a68a1132-8990-4c5e-8315-e7e2a86e22e3.jpg",
+        "https://cdn.zochil.shop/677e1779-6106-450c-b8d3-e8954ba15655.jpg",
+        "https://cdn.zochil.shop/642a3049-becd-4cf8-baca-754e0fea1715.jpg",
+        "https://cdn.zochil.shop/60659fb3-4e2c-46ae-a2bd-0db09ed057c3.jpg",
+        "https://cdn.zochil.shop/278e2270-a1a3-47d2-8163-32073ebc3ca6.jpg"
+      ],
+      "short_description": "Striped shirt- Cropped\n•Том захтай тул задгай эсвэл товчлон өмсөхөд хоёуланд нь дэгжин харагдана ✨\n•Ханцуйны товчийг өөрийн хүссэнээр тохируулж өмсөх боломжтой бөгөөд нугалж эсвэл сул тавьж өөр өөр төрх бүрдүүлээрэй.\n\n✔️ 100% Polyester материал\n✔️ Арчилгаа хялбар, үрчийлт багатай\n✔️ Cropped урттай тул бэлхүүсийг цэгцтэй тодотгоно\n✔️ Зах болон ханцуйгаа өөрийн хэв маягт тохируулан загварчлах боломжтой\nModel 163:52 S size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185,
+        207378,
+        182509
+      ],
+      "featured": true
+    },
+    {
+      "id": 842943,
+      "name": "Half zip sweatshirt",
+      "price": 115000,
+      "sale_price": null,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/47563491-54a9-4b31-b5a7-eebe4ef64277.jpg",
+      "images": [
+        "https://cdn.zochil.shop/47563491-54a9-4b31-b5a7-eebe4ef64277.jpg",
+        "https://cdn.zochil.shop/2ed564ac-2a66-41f6-9ad0-e8d654c347e9.jpg",
+        "https://cdn.zochil.shop/8b8b46a6-0824-43da-b057-0d6b30267355.jpg"
+      ],
+      "short_description": "Half zip sweatshirt\n\nМаш хөнгөн даавуун материалтай, smart casual, sporty, travel гэх мэт төрөл бүрийн хувцаслалтанд зохицно. Халаасгүй\n\nЦахилгаанаа хагас задгай, захаа босгож өмсвөл илүү күүл харагдана шүү 😉\nМодел: 155/72 L size өмссөн.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185,
+        207378
+      ],
+      "featured": true
+    },
+    {
+      "id": 774283,
+      "name": "Leather long skirt",
+      "price": 79000,
+      "sale_price": null,
+      "stock": 7,
+      "image": "https://cdn.zochil.shop/e3b9a863-d23c-406e-b541-cff5aefee128.jpg",
+      "images": [
+        "https://cdn.zochil.shop/e3b9a863-d23c-406e-b541-cff5aefee128.jpg",
+        "https://cdn.zochil.shop/da44a348-3158-493b-8a42-5f510b86d2f8.jpg"
+      ],
+      "short_description": "Leather skort                                                                                                                                                \n-Хүйсний доогуур ташаагаар татах low waist загвартай \n-Маш сайн суналттай зөөлөн гөлгөр материалтай \nМатериал: Faux leather \nМодель: M  size өмссөн \nӨмсгөл: Europe",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            " XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": true
+    },
+    {
+      "id": 675973,
+      "name": "Midi sleeve polo shirt",
+      "price": 75000,
+      "sale_price": 52500,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/90ca10a3-1ae5-489f-b444-c4cf3f9f5ff1.jpg",
+      "images": [
+        "https://cdn.zochil.shop/90ca10a3-1ae5-489f-b444-c4cf3f9f5ff1.jpg",
+        "https://cdn.zochil.shop/0a76c959-95cc-40ce-afa4-eecc6e37a8c7.jpg"
+      ],
+      "short_description": "Polo shirt - oversized - midi sleeve\n\n85%-ийн цэвэр даавуу, зуны улиралд таарсан зөөлөн, хөнгөн материалтай. \n\nМодель 176:52\nM size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        233574,
+        331014
+      ],
+      "featured": true
+    },
+    {
+      "id": 671144,
+      "name": "Oeatmeal beige tank top #1",
+      "price": 45000,
+      "sale_price": null,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/d5ce99ec-a28b-48f6-9c93-5eb5727fac76.jpg",
+      "images": [
+        "https://cdn.zochil.shop/d5ce99ec-a28b-48f6-9c93-5eb5727fac76.jpg",
+        "https://cdn.zochil.shop/225dffd2-812c-4ed9-9b8d-e5e02abd80f3.jpg",
+        "https://cdn.zochil.shop/eed7cf72-1491-40dd-9169-5eb9cff4509e.jpg"
+      ],
+      "short_description": "Суганы мах дардаг давуу талтай.\n\nӨнгө нь oatmeal beige тул дулаахан, зөөлөн мэдрэмжийг төрүүлнэ. \n\nМодель:\ns size өмссөн 170:50\nm size өмссөн 170:70",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        233574
+      ],
+      "featured": true
+    },
+    {
+      "id": 628055,
+      "name": "Short leather jacket",
+      "price": 189000,
+      "sale_price": 132300,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/988c392a-7cdd-4764-aca5-4138a4c15228.jpg",
+      "images": [
+        "https://cdn.zochil.shop/988c392a-7cdd-4764-aca5-4138a4c15228.jpg",
+        "https://cdn.zochil.shop/7953e0e0-136a-47a1-8299-a65c05c86fdd.jpg",
+        "https://cdn.zochil.shop/cc78f40f-d07a-4c64-abc1-2b1611267c29.jpg"
+      ],
+      "short_description": "Short leather jacket \n\nМатериал: Faux leather \nМодель: L size өмссөн \nӨмсгөл: Europe",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        124163,
+        331014
+      ],
+      "featured": true
+    },
+    {
+      "id": 628053,
+      "name": "Long leather jacket",
+      "price": 209000,
+      "sale_price": 146300,
+      "stock": 1,
+      "image": "https://cdn.zochil.shop/3574c61b-5cbc-4ca6-8c25-44d4f8cd0015.jpg",
+      "images": [
+        "https://cdn.zochil.shop/3574c61b-5cbc-4ca6-8c25-44d4f8cd0015.jpg",
+        "https://cdn.zochil.shop/8e77b5ae-2c01-4f6a-a187-984592f77719.jpg",
+        "https://cdn.zochil.shop/58949c8a-ec96-44a2-b00d-6068b1f110fb.jpg"
+      ],
+      "short_description": "Long leather jacket \n\nМатериал: Faux leather \nМодель: L size өмссөн \nӨмсгөл: Europe",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        124163
+      ],
+      "featured": true
+    },
+    {
+      "id": 583867,
+      "name": "HOODED MAXI DRESS",
+      "price": 110000,
+      "sale_price": 55000,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/07af6044-4fab-4f4f-a20c-1fef9ec2b210.jpg",
+      "images": [
+        "https://cdn.zochil.shop/07af6044-4fab-4f4f-a20c-1fef9ec2b210.jpg",
+        "https://cdn.zochil.shop/96aa5aaf-a6e5-4da7-9278-2b88e822e7d5.jpg",
+        "https://cdn.zochil.shop/7db7ac8e-8b92-4d66-a07c-885c81ffb7f0.jpg"
+      ],
+      "short_description": "HOODED MAXI DRESS\n\n- Суналттай уналттай зөөлөн материалтай\n- Шагай шүргэх урттай \n- Модел 172:49",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "XS-S"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        331014,
+        355445
+      ],
+      "featured": true
+    },
+    {
+      "id": 583865,
+      "name": "𝘓𝘈 𝘉𝘌𝘓𝘓𝘌 𝘋𝘙𝘌𝘚𝘚",
+      "price": 99000,
+      "sale_price": 49500,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/a6226425-4380-43a1-b368-9ffd8890248f.jpg",
+      "images": [
+        "https://cdn.zochil.shop/a6226425-4380-43a1-b368-9ffd8890248f.jpg",
+        "https://cdn.zochil.shop/0c4c7cf4-4ce8-489c-9c73-edc2e17059e7.jpg",
+        "https://cdn.zochil.shop/4a00c524-27ce-4195-aded-c5d2566212d4.jpg"
+      ],
+      "short_description": "𝘓𝘈 𝘉𝘌𝘓𝘓𝘌 𝘋𝘙𝘌𝘚𝘚🤍\n\n- Маш хөнгөн зөөлөн материалтай \n- Биед тухтай өмсөгдөхөөр хийгдсэн \n- Модел 163:51",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "XS-S",
+            "M-L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        331014
+      ],
+      "featured": true
+    },
+    {
+      "id": 583856,
+      "name": "𝗛𝗔𝗟𝗧𝗘𝗥 𝗡𝗘𝗖𝗞 - 𝘓𝘪𝘯𝘦𝘯 𝘮𝘪𝘯𝘪 𝘥𝘳𝘦𝘴𝘴",
+      "price": 89000,
+      "sale_price": 44500,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/461153a9-c667-4284-ad6c-8c847dc4af33.jpg",
+      "images": [
+        "https://cdn.zochil.shop/461153a9-c667-4284-ad6c-8c847dc4af33.jpg",
+        "https://cdn.zochil.shop/59ba1623-1802-4af3-a08c-253ed43a6883.jpg",
+        "https://cdn.zochil.shop/1f9914b2-45bb-4058-a775-988cfb1bb4dd.jpg"
+      ],
+      "short_description": "𝗛𝗔𝗟𝗧𝗘𝗥 𝗡𝗘𝗖𝗞 - 𝘓𝘪𝘯𝘦𝘯 𝘮𝘪𝘯𝘪 𝘥𝘳𝘦𝘴𝘴\n\n- Тааран материалтай\n- Хоолойн хэсгээ өөртөө тааруулаад уях боломжтой\n- Сул А загвартай\n- Модел 163:49 Xs-S өмссөн\n\nwww.kef.mn",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "xs-s",
+            "m-l"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        331014
+      ],
+      "featured": true
+    },
+    {
+      "id": 572975,
+      "name": "Lace tube mini dress",
+      "price": 90000,
+      "sale_price": 45000,
+      "stock": 18,
+      "image": "https://cdn.zochil.shop/2c666c76-dc41-4026-813f-3fa0539d1163.jpg",
+      "images": [
+        "https://cdn.zochil.shop/2c666c76-dc41-4026-813f-3fa0539d1163.jpg",
+        "https://cdn.zochil.shop/7eb16c0f-4e04-4a60-b31e-e963f3cec939.jpg"
+      ],
+      "short_description": "Бэйж дотортой, бие барьсан загвар. \n\nТорон кист байхгүй❣️",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "XS-S",
+            "M-L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        331014,
+        355445
+      ],
+      "featured": true
+    },
+    {
+      "id": 572973,
+      "name": "Lace tube midi dress",
+      "price": 110000,
+      "sale_price": 55000,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/58b6c87d-120d-412e-b4be-832472a58b1a.jpg",
+      "images": [
+        "https://cdn.zochil.shop/58b6c87d-120d-412e-b4be-832472a58b1a.jpg"
+      ],
+      "short_description": "Бэйж дотортой, бие барьсан загвар.\n\nТорон кист байхгүй ❣️",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "xs-s",
+            "M-L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        331014,
+        355445
+      ],
+      "featured": true
+    },
+    {
+      "id": 572969,
+      "name": "Mesh mini dress",
+      "price": 120000,
+      "sale_price": 60000,
+      "stock": 12,
+      "image": "https://cdn.zochil.shop/986c8381-db57-4f57-bc7f-c402274efa72.jpg",
+      "images": [
+        "https://cdn.zochil.shop/986c8381-db57-4f57-bc7f-c402274efa72.jpg"
+      ],
+      "short_description": "Элегант загварын dress. \nСуналттай даавуун материалтай, шинэ жилээс гадна оффис дээр blazer дотуур өмсөх боломжтой. \n\nМодель 175:56",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "xs-s",
+            "M-L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        331014,
+        355445
+      ],
+      "featured": true
+    },
+    {
+      "id": 571819,
+      "name": "Halter neck maxi dress /хар хөх/",
+      "price": 130000,
+      "sale_price": 65000,
+      "stock": 1,
+      "image": "https://cdn.zochil.shop/b6b737aa-e380-49e4-9e0a-aa8c4327aa36.jpg",
+      "images": [
+        "https://cdn.zochil.shop/b6b737aa-e380-49e4-9e0a-aa8c4327aa36.jpg",
+        "https://cdn.zochil.shop/cd35feef-e436-4227-a1ff-3061ff6772ab.jpg",
+        "https://cdn.zochil.shop/a9fc57f8-fd9c-4aa6-8feb-a84cb65a7b60.jpg"
+      ],
+      "short_description": "Энгийн бас загварлаг мөн минимал загварын Halter neck dress гарлаа. Суналт сайн, биеийг маш сайн барьж өгөх, шинэ жилээс гадна дулааны улиралд өдөр тутамдаа өмсөх боломжтой даашинз. \n\nМодель 176:58 харьцаатай.",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        331014
+      ],
+      "featured": true
+    },
+    {
+      "id": 571816,
+      "name": "Halter neck midi dress /хар хөх/",
+      "price": 90000,
+      "sale_price": 45000,
+      "stock": 1,
+      "image": "https://cdn.zochil.shop/bb2a8a7f-af0f-4db8-a662-f91414a3d0d5.jpg",
+      "images": [
+        "https://cdn.zochil.shop/bb2a8a7f-af0f-4db8-a662-f91414a3d0d5.jpg",
+        "https://cdn.zochil.shop/15c9ab26-52ef-4f9c-947c-bd1da49a96ed.jpg",
+        "https://cdn.zochil.shop/bbcc5546-dbcd-4c4b-ac02-f591c0fb8fc3.jpg",
+        "https://cdn.zochil.shop/282fe4c0-e740-4c37-a41b-f8067aaa5bb7.jpg"
+      ],
+      "short_description": "Энгийн бас загварлаг мөн минимал загварын Halter neck dress гарлаа. Суналт сайн, биеийг маш сайн барьж өгөх, шинэ жилээс гадна дулааны улиралд өдөр тутамдаа өмсөх боломжтой даашинз. \n\nХар, хөх, улаан гээд 3 өнгөөр, mini, midi, maxi гээд 3 урттай байгаа. \n\nS size модель 173:55, L size модель 154:70 харьцаатай.",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        331014,
+        355445
+      ],
+      "featured": true
+    },
+    {
+      "id": 571813,
+      "name": "Halter neck mini dress /хар хөх/",
+      "price": 70000,
+      "sale_price": 35000,
+      "stock": 4,
+      "image": "https://cdn.zochil.shop/8bc3b9b9-c1aa-4b8a-b42a-734b1d4bdd2a.jpg",
+      "images": [
+        "https://cdn.zochil.shop/8bc3b9b9-c1aa-4b8a-b42a-734b1d4bdd2a.jpg",
+        "https://cdn.zochil.shop/daedb3ad-0ef3-405e-9220-716c1ccc2e46.jpg",
+        "https://cdn.zochil.shop/1bfec02f-93ee-411a-b002-2dee34945bb3.jpg",
+        "https://cdn.zochil.shop/0a81772b-a94d-461a-ba90-4bc0d1ff0e84.jpg"
+      ],
+      "short_description": "Энгийн бас загварлаг мөн минимал загварын Halter neck dress гарлаа. Суналт сайн, биеийг маш сайн барьж өгөх, шинэ жилээс гадна дулааны улиралд өдөр тутамдаа өмсөх боломжтой даашинз. \n\nХар, хөх, улаан гээд 3 өнгөөр, mini, midi, maxi гээд 3 урттай байгаа. \n\nS size модель 173:55 харьцаатай.",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        331014,
+        355445
+      ],
+      "featured": true
+    },
+    {
+      "id": 571811,
+      "name": "Halter neck mini dress",
+      "price": 70000,
+      "sale_price": 35000,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/b520a658-bc36-4d83-9f20-a166ef12decd.jpg",
+      "images": [
+        "https://cdn.zochil.shop/b520a658-bc36-4d83-9f20-a166ef12decd.jpg",
+        "https://cdn.zochil.shop/c7699450-d8eb-456f-8fe3-9d4ed6b7226d.jpg",
+        "https://cdn.zochil.shop/3bb2170d-fcf7-47c6-b288-f3902776ddf8.jpg",
+        "https://cdn.zochil.shop/dc9157cc-997f-4fd1-8431-810295eee65a.jpg"
+      ],
+      "short_description": "Энгийн бас загварлаг мөн минимал загварын Halter neck dress гарлаа. Суналт сайн, биеийг маш сайн барьж өгөх, шинэ жилээс гадна дулааны улиралд өдөр тутамдаа өмсөх боломжтой даашинз. \n\nХар, хөх, улаан гээд 3 өнгөөр, mini, midi, maxi гээд 3 урттай байгаа. \n\nS size модель 173:55 харьцаатай.",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        331014
+      ],
+      "featured": true
+    },
+    {
+      "id": 571810,
+      "name": "Tube maxi dress",
+      "price": 130000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/055e208b-0106-4ac1-8f0a-7c7050c828c0.jpg",
+      "images": [
+        "https://cdn.zochil.shop/055e208b-0106-4ac1-8f0a-7c7050c828c0.jpg",
+        "https://cdn.zochil.shop/e6585114-8bca-4b73-af2b-09aaa1d493d8.jpg",
+        "https://cdn.zochil.shop/97609277-9485-4996-866e-08c3d64d525f.jpg"
+      ],
+      "short_description": "Sexy бүсгүйчүүддээ зориулан Tube maxi dress гаргалаа. Суналт сайн, биеийг маш сайн барьж өгөх даашинз маань хар, хөх, улаан гээд 3 өнгөөр гарлаа. \n\nМодель 176:58 харьцаатай.",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183
+      ],
+      "featured": true
+    },
+    {
+      "id": 571808,
+      "name": "Tube maxi dress",
+      "price": 130000,
+      "sale_price": 65000,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/9698a05f-1c96-418c-9add-a948fd945296.jpg",
+      "images": [
+        "https://cdn.zochil.shop/9698a05f-1c96-418c-9add-a948fd945296.jpg",
+        "https://cdn.zochil.shop/20150466-4d04-4646-8fc2-066bde179550.jpg",
+        "https://cdn.zochil.shop/29533c84-af03-40d3-a217-989e1f419dd4.jpg",
+        "https://cdn.zochil.shop/d6ca5dbf-0646-45f0-9d55-a3ce1def6ab5.jpg",
+        "https://cdn.zochil.shop/d8cb6378-5ebc-4d91-948a-99e8fbc9a458.jpg",
+        "https://cdn.zochil.shop/24091e18-968a-4576-b9fa-de9914073db6.jpg"
+      ],
+      "short_description": "Sexy бүсгүйчүүддээ зориулан Tube maxi dress гаргалаа. Суналт сайн, биеийг маш сайн барьж өгөх даашинз маань хар, хөх, улаан гээд 3 өнгөөр гарлаа. \n\nS size модель 173:55, L size модель 154:70 харьцаатай.",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": true
+    },
+    {
+      "id": 571804,
+      "name": "Puff sleeve dress /хөх/",
+      "price": 110000,
+      "sale_price": 55000,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/03a10562-77a2-4218-8134-780b1167e91d.jpg",
+      "images": [
+        "https://cdn.zochil.shop/03a10562-77a2-4218-8134-780b1167e91d.jpg",
+        "https://cdn.zochil.shop/c7882f34-6de1-4432-b110-bbe0ec1b6bf4.jpg",
+        "https://cdn.zochil.shop/1156129f-70c1-4ace-8567-d56157e830a6.jpg"
+      ],
+      "short_description": "Маш эмэгтэйлэг, гүнж шиг мэдрэмж өгөх даашинз. Зөвхөн шинэ жил гэлтгүй төрөл бүрийн арга хэмжээ, улирал харгалзахгүй тохируулан өмсөх боломжтой.\n\nБиед тухтай, галбирын өөг дарах загвар. \n\nУлаан, хөх, хар, цагаан гэх 4 өнгөний сонголттой. \n\nS size модель 173:55, L size модель 154:70 харьцаатай.",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": true
+    },
+    {
+      "id": 571798,
+      "name": "Puff sleeve dress",
+      "price": 110000,
+      "sale_price": 55000,
+      "stock": 1,
+      "image": "https://cdn.zochil.shop/c5eefebe-e0dd-4478-aed4-2ad05d281739.jpg",
+      "images": [
+        "https://cdn.zochil.shop/c5eefebe-e0dd-4478-aed4-2ad05d281739.jpg",
+        "https://cdn.zochil.shop/c3590622-3f7d-4cd7-bcaf-594eabec34ee.jpg",
+        "https://cdn.zochil.shop/da73bf1a-06be-4d11-8e59-b6c9b86075c0.jpg",
+        "https://cdn.zochil.shop/a3ca7908-8dd1-4dff-a326-f97c553c651e.jpg"
+      ],
+      "short_description": "Маш эмэгтэйлэг, гүнж шиг мэдрэмж өгөх даашинз. Зөвхөн шинэ жил гэлтгүй төрөл бүрийн арга хэмжээ, улирал харгалзахгүй тохируулан өмсөх боломжтой.\n\nБиед тухтай, галбирын өөг дарах загвар. \n\nУлаан, хөх, хар, цагаан гэх 4 өнгөний сонголттой. \n\nS size модель 173:55, L size модель 154:70 харьцаатай.",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": true
+    },
+    {
+      "id": 522316,
+      "name": "OVERSIZED SHIRT",
+      "price": 99000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/5deda154-fcbd-4876-a93f-c8dc62a52f81.jpg",
+      "images": [
+        "https://cdn.zochil.shop/5deda154-fcbd-4876-a93f-c8dc62a52f81.jpg",
+        "https://cdn.zochil.shop/ce775e7c-a82d-41f3-a1b2-6f42f106a5cc.jpg",
+        "https://cdn.zochil.shop/4215b5f3-591a-4078-9d29-1e7cb2b41f58.jpg",
+        "https://cdn.zochil.shop/59dfec7b-86e4-4563-9e97-34be4035e089.jpg"
+      ],
+      "short_description": "• Энгийн сорочка-с том захтай, урт ханцуйтай, Oversized - сул загвартай\n• Европ өмсгөлтэй \n•  100% COTTON \n• Модел хэмжээ 175:49 M size өмссөн",
+      "options": [
+        {
+          "title": "SIZE",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        182509
+      ],
+      "featured": true
+    },
+    {
+      "id": 501729,
+      "name": "Lace ruffle skirt",
+      "price": 55000,
+      "sale_price": 27500,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/62b08581-05cd-4e1b-bc11-8ae2fcc207a6.jpg",
+      "images": [
+        "https://cdn.zochil.shop/62b08581-05cd-4e1b-bc11-8ae2fcc207a6.jpg",
+        "https://cdn.zochil.shop/88a12afe-a9ad-4afd-a993-6a8aff19db33.jpg",
+        "https://cdn.zochil.shop/83d422cb-a45c-4da9-98ec-7ccbdb5f513f.jpg",
+        "https://cdn.zochil.shop/a1e2d4ab-3d79-4947-8cfc-217a79de74d5.jpg",
+        "https://cdn.zochil.shop/6104557d-a83f-48f8-9305-11b42fbae55e.jpg",
+        "https://cdn.zochil.shop/225cb5a6-26ab-4707-9987-37cf524f8283.jpg"
+      ],
+      "short_description": "- Топ болгож өмсөж болно\n- Зөөлөн торон материалтай\n- Европ өмсгөлтэй\n- Модел 172:49",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733,
+        331014
+      ],
+      "featured": true
+    },
+    {
+      "id": 501450,
+      "name": "Brallete",
+      "price": 30000,
+      "sale_price": null,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/96a0ccc9-727d-4273-817d-d3c9045a3622.jpg",
+      "images": [
+        "https://cdn.zochil.shop/96a0ccc9-727d-4273-817d-d3c9045a3622.jpg",
+        "https://cdn.zochil.shop/3b429c70-b81b-473e-a73b-9acba4678c9b.jpg",
+        "https://cdn.zochil.shop/a3fc698e-0da9-49e3-a02e-d50a478a0a42.jpg"
+      ],
+      "short_description": "- Саатай материалтай\n- Европ өмсгөлтэй",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3181
+      ],
+      "featured": true
+    },
+    {
+      "id": 430036,
+      "name": "Gift box",
+      "price": 10000,
+      "sale_price": null,
+      "stock": 10,
+      "image": "https://cdn.zochil.shop/071e016e-c6ce-46b3-abf7-d0ca5d4d2b94.jpg",
+      "images": [
+        "https://cdn.zochil.shop/071e016e-c6ce-46b3-abf7-d0ca5d4d2b94.jpg",
+        "https://cdn.zochil.shop/ceba4c8c-4f66-4e46-8cee-4bc1bea0b614.jpg",
+        "https://cdn.zochil.shop/6858c786-57a6-4175-bde2-0371483e4579.jpg",
+        "https://cdn.zochil.shop/b6535bc0-c287-4aa5-963f-b8a5af72d806.jpg"
+      ],
+      "short_description": "Цаасан хайрцаг\n\n- 360х280мм харьцаатай\n- Амыг нь наачихдаг тул бэлэг авах хүн лацыг нь тайлах байдлаар онгойлгоно.\n- Just for you гэсэн туузан чимэглэлтэй.",
+      "options": [],
+      "category_ids": [
+        8786,
+        12879
+      ],
+      "featured": true
+    },
+    {
+      "id": 410901,
+      "name": "Lace puff sleeve top",
+      "price": 60000,
+      "sale_price": 30000,
+      "stock": 4,
+      "image": "https://cdn.zochil.shop/0fec225e-a951-4c4d-ae76-3abf83396c31.jpg",
+      "images": [
+        "https://cdn.zochil.shop/0fec225e-a951-4c4d-ae76-3abf83396c31.jpg",
+        "https://cdn.zochil.shop/5ad1944c-1c86-4e50-bcb8-b6da92606ed0.jpg"
+      ],
+      "short_description": "• Бөмбөгөр ханцуйтай дан торон цамц\n• Free size /L хүртэл таарна/\n• Силк ороолт тусдаа",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS-M"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185,
+        3185,
+        331014
+      ],
+      "featured": true
+    },
+    {
+      "id": 410058,
+      "name": "Silk scarf",
+      "price": 10000,
+      "sale_price": null,
+      "stock": 117,
+      "image": "https://cdn.zochil.shop/eb7a3941-0b72-4440-9d7b-9a51ca21b529.jpg",
+      "images": [
+        "https://cdn.zochil.shop/eb7a3941-0b72-4440-9d7b-9a51ca21b529.jpg",
+        "https://cdn.zochil.shop/5d1c7489-979c-4ab8-8bb5-10898dbc3b7d.jpg",
+        "https://cdn.zochil.shop/de888695-efdc-46a5-bba2-afbcd5d1d542.jpg",
+        "https://cdn.zochil.shop/d6424c13-c7b4-428f-835d-c59fb9159507.jpg"
+      ],
+      "short_description": "1,4м урттай\n7см өргөнтэй\nХар, цагаан өнгө байгаа",
+      "options": [
+        {
+          "title": "color",
+          "values": [
+            "WHITE",
+            "BLACK"
+          ]
+        }
+      ],
+      "category_ids": [
+        8786
+      ],
+      "featured": true
+    },
+    {
+      "id": 280147,
+      "name": "KNIT SKIRT",
+      "price": 60000,
+      "sale_price": 30000,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/bd7258ee-9bb4-47a7-883c-3c807feed257.jpg",
+      "images": [
+        "https://cdn.zochil.shop/bd7258ee-9bb4-47a7-883c-3c807feed257.jpg",
+        "https://cdn.zochil.shop/46312930-e2e5-4629-a114-78977b00b975.jpg",
+        "https://cdn.zochil.shop/cb8d6738-f3bc-4c8e-b937-1863a9ff955f.jpg",
+        "https://cdn.zochil.shop/093a9e6f-d4d6-4c88-ab09-ce69ca03c5da.jpg"
+      ],
+      "short_description": "",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            " xs-s",
+            "m-l"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733,
+        331014
+      ],
+      "featured": true
+    },
+    {
+      "id": 1004765,
+      "name": "Turtleneck Elle top /Grey /",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 11,
+      "image": "https://cdn.zochil.shop/d497fad5-5476-429b-98ba-0b766d0471ab.jpg",
+      "images": [
+        "https://cdn.zochil.shop/d497fad5-5476-429b-98ba-0b766d0471ab.jpg",
+        "https://cdn.zochil.shop/5e8fb2a3-e863-4bfd-aa05-d993c9432609.jpg",
+        "https://cdn.zochil.shop/2d20cd5e-d260-42c4-a059-279fd2666a49.jpg",
+        "https://cdn.zochil.shop/97b9ead7-e027-4277-9703-a67660dbbde4.jpg",
+        "https://cdn.zochil.shop/75d22328-9278-46ed-bf53-a08590770ec1.jpg",
+        "https://cdn.zochil.shop/6b0212de-d693-4afc-bf75-9fd20dfa45e0.jpg",
+        "https://cdn.zochil.shop/96945704-a950-438a-9a1c-d84339e8d1ea.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 1004763,
+      "name": "Turtleneck Elle top /Brown/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 15,
+      "image": "https://cdn.zochil.shop/a6ee0f7f-d599-463b-800f-f5358bcf9403.jpg",
+      "images": [
+        "https://cdn.zochil.shop/a6ee0f7f-d599-463b-800f-f5358bcf9403.jpg",
+        "https://cdn.zochil.shop/c2062098-c337-40ec-8d0b-3e7881c00e73.jpg",
+        "https://cdn.zochil.shop/4c57be95-6304-478b-94dc-015b76b1a07d.jpg",
+        "https://cdn.zochil.shop/83e428bb-df51-40ea-995f-d3534fd5765a.jpg",
+        "https://cdn.zochil.shop/aa85f8ee-1ef9-4d77-b37a-f8dca781c664.jpg",
+        "https://cdn.zochil.shop/b622b138-b56b-4a47-9ef1-817f1f330940.jpg",
+        "https://cdn.zochil.shop/d9c68b69-9cec-4ee1-aa08-50deabc981ac.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 1004761,
+      "name": "Turtleneck Elle top /Black/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 9,
+      "image": "https://cdn.zochil.shop/ccc812ca-7ed0-4d45-ac1b-5ac441ea67ae.jpg",
+      "images": [
+        "https://cdn.zochil.shop/ccc812ca-7ed0-4d45-ac1b-5ac441ea67ae.jpg",
+        "https://cdn.zochil.shop/5ad7334d-def2-402b-81df-3c6e1daa8a5d.jpg",
+        "https://cdn.zochil.shop/2f61b26e-7324-41c1-bc2a-0b071f2e56ce.jpg",
+        "https://cdn.zochil.shop/a67e9d65-01e7-44c8-89be-585bdd3338a1.jpg",
+        "https://cdn.zochil.shop/06cf940d-660a-4e68-b9c5-a70ca9678759.jpg",
+        "https://cdn.zochil.shop/d569cbd2-9c78-4dc1-9e6f-50474131f655.jpg",
+        "https://cdn.zochil.shop/b7f35fc3-166b-4b50-8f49-982486bbbc9b.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 1004759,
+      "name": "Turtleneck Elle top /White/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/4fac8999-82e4-4756-9c05-c930df0e2ce1.jpg",
+      "images": [
+        "https://cdn.zochil.shop/4fac8999-82e4-4756-9c05-c930df0e2ce1.jpg",
+        "https://cdn.zochil.shop/a1078f44-0c87-4065-bdf2-36d0a558830e.jpg",
+        "https://cdn.zochil.shop/92c0fc6c-f4e1-494b-a8f1-4aba869a1ad8.jpg",
+        "https://cdn.zochil.shop/bf146b62-fe33-4bf4-ac80-2ca64447e275.jpg",
+        "https://cdn.zochil.shop/fe066d5e-591b-42e5-b144-658c33c843a7.jpg",
+        "https://cdn.zochil.shop/5ccd9566-2299-4908-a2dc-861236399f67.jpg",
+        "https://cdn.zochil.shop/d57f6b3f-63e0-4d95-b810-d3a0804f324f.jpg"
+      ],
+      "short_description": "Суганы мах нууж өгдөг хоолойтой цамц маань өмнөх загвараас:\n- материал нь өөрчлөгдөж, илүү зөөлөн, суналт сайтай, дулаан болсон\n- Илүү өндөр, бариу хоолойн хийц нь нугарч унахгүй, цэгцтэй, загварлаг төрхийг бүрдүүлнэ. \n- Биеийн галбир дагуу барьж, илүү тухтай боллоо\n\nУрт: Тааз хүртэлх урттай тул дангаар болон давхарлан өмсөхөд тохиромжтой.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 1000857,
+      "name": "Oversized RUGBY POLO SHIRT",
+      "price": 119000,
+      "sale_price": null,
+      "stock": 13,
+      "image": "https://cdn.zochil.shop/20492812-c315-4be5-958d-20755a5f0035.jpg",
+      "images": [
+        "https://cdn.zochil.shop/20492812-c315-4be5-958d-20755a5f0035.jpg",
+        "https://cdn.zochil.shop/81721c82-3f6c-4256-9c39-8feaae81c2bc.jpg",
+        "https://cdn.zochil.shop/4d2d865a-cadb-4a7f-9436-faf104ba51e1.jpg",
+        "https://cdn.zochil.shop/1a4e7b4b-de3e-4ab7-9134-fb654b2ff730.jpg"
+      ],
+      "short_description": "Зөөлөн, биед эвтэйхэн материалтай, сул чөлөөтэй эсгүүртэй поло цамц. Судалтай загвар нь өдөр тутмын хувцаслалтад өнгө нэмэхийн зэрэгцээ жийнс, юбка, шорттой амархан хослоно.\n\n• Сул чөлөөтэй эсгүүр\n• Поло зах\n• Судалтай загвар\n• Өдөр тутам өмсөхөд тохиромжтой\nModel 173:56 M size өмссөн\n-M size  70k \n-L size 80kg хүртэл таарна 🤗",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 1000856,
+      "name": "Oversized RUGBY POLO SHIRT",
+      "price": 119000,
+      "sale_price": null,
+      "stock": 11,
+      "image": "https://cdn.zochil.shop/b8edb319-9eea-468d-aa91-1bd0be3b509c.jpg",
+      "images": [
+        "https://cdn.zochil.shop/b8edb319-9eea-468d-aa91-1bd0be3b509c.jpg",
+        "https://cdn.zochil.shop/447b87ab-8528-40e1-aab4-992555eb33ac.jpg",
+        "https://cdn.zochil.shop/ab9b9460-5e23-4393-8816-7e80ef727eea.jpg",
+        "https://cdn.zochil.shop/46026733-d842-4435-92e1-6df57f078d82.jpg"
+      ],
+      "short_description": "Зөөлөн, биед эвтэйхэн материалтай, сул чөлөөтэй эсгүүртэй поло цамц. Судалтай загвар нь өдөр тутмын хувцаслалтад өнгө нэмэхийн зэрэгцээ жийнс, юбка, шорттой амархан хослоно.\n\n• Сул чөлөөтэй эсгүүр\n• Поло зах\n• Судалтай загвар\n• Өдөр тутам өмсөхөд тохиромжтой\nModel 173:56 M size өмссөн\n-M size  70k \n-L size 80kg хүртэл таарна 🤗",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 1000850,
+      "name": "Oversized RUGBY POLO SHIRT",
+      "price": 119000,
+      "sale_price": null,
+      "stock": 7,
+      "image": "https://cdn.zochil.shop/9f986ec7-00b2-485d-b7e3-6b4602cb0840.jpg",
+      "images": [
+        "https://cdn.zochil.shop/9f986ec7-00b2-485d-b7e3-6b4602cb0840.jpg",
+        "https://cdn.zochil.shop/4479b307-ae1d-4dbe-b94a-1bdb038ae369.jpg",
+        "https://cdn.zochil.shop/a7ff408b-875f-4112-a596-2990f11b1632.jpg",
+        "https://cdn.zochil.shop/9d58316b-4b1d-4f8f-ac7d-d7a8b2a6a3d0.jpg",
+        "https://cdn.zochil.shop/fcd081c8-802a-4357-a5d2-65ce02e0d7b1.jpg",
+        "https://cdn.zochil.shop/ae1cd782-8942-4c87-9e49-a9af28c3beb2.jpg"
+      ],
+      "short_description": "Зөөлөн, биед эвтэйхэн материалтай, сул чөлөөтэй эсгүүртэй поло цамц. Судалтай загвар нь өдөр тутмын хувцаслалтад өнгө нэмэхийн зэрэгцээ жийнс, юбка, шорттой амархан хослоно.\n\n• Сул чөлөөтэй эсгүүр\n• Поло зах\n• Судалтай загвар\n• Өдөр тутам өмсөхөд тохиромжтой\nModel 173:56 M size өмссөн\n-M size  70k \n-L size 80kg хүртэл таарна 🤗",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 997759,
+      "name": "R BASIC LONG SLEEVE TOP",
+      "price": 65000,
+      "sale_price": null,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/71cfccc4-9cc1-4474-8f05-653419a94710.jpg",
+      "images": [
+        "https://cdn.zochil.shop/71cfccc4-9cc1-4474-8f05-653419a94710.jpg",
+        "https://cdn.zochil.shop/ab648763-c16c-44df-a1fb-87d9761d41c0.jpg",
+        "https://cdn.zochil.shop/672ee917-eb7f-4052-812e-6b60fbb70dcc.jpg",
+        "https://cdn.zochil.shop/bdc5a287-222f-4b2c-bd07-5ed223ba182e.jpg",
+        "https://cdn.zochil.shop/05de8f6f-3548-454e-aa9f-c3e352197a30.jpg",
+        "https://cdn.zochil.shop/d967ae71-4df0-4b48-8665-18b14e349918.jpg",
+        "https://cdn.zochil.shop/1d29ea25-23c7-46f7-9de1-879b618ebf3f.jpg"
+      ],
+      "short_description": "Regular BASICS LONG SLEEVE TOP\n\nӨдөр тутмын хэрэглээнд зориулсан шинэчлэгдсэн Regular Fit загвар.\n\n* Суналттай, зөөлөн материалтай\n     - 93%-ийн цэвэр даавуу 7% спандекс\n* Хэлбэрээ хадгалах давхар оёдолтой зах\n* Бэлхүүс тодотгосон эсгүүр\nЭнгийн атлаа цэгцтэй төрхийг бүрдүүлэх өдөр тутмын BASIC.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 997758,
+      "name": "R BASIC LONG SLEEVE TOP",
+      "price": 65000,
+      "sale_price": null,
+      "stock": 4,
+      "image": "https://cdn.zochil.shop/3fa6a620-1659-45da-b692-7ecdb0ae0130.jpg",
+      "images": [
+        "https://cdn.zochil.shop/3fa6a620-1659-45da-b692-7ecdb0ae0130.jpg",
+        "https://cdn.zochil.shop/61edb5f9-ad05-403e-a1d1-3a76c5505820.jpg",
+        "https://cdn.zochil.shop/19f35c32-af78-4a24-bf58-f51df05f2eac.jpg",
+        "https://cdn.zochil.shop/8c3bb2ba-75dc-44c7-98c1-b01d0372de5f.jpg",
+        "https://cdn.zochil.shop/2fc8a31f-4854-4328-80aa-ec03509caeb2.jpg"
+      ],
+      "short_description": "Regular BASICS LONG SLEEVE TOP\n\nӨдөр тутмын хэрэглээнд зориулсан шинэчлэгдсэн Regular Fit загвар.\n\n* Суналттай, зөөлөн материалтай\n     - 93%-ийн цэвэр даавуу 7% спандекс\n* Хэлбэрээ хадгалах давхар оёдолтой зах\n* Бэлхүүс тодотгосон эсгүүр\nЭнгийн атлаа цэгцтэй төрхийг бүрдүүлэх өдөр тутмын BASIC.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 997756,
+      "name": "R BASIC TEE",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/9b4e1119-5f6a-4914-b117-a0f178b3d554.jpg",
+      "images": [
+        "https://cdn.zochil.shop/9b4e1119-5f6a-4914-b117-a0f178b3d554.jpg",
+        "https://cdn.zochil.shop/8d7ad17a-d8ed-4ddd-b9ea-304db9d85ead.jpg",
+        "https://cdn.zochil.shop/f75856c0-744a-4190-bcc8-07d4ae7629ae.jpg",
+        "https://cdn.zochil.shop/2819d1e5-8a11-49c9-85b1-4ad0f0ba550e.jpg"
+      ],
+      "short_description": "Regular BASICS TEE\n\nӨдөр тутмын хэрэглээнд зориулсан шинэчлэгдсэн Regular Fit загвар.\n\n* Суналттай, зөөлөн материалтай\n     - 93%-ийн цэвэр даавуу 7% спандекс\n* Хэлбэрээ хадгалах давхар оёдолтой зах\n* Бэлхүүс тодотгосон эсгүүр\nЭнгийн атлаа цэгцтэй төрхийг бүрдүүлэх өдөр тутмын BASIC.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 997755,
+      "name": "R BASIC TEE",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 12,
+      "image": "https://cdn.zochil.shop/a7f8ecc4-b697-41f0-970e-faf23576781c.jpg",
+      "images": [
+        "https://cdn.zochil.shop/a7f8ecc4-b697-41f0-970e-faf23576781c.jpg",
+        "https://cdn.zochil.shop/d9caf388-edd8-40fe-8962-63a0b087529d.jpg",
+        "https://cdn.zochil.shop/a094c061-92c0-4e2a-bd95-1df5db2b1503.jpg",
+        "https://cdn.zochil.shop/508eb317-4e20-43d7-9a5a-5340f29628cf.jpg"
+      ],
+      "short_description": "Regular BASICS TEE\n\nӨдөр тутмын хэрэглээнд зориулсан шинэчлэгдсэн Regular Fit загвар.\n\n* Суналттай, зөөлөн материалтай\n     - 93%-ийн цэвэр даавуу 7% спандекс\n* Хэлбэрээ хадгалах давхар оёдолтой зах\n* Бэлхүүс тодотгосон эсгүүр\nЭнгийн атлаа цэгцтэй төрхийг бүрдүүлэх өдөр тутмын BASIC.\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 982186,
+      "name": "S BASIC TEE",
+      "price": 50000,
+      "sale_price": null,
+      "stock": 4,
+      "image": "https://cdn.zochil.shop/97c38bcc-e824-4c9e-8801-a613fdec868c.jpg",
+      "images": [
+        "https://cdn.zochil.shop/97c38bcc-e824-4c9e-8801-a613fdec868c.jpg",
+        "https://cdn.zochil.shop/28cdfc6f-4f7d-4719-8946-43e30e6f13f0.jpg",
+        "https://cdn.zochil.shop/5d5fbd8f-60e1-4708-835e-c530c5bbc579.jpg",
+        "https://cdn.zochil.shop/8e88b71a-98e4-4221-b484-31da7bff158e.jpg",
+        "https://cdn.zochil.shop/42788245-a8b5-4df7-b6f9-e1fbd86df470.jpg"
+      ],
+      "short_description": "SLIM BASICS TEE\n\nӨдөр тутмын хэрэглээнд зориулсан шинэчлэгдсэн Slim Fit загвар.\n\n* Суналттай, зөөлөн материалтай\n     - 93%-ийн цэвэр даавуу 7% спандекс\n* Хэлбэрээ хадгалах давхар оёдолтой зах\n* Бэлхүүс тодотгосон эсгүүр\nЭнгийн атлаа цэгцтэй төрхийг бүрдүүлэх өдөр тутмын BASIC.\nModel 160/44 XS\n            155/74 L өмссөн .",
+      "options": [
+        {
+          "title": "SIZE",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 978033,
+      "name": "COZY PANTS /дангаараа/",
+      "price": 119000,
+      "sale_price": null,
+      "stock": 4,
+      "image": "https://cdn.zochil.shop/05f8c718-ad19-4412-9468-be9a747e59fc.jpg",
+      "images": [
+        "https://cdn.zochil.shop/05f8c718-ad19-4412-9468-be9a747e59fc.jpg",
+        "https://cdn.zochil.shop/dededcd8-6d3f-4b30-8065-4ec8d4d763ea.jpg",
+        "https://cdn.zochil.shop/5b5707c2-5482-4681-b806-83f5b4e081db.jpg",
+        "https://cdn.zochil.shop/372fb1b2-fa24-4739-832b-b49f6d9ea003.jpg",
+        "https://cdn.zochil.shop/a53b94ea-479a-4bbb-8f45-29b7dc6dc747.jpg"
+      ],
+      "short_description": "Материал: модал, даавуу болон тэнсэл материалын холимог орцтой\nМэдрэмж: Уналттай, хөдөлгөөнд намирсан, биед наалдахгүйгээр гулгасан мэдрэмжтэй \nӨмсгөл: Сул, том өмсгөлтэй\nModel 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378
+      ],
+      "featured": false
+    },
+    {
+      "id": 976299,
+      "name": "OVERSIZED BASIC TOP /navy blue/",
+      "price": 69000,
+      "sale_price": null,
+      "stock": 12,
+      "image": "https://cdn.zochil.shop/5c01b2fe-1f3c-443a-8242-aa11e286064c.jpg",
+      "images": [
+        "https://cdn.zochil.shop/5c01b2fe-1f3c-443a-8242-aa11e286064c.jpg",
+        "https://cdn.zochil.shop/fd27836a-9e60-4290-b303-6bce1a18be1d.jpg",
+        "https://cdn.zochil.shop/567f44d1-78a7-43f8-8968-e6da6cfb735d.jpg",
+        "https://cdn.zochil.shop/410ce9c7-1508-4400-a6cb-c9a80929b63b.jpg",
+        "https://cdn.zochil.shop/9a80abcd-72f7-4b23-84ce-429d1c62c30e.jpg",
+        "https://cdn.zochil.shop/ae4e0fd5-8cb4-4026-81ad-49f18ee9b4e4.jpg"
+      ],
+      "short_description": "•Суналттай , Зөөлөн даавуун материалтай \n•Мөр унасан сул загвартай \n•Ажил ,хичээл, чөлөөт цаг бүхий л үед төрөл бүрийн look бүрдүүлэн өмсөх боломжтой \n Model 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        182509
+      ],
+      "featured": false
+    },
+    {
+      "id": 976296,
+      "name": "STRIPED BASIC TOP /хөх судалтай/",
+      "price": 69000,
+      "sale_price": null,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/285bc032-d4e2-4c4a-b757-22aa222edb0a.jpg",
+      "images": [
+        "https://cdn.zochil.shop/285bc032-d4e2-4c4a-b757-22aa222edb0a.jpg",
+        "https://cdn.zochil.shop/be7e7354-4d0a-4a94-8ab5-588daeadf9cf.jpg"
+      ],
+      "short_description": "•Суналттай , Зөөлөн даавуун материалтай \n•Мөр унасан сул загвартай \n•Ажил ,хичээл, чөлөөт цаг бүхий л үед төрөл бүрийн look бүрдүүлэн өмсөх боломжтой \n Model 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        182509
+      ],
+      "featured": false
+    },
+    {
+      "id": 976295,
+      "name": "Striped BASIC TOP /Хөх/",
+      "price": 69000,
+      "sale_price": null,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/ed4e905a-7d68-4b4a-96cc-f2a8adca9929.jpg",
+      "images": [
+        "https://cdn.zochil.shop/ed4e905a-7d68-4b4a-96cc-f2a8adca9929.jpg",
+        "https://cdn.zochil.shop/14810f3b-3a06-45c0-bb9b-34db8eceb5c5.jpg",
+        "https://cdn.zochil.shop/258ce974-96f6-4c54-b5f4-5da277b88679.jpg",
+        "https://cdn.zochil.shop/aee074e6-5891-45b4-87c4-2a72fbe2406d.jpg",
+        "https://cdn.zochil.shop/bffa1fb8-7048-417c-aa38-39f97a197c26.jpg"
+      ],
+      "short_description": "•Суналттай , Зөөлөн даавуун материалтай \n•Мөр унасан сул загвартай \n•Ажил ,хичээл, чөлөөт цаг бүхий л үед төрөл бүрийн look бүрдүүлэн өмсөх боломжтой \n Model 173:56 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        182509
+      ],
+      "featured": false
+    },
+    {
+      "id": 956121,
+      "name": "Striped skort V2 /хөх/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 17,
+      "image": "https://cdn.zochil.shop/e03fad14-0286-48c6-b577-480d32029e8b.jpg",
+      "images": [
+        "https://cdn.zochil.shop/e03fad14-0286-48c6-b577-480d32029e8b.jpg",
+        "https://cdn.zochil.shop/1cefd817-6709-42d2-9d48-b9cc5d8237fd.jpg",
+        "https://cdn.zochil.shop/aace2178-087e-4277-9bd7-9ff58523efcd.jpg"
+      ],
+      "short_description": "Загварлаг, хажуудаа оноотой skort.\n\nОрчин үеийн мэдрэмжийг нэмэх бөгөөд хээ нь классик, хэрнээ өвөрмөц байдлыг илтгэнэ. \n\nБие барьсан цамц эсвэл сул свитертэй хослуулбал төгс зохицно. \n\nМодель: \n173:53 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            " XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": false
+    },
+    {
+      "id": 956119,
+      "name": "Striped skort V2 /",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 27,
+      "image": "https://cdn.zochil.shop/410fe19c-2622-4a65-959c-0ccae1bfc2f8.jpg",
+      "images": [
+        "https://cdn.zochil.shop/410fe19c-2622-4a65-959c-0ccae1bfc2f8.jpg",
+        "https://cdn.zochil.shop/7c0fc9ec-140c-4cb0-a523-a4adf05c7f05.jpg",
+        "https://cdn.zochil.shop/247f8310-f8f9-4b2b-ae57-6763feb0f76d.jpg",
+        "https://cdn.zochil.shop/4ec863c0-e077-495c-ae2f-33b3fa4d825f.jpg"
+      ],
+      "short_description": "Загварлаг, хажуудаа оноотой skort.\n\nОрчин үеийн мэдрэмжийг нэмэх бөгөөд хээ нь классик, хэрнээ өвөрмөц байдлыг илтгэнэ. \n\nБие барьсан цамц эсвэл сул свитертэй хослуулбал төгс зохицно. \n\nМодель: \n173:53 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [],
+      "featured": false
+    },
+    {
+      "id": 955312,
+      "name": "Oversized shirt",
+      "price": 99000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/6cea01d6-a58d-44df-b368-6af99376cf50.jpg",
+      "images": [
+        "https://cdn.zochil.shop/6cea01d6-a58d-44df-b368-6af99376cf50.jpg",
+        "https://cdn.zochil.shop/907d5ee4-0a3b-453a-b647-8f8d5f66bbc3.jpg",
+        "https://cdn.zochil.shop/a2a9ecd1-66d9-4d2c-95c9-3de328a405cc.jpg",
+        "https://cdn.zochil.shop/b511803c-f790-4bba-83f1-9e4548dffd88.jpg"
+      ],
+      "short_description": "•Уналттай намирсан материалтай   •Oversized - сул загвартай\n• Европ өмсгөлтэй\n•Оффис болон чөлөөт загвартай тул загварчлан өмсөх боломжтой\n-Модел 173:52 XS болон S өмссөн.\nБага зэрэг Oversized байдлаар өмсөхийг хүсвэл нэг size том сонгохыг зөвлөж байна ☺️",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        182509
+      ],
+      "featured": false
+    },
+    {
+      "id": 955311,
+      "name": "Oversized shirt",
+      "price": 99000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/700aa1ee-e186-488b-af94-238f3c34111f.jpg",
+      "images": [
+        "https://cdn.zochil.shop/700aa1ee-e186-488b-af94-238f3c34111f.jpg",
+        "https://cdn.zochil.shop/15a10cfe-6287-4565-a289-1a5e175e1bb5.jpg",
+        "https://cdn.zochil.shop/1404c939-da4c-49ef-903b-7b65ca20d16c.jpg",
+        "https://cdn.zochil.shop/f7ba48b5-6428-4401-8afa-85f4521807e7.jpg",
+        "https://cdn.zochil.shop/1ff4e1ba-2856-4ef1-aabe-758353744c21.jpg",
+        "https://cdn.zochil.shop/79c9b39d-8cd2-42bd-b233-74a1c04a7656.jpg"
+      ],
+      "short_description": "•Уналттай намирсан материалтай   •Oversized - сул загвартай\n• Европ өмсгөлтэй\n•Оффис болон чөлөөт загвартай тул загварчлан өмсөх боломжтой\n-Модел 173:52 XS болон S өмссөн.\nБага зэрэг Oversized байдлаар өмсөхийг хүсвэл нэг size том сонгохыг зөвлөж байна ☺️",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        182509
+      ],
+      "featured": false
+    },
+    {
+      "id": 955289,
+      "name": "Striped skort /хар/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 13,
+      "image": "https://cdn.zochil.shop/413a63d3-3049-4b71-8a17-2f0bbe930b3d.jpg",
+      "images": [
+        "https://cdn.zochil.shop/413a63d3-3049-4b71-8a17-2f0bbe930b3d.jpg",
+        "https://cdn.zochil.shop/2864c8a8-64c2-47de-ad72-eb2d47228a84.jpg",
+        "https://cdn.zochil.shop/5dd179cd-a52e-429c-89f9-7420821371de.jpg",
+        "https://cdn.zochil.shop/2fcb7fb5-bd78-4ba7-ba73-186944a7a80f.jpg"
+      ],
+      "short_description": "Загварлаг, хажуудаа оноотой skort.\n\nОрчин үеийн мэдрэмжийг нэмэх бөгөөд хээ нь классик, хэрнээ өвөрмөц байдлыг илтгэнэ. \n\nБие барьсан цамц эсвэл сул свитертэй хослуулбал төгс зохицно. \n\nМодель: \n173:53 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": false
+    },
+    {
+      "id": 955288,
+      "name": "Striped skort",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 30,
+      "image": "https://cdn.zochil.shop/af9837b0-ffbe-4a23-a523-e5c45cf23f3b.jpg",
+      "images": [
+        "https://cdn.zochil.shop/af9837b0-ffbe-4a23-a523-e5c45cf23f3b.jpg",
+        "https://cdn.zochil.shop/3b00b3cc-852a-45d3-b0de-1b0901776397.jpg",
+        "https://cdn.zochil.shop/f6ff12c2-4688-4beb-8d29-484a38e5efcb.jpg",
+        "https://cdn.zochil.shop/59eff588-66fd-4a5c-8fc9-92a7636089e1.jpg"
+      ],
+      "short_description": "Загварлаг, хажуудаа оноотой skort.\n\nОрчин үеийн мэдрэмжийг нэмэх бөгөөд хээ нь классик, хэрнээ өвөрмөц байдлыг илтгэнэ. \n\nБие барьсан цамц эсвэл сул свитертэй хослуулбал төгс зохицно. \n\nМодель: \n173:53 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": false
+    },
+    {
+      "id": 955286,
+      "name": "Striped skort /хар хөх/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 7,
+      "image": "https://cdn.zochil.shop/7757aeb0-7491-486b-86d0-c1b73e957818.jpg",
+      "images": [
+        "https://cdn.zochil.shop/7757aeb0-7491-486b-86d0-c1b73e957818.jpg",
+        "https://cdn.zochil.shop/2448476c-0c6d-44db-a074-0cc7a708bf03.jpg",
+        "https://cdn.zochil.shop/0fa57386-c1b1-4e45-bc52-ca5def661be4.jpg"
+      ],
+      "short_description": "Загварлаг, хажуудаа оноотой skort.\n\nОрчин үеийн мэдрэмжийг нэмэх бөгөөд хээ нь классик, хэрнээ өвөрмөц байдлыг илтгэнэ. \n\nБие барьсан цамц эсвэл сул свитертэй хослуулбал төгс зохицно. \n\nМодель: \n173:53 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": false
+    },
+    {
+      "id": 955283,
+      "name": "Striped skort",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 30,
+      "image": "https://cdn.zochil.shop/2b3a952d-01cd-4e6f-a4ae-e2c915d50e9f.jpg",
+      "images": [
+        "https://cdn.zochil.shop/2b3a952d-01cd-4e6f-a4ae-e2c915d50e9f.jpg",
+        "https://cdn.zochil.shop/f803105d-69f7-4581-b120-11b849ae2bff.jpg",
+        "https://cdn.zochil.shop/7661ad5c-206c-4e6d-9af5-6cf004e9f2b9.jpg",
+        "https://cdn.zochil.shop/bf325bcd-7d52-491f-8ea5-9c774212ad80.jpg"
+      ],
+      "short_description": "Загварлаг, хажуудаа оноотой skort.\n\nОрчин үеийн мэдрэмжийг нэмэх бөгөөд хээ нь классик, хэрнээ өвөрмөц байдлыг илтгэнэ. \n\nБие барьсан цамц эсвэл сул свитертэй хослуулбал төгс зохицно. \n\nМодель: \n173:53 M size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": false
+    },
+    {
+      "id": 932476,
+      "name": "Zipped hoodie /эрэгтэй/",
+      "price": 155000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/49a2e80b-202b-4333-a523-3e6695aa8ed0.jpg",
+      "images": [
+        "https://cdn.zochil.shop/49a2e80b-202b-4333-a523-3e6695aa8ed0.jpg",
+        "https://cdn.zochil.shop/712a325c-ea58-466e-9d95-d66dafab1d65.jpg",
+        "https://cdn.zochil.shop/29fb46da-002c-4219-ad4f-1b7e2fea4e78.jpg",
+        "https://cdn.zochil.shop/140c748c-060e-4999-9cf8-da00f3d752d2.jpg"
+      ],
+      "short_description": "•Том юүдэнтэй\n•Гүнзгий халаастай \n- 480 граммын хүнд төрлийн, хэлбэрээ алдахгүй даавуу\n- 100% цэвэр даавуу\n- Биед тухтай зөөлөн, дулаахан \n- Маш чанартайг нь өмсөж, харж үзээд л мэднэ.\n\nЭмэгтэй, эрэгтэй 2 төрлийн өмсгөлтэй. Oversized буюу хэлхгэр өмсөх дуртай бол эрэгтэйг нь сонгоорой.\nМодел 184/67 XL өмссөн.\nАнхаарах нь: \nЭхний угаалт хүртэл цайвар хувцас дотуур нь өмсөхгүй байх",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        124163
+      ],
+      "featured": false
+    },
+    {
+      "id": 932475,
+      "name": "Zipped hoodie /эмэгтэй/",
+      "price": 145000,
+      "sale_price": null,
+      "stock": 6,
+      "image": "https://cdn.zochil.shop/e1e3f5ac-5a30-45ad-af3b-40472a80988f.jpg",
+      "images": [
+        "https://cdn.zochil.shop/e1e3f5ac-5a30-45ad-af3b-40472a80988f.jpg",
+        "https://cdn.zochil.shop/b910a91a-4dab-4d01-86bc-0842bb235a8a.jpg",
+        "https://cdn.zochil.shop/10ad0625-691d-446e-ae15-5b37e4409b5f.jpg",
+        "https://cdn.zochil.shop/27a0a22d-f6b7-46ca-967c-8896fd708f67.jpg"
+      ],
+      "short_description": "•Том юүдэнтэй\n•Гүнзгий халаастай \n- 480 граммын хүнд төрлийн, хэлбэрээ алдахгүй даавуу\n- 100% цэвэр даавуу\n- Биед тухтай зөөлөн, дулаахан \n- Маш чанартайг нь өмсөж, харж үзээд л мэднэ.\n\nЭмэгтэй, эрэгтэй 2 төрлийн өмсгөлтэй. Oversized буюу хэлхгэр өмсөх дуртай бол эрэгтэйг нь сонгоорой.\nМодел 170/54  S өмссөн.\nАнхаарах нь: \nЭхний угаалт хүртэл цайвар хувцас дотуур нь өмсөхгүй байх",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378
+      ],
+      "featured": false
+    },
+    {
+      "id": 929723,
+      "name": "Halter top",
+      "price": 50000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/6873c4fd-0c36-43d8-bd79-99873c654dd9.jpg",
+      "images": [
+        "https://cdn.zochil.shop/6873c4fd-0c36-43d8-bd79-99873c654dd9.jpg",
+        "https://cdn.zochil.shop/59bc1c15-b071-4a06-9729-50a1b1168e76.jpg",
+        "https://cdn.zochil.shop/51646a4f-0465-4f80-945c-43d9bb7cbb9d.jpg",
+        "https://cdn.zochil.shop/92cf4989-9680-40b8-aa46-66544bb21795.jpg",
+        "https://cdn.zochil.shop/b3ddba7a-e964-4db9-85fe-a2cdc8bca3b8.jpg"
+      ],
+      "short_description": "• Хүзүү, мөрний хэсгийг гоёмсгоор тодотгож, биеийг цэвэрхэн харагдуулна.\n• Хөнгөн, зөөлөн мэдрэмж\n• Биед эвтэйхэн fit\n• Мөр, хүзүүний шугамыг гоёмсог тодотгоно\n• Олон төрлийн bottom-той хослуулахад хялбар\n* Minimal, timeless загвар\nМодель: 168:51 S өмссөн\n                161:67 L өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185,
+        233575
+      ],
+      "featured": false
+    },
+    {
+      "id": 929722,
+      "name": "Halter top",
+      "price": 50000,
+      "sale_price": null,
+      "stock": 8,
+      "image": "https://cdn.zochil.shop/f1354173-486b-4140-8d41-ab8205ea155d.jpg",
+      "images": [
+        "https://cdn.zochil.shop/f1354173-486b-4140-8d41-ab8205ea155d.jpg",
+        "https://cdn.zochil.shop/1b0faf89-5d98-43fe-b19a-c84882daf9f2.jpg",
+        "https://cdn.zochil.shop/f7d308ee-75ac-49cd-88fe-5feb69c38700.jpg",
+        "https://cdn.zochil.shop/674d99cd-ca60-4e6d-80e7-84f3fe929c3a.jpg",
+        "https://cdn.zochil.shop/1991e571-3b72-4105-9cfb-176339f42054.jpg",
+        "https://cdn.zochil.shop/41922d95-33ff-4800-8678-8ccefc783239.jpg"
+      ],
+      "short_description": "• Хүзүү, мөрний хэсгийг гоёмсгоор тодотгож, биеийг цэвэрхэн харагдуулна.\n• Хөнгөн, зөөлөн мэдрэмж\n• Биед эвтэйхэн fit\n• Мөр, хүзүүний шугамыг гоёмсог тодотгоно\n• Олон төрлийн bottom-той хослуулахад хялбар\n* Minimal, timeless загвар\nМодель: 168:51 S өмссөн\n                161:67 L өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 929718,
+      "name": "Halter top",
+      "price": 50000,
+      "sale_price": null,
+      "stock": 4,
+      "image": "https://cdn.zochil.shop/c7ac35d7-ab2f-4c50-a5f8-10499fc59332.jpg",
+      "images": [
+        "https://cdn.zochil.shop/c7ac35d7-ab2f-4c50-a5f8-10499fc59332.jpg",
+        "https://cdn.zochil.shop/7f79eaf9-dab4-4dd6-8cdd-d01f9d4fb007.jpg",
+        "https://cdn.zochil.shop/2e864e09-b239-4038-a681-75cd76cf4def.jpg",
+        "https://cdn.zochil.shop/bb4ff578-66ef-4aa5-a5c4-19ee7c3b1810.jpg",
+        "https://cdn.zochil.shop/d9a83c4c-f39f-402d-90a9-8b9d8e1a199e.jpg"
+      ],
+      "short_description": "• Хүзүү, мөрний хэсгийг гоёмсгоор тодотгож, биеийг цэвэрхэн харагдуулна.\n• Хөнгөн, зөөлөн мэдрэмж\n• Биед эвтэйхэн fit\n• Мөр, хүзүүний шугамыг гоёмсог тодотгоно\n• Олон төрлийн bottom-той хослуулахад хялбар\n* Minimal, timeless загвар\nМодель: 168:51 S өмссөн\n                161:67 L өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3181,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 916161,
+      "name": "Mesh top/хар/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 17,
+      "image": "https://cdn.zochil.shop/1046de5e-149d-43cd-b5ae-050c864d49ef.jpg",
+      "images": [
+        "https://cdn.zochil.shop/1046de5e-149d-43cd-b5ae-050c864d49ef.jpg",
+        "https://cdn.zochil.shop/fa35ae69-2841-4e6b-bf28-6fca7575f1d5.jpg",
+        "https://cdn.zochil.shop/edfc446d-fbc1-4c87-9923-27f11198d7c3.jpg",
+        "https://cdn.zochil.shop/b36b7f0d-4fc7-4cc1-a796-cca7e50897df.jpg"
+      ],
+      "short_description": "Орчин үеийн минимал загварыг тренд mesh материалтай хослуулсан энэхүү top нь өдөр тутмын болон үдшийн төрхөд төгс зохицно. Хөнгөн, суналттай торон материал нь биед эвтэйхэн сууж, давхарлан эсвэл дангаар нь өмсөхөд загварлаг харагдуулна. \n• Хөнгөн, амьсгалдаг mesh (торон) материал\n•  Зөөлөн, уян хатан тул биед эвтэйхэн сууна\n\nModel: 163:48 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 916158,
+      "name": "Mesh top/бор/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 14,
+      "image": "https://cdn.zochil.shop/b9d203cc-cbfb-482f-91d3-15f99adea075.jpg",
+      "images": [
+        "https://cdn.zochil.shop/b9d203cc-cbfb-482f-91d3-15f99adea075.jpg",
+        "https://cdn.zochil.shop/b75e4a2a-74d4-4ae2-8919-bca55ab8ceb2.jpg",
+        "https://cdn.zochil.shop/1f85a41a-b45a-4bb7-8016-d04a255fa4f7.jpg",
+        "https://cdn.zochil.shop/33a23fbc-6e66-4b7a-9cb7-31935bc73228.jpg",
+        "https://cdn.zochil.shop/5b0863bf-017d-49d2-99b7-6b041d26c5c5.jpg"
+      ],
+      "short_description": "Орчин үеийн минимал загварыг тренд mesh материалтай хослуулсан энэхүү top нь өдөр тутмын болон үдшийн төрхөд төгс зохицно. Хөнгөн, суналттай торон материал нь биед эвтэйхэн сууж, давхарлан эсвэл дангаар нь өмсөхөд загварлаг харагдуулна. \n• Хөнгөн, амьсгалдаг mesh (торон) материал\n•  Зөөлөн, уян хатан тул биед эвтэйхэн сууна\n\nModel: 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [],
+      "featured": false
+    },
+    {
+      "id": 916147,
+      "name": "Mesh top/саарал/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/f511b09c-f25d-4d53-94f6-c7a9b5379f10.jpg",
+      "images": [
+        "https://cdn.zochil.shop/f511b09c-f25d-4d53-94f6-c7a9b5379f10.jpg",
+        "https://cdn.zochil.shop/7b97089f-8aaf-4486-8ca1-5ca9b737583a.jpg",
+        "https://cdn.zochil.shop/7ab3acf6-ba90-45db-b50f-b70a7632159d.jpg",
+        "https://cdn.zochil.shop/27db7dca-df39-4787-ab28-c11ffff1c874.jpg"
+      ],
+      "short_description": "Орчин үеийн минимал загварыг тренд mesh материалтай хослуулсан энэхүү top нь өдөр тутмын болон үдшийн төрхөд төгс зохицно. Хөнгөн, суналттай торон материал нь биед эвтэйхэн сууж, давхарлан эсвэл дангаар нь өмсөхөд загварлаг харагдуулна. \n• Хөнгөн, амьсгалдаг mesh (торон) материал\n•  Зөөлөн, уян хатан тул биед эвтэйхэн сууна\n\nModel: 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 910331,
+      "name": "CAPRI",
+      "price": 79000,
+      "sale_price": null,
+      "stock": 10,
+      "image": "https://cdn.zochil.shop/e463e982-e4ea-4a1d-9804-90e9506250f7.jpg",
+      "images": [
+        "https://cdn.zochil.shop/e463e982-e4ea-4a1d-9804-90e9506250f7.jpg",
+        "https://cdn.zochil.shop/2c729569-704b-4b73-b081-42a4478d185a.jpg",
+        "https://cdn.zochil.shop/d74a90e7-530e-4686-ac09-da40ff1d964b.jpg"
+      ],
+      "short_description": "Зөөлөн даавуун материалаар хийгдсэн \nХагас урттай тул сэрүүхэн, хөнгөн мэдрэмжтэй, Casual болон sporty look-д амархан зохицно. \n172:52 S \nХөлийг цэвэрхэн, урт харагдуулна. Биеийн галбир цэгцтэй харагдуулна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        330596
+      ],
+      "featured": false
+    },
+    {
+      "id": 910120,
+      "name": "BOOTCUT  flare pants",
+      "price": 99000,
+      "sale_price": null,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/f2dd3b0b-3d05-40c9-8a8f-c5038c8eadfd.jpg",
+      "images": [
+        "https://cdn.zochil.shop/f2dd3b0b-3d05-40c9-8a8f-c5038c8eadfd.jpg",
+        "https://cdn.zochil.shop/7cd2b248-dd83-413b-90c1-00efc0b5faaf.jpg",
+        "https://cdn.zochil.shop/61fe3e3a-a1b5-4632-9b5b-c11b61ff7ba8.jpg",
+        "https://cdn.zochil.shop/b0310bdd-6f59-42b4-ac5f-0ef50fb2876c.jpg"
+      ],
+      "short_description": "Зөөлөн даавуун материалаар хийгдсэн энэхүү трапец өмд нь биед эвтэйхэн, өдөр тутмын өмсөлтөнд тохиромжтой загвар юм.  \n• Зөөлөн, амьсгалдаг даавуун материал\n• Чөлөөтэй хөдөлгөөн хийхэд тохиромжтой эсгүүр\n• Өдөр тутам болон ажил хэрэгч төрхөд хослуулах боломжтой\n172:52 S өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        330596
+      ],
+      "featured": false
+    },
+    {
+      "id": 909864,
+      "name": "V neck puff sleeve top",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/6d6c12e7-25ca-4acf-9fcc-f96d559dc26f.jpg",
+      "images": [
+        "https://cdn.zochil.shop/6d6c12e7-25ca-4acf-9fcc-f96d559dc26f.jpg",
+        "https://cdn.zochil.shop/a30c398e-2e54-47cf-9ff0-12ac90dcf0fd.jpg",
+        "https://cdn.zochil.shop/11ee00b1-0284-4411-89c8-9232fb187aa6.jpg",
+        "https://cdn.zochil.shop/1d8fc971-c171-42e1-9499-dbc46bcea14a.jpg"
+      ],
+      "short_description": "Эмэгтэйлэг төрхийг тодотгосон V-neck эсгүүр болон мөрөн хэсгийн puff sleeve загвартай энэхүү топ нь өдөр тутмын болон гоёлын төрхөд төгс зохицно. Биеийг эвтэйхэн барих уян материалтай бөгөөд хөнгөн, тав тухтай мэдрэмж төрүүлнэ.\n• Зөөлөн, амьсгалдаг, уян даавуун материал\n• Арьсанд эвтэйхэн, удаан өмсөхөд тав тухтай\n• V-neck загвар – хүзүү, мөрийг уртасган харагдуулна\n• Puff sleeve – эмэгтэйлэг\n\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [],
+      "featured": false
+    },
+    {
+      "id": 909860,
+      "name": "V neck puff sleeve top",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/ac2abb75-3cfd-4d39-a808-6028757364e6.jpg",
+      "images": [
+        "https://cdn.zochil.shop/ac2abb75-3cfd-4d39-a808-6028757364e6.jpg",
+        "https://cdn.zochil.shop/4b661623-323f-4c09-beb2-59e56d90aac5.jpg",
+        "https://cdn.zochil.shop/8f4e81b2-a631-4f49-9c2c-448b1075da8c.jpg",
+        "https://cdn.zochil.shop/053a1ea0-6905-4aab-92c4-5de1ad098aa4.jpg"
+      ],
+      "short_description": "Эмэгтэйлэг төрхийг тодотгосон V-neck эсгүүр болон мөрөн хэсгийн puff sleeve загвартай энэхүү топ нь өдөр тутмын болон гоёлын төрхөд төгс зохицно. Биеийг эвтэйхэн барих уян материалтай бөгөөд хөнгөн, тав тухтай мэдрэмж төрүүлнэ.\n• Зөөлөн, амьсгалдаг, уян даавуун материал\n• Арьсанд эвтэйхэн, удаан өмсөхөд тав тухтай\n• V-neck загвар – хүзүү, мөрийг уртасган харагдуулна\n• Puff sleeve – эмэгтэйлэг\n\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 902274,
+      "name": "Layer Strap top /baby pink/",
+      "price": 30000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/7750cf54-cee4-4eb1-9bea-b47c3b8f02c9.jpg",
+      "images": [
+        "https://cdn.zochil.shop/7750cf54-cee4-4eb1-9bea-b47c3b8f02c9.jpg",
+        "https://cdn.zochil.shop/2dff4e8a-4056-4b7e-9a66-1a654648eb71.jpg",
+        "https://cdn.zochil.shop/3fc1ce12-d9e7-4ce5-9b95-f52b88110f57.jpg",
+        "https://cdn.zochil.shop/adc62071-1ad1-46aa-b795-9c622268008a.jpg",
+        "https://cdn.zochil.shop/31851abf-812b-4258-abdb-e2e1959ef9f1.jpg"
+      ],
+      "short_description": "“Дан нарийн мөртэй топ”\n• Хөнгөн жинтэй – Олон давхарласан ч биед хүнд мэдрэмж төрүүлэхгүй.\n• Зөөлөн, торгомсог гадаргуутай – Арьсанд эвтэйхэн, өдөржин тав тухтай.\n• Амьсгалдаг бүтэцтэй – Агаар сайн нэвтрүүлж, бүгчим мэдрэмж үүсгэхгүй.\n• Уян хатан унжицтай – Давхарласан хэсгүүдийг илүү урсгалтай, эмэгтэйлэг харагдуулна.\n• Чийг сайн шингээдэг – Халуун өдөр ч сэрүүн мэдрэмж хадгална.\n• Олон төрлийн стилинг хийх боломжтой – Дангаар нь эсвэл дотуур топ, цамцтай хослуулан өмсөж болно.\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 902272,
+      "name": "Layer tank top /baby pink/",
+      "price": 40000,
+      "sale_price": null,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/86790181-f83b-490a-9c28-fff3a0b5ae14.jpg",
+      "images": [
+        "https://cdn.zochil.shop/86790181-f83b-490a-9c28-fff3a0b5ae14.jpg",
+        "https://cdn.zochil.shop/202e338b-4131-4f20-b010-0a2498f6fd0c.jpg",
+        "https://cdn.zochil.shop/5530ea09-a702-4f16-b747-5d80675f244a.jpg",
+        "https://cdn.zochil.shop/9d98c592-f27f-496f-b5e0-384b7dabb99e.jpg"
+      ],
+      "short_description": "Дангаараа доторх цамц”\n• Хөнгөн жинтэй – Олон давхарласан ч биед хүнд мэдрэмж төрүүлэхгүй.\n• Зөөлөн, торгомсог гадаргуутай – Арьсанд эвтэйхэн, өдөржин тав тухтай.\n• Амьсгалдаг бүтэцтэй – Агаар сайн нэвтрүүлж, бүгчим мэдрэмж үүсгэхгүй.\n• Уян хатан унжицтай – Давхарласан хэсгүүдийг илүү урсгалтай, эмэгтэйлэг харагдуулна.\n• Чийг сайн шингээдэг – Халуун өдөр ч сэрүүн мэдрэмж хадгална.\n• Олон төрлийн стилинг хийх боломжтой – Дангаар нь эсвэл дотуур топ, цамцтай хослуулан өмсөж болно.\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 902270,
+      "name": "Layer basic top /baby pink/",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 7,
+      "image": "https://cdn.zochil.shop/dc48705a-817f-4818-9251-3e0f178d5fcd.jpg",
+      "images": [
+        "https://cdn.zochil.shop/dc48705a-817f-4818-9251-3e0f178d5fcd.jpg",
+        "https://cdn.zochil.shop/cef8799a-9749-47c1-aeba-4c909bdb3eef.jpg",
+        "https://cdn.zochil.shop/8f7547a3-1249-4c83-a3d9-22fda10262fa.jpg",
+        "https://cdn.zochil.shop/7b46b9f2-694e-41c1-93c4-dbfa50930000.jpg",
+        "https://cdn.zochil.shop/210e2178-57cb-4760-8e72-0619b12e4747.jpg"
+      ],
+      "short_description": "“Дангаараа доторх цамц”\n• Хөнгөн жинтэй – Олон давхарласан ч биед хүнд мэдрэмж төрүүлэхгүй.\n• Зөөлөн, торгомсог гадаргуутай – Арьсанд эвтэйхэн, өдөржин тав тухтай.\n• Амьсгалдаг бүтэцтэй – Агаар сайн нэвтрүүлж, бүгчим мэдрэмж үүсгэхгүй.\n• Уян хатан унжицтай – Давхарласан хэсгүүдийг илүү урсгалтай, эмэгтэйлэг харагдуулна.\n• Чийг сайн шингээдэг – Халуун өдөр ч сэрүүн мэдрэмж хадгална.\n• Олон төрлийн стилинг хийх боломжтой – Дангаар нь эсвэл дотуур топ, цамцтай хослуулан өмсөж болно.\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 902247,
+      "name": "Layer Tank top",
+      "price": 40000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/7cd2f3c6-94ff-4df7-83f3-a034a61c5864.jpg",
+      "images": [
+        "https://cdn.zochil.shop/7cd2f3c6-94ff-4df7-83f3-a034a61c5864.jpg",
+        "https://cdn.zochil.shop/a2c9ba15-1c0e-4f9a-a448-f7ffa950c90e.jpg",
+        "https://cdn.zochil.shop/a471bb41-9986-4ba6-8d8e-6d37a29ab7a5.jpg"
+      ],
+      "short_description": "Дангаараа доторх цамц”\n• Хөнгөн жинтэй – Олон давхарласан ч биед хүнд мэдрэмж төрүүлэхгүй.\n• Зөөлөн, торгомсог гадаргуутай – Арьсанд эвтэйхэн, өдөржин тав тухтай.\n• Амьсгалдаг бүтэцтэй – Агаар сайн нэвтрүүлж, бүгчим мэдрэмж үүсгэхгүй.\n• Уян хатан унжицтай – Давхарласан хэсгүүдийг илүү урсгалтай, эмэгтэйлэг харагдуулна.\n• Чийг сайн шингээдэг – Халуун өдөр ч сэрүүн мэдрэмж хадгална.\n• Олон төрлийн стилинг хийх боломжтой – Дангаар нь эсвэл дотуур топ, цамцтай хослуулан өмсөж болно.\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 902232,
+      "name": "Layer tank top /baby blue/",
+      "price": 40000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/f1a78fae-5ddc-482a-89ce-93ae0e55808d.jpg",
+      "images": [
+        "https://cdn.zochil.shop/f1a78fae-5ddc-482a-89ce-93ae0e55808d.jpg",
+        "https://cdn.zochil.shop/92a84b16-7e90-4c8a-9aa8-378d9746dd0c.jpg",
+        "https://cdn.zochil.shop/e6c437fa-22c9-424f-bf98-7d18c88c9832.jpg",
+        "https://cdn.zochil.shop/180d1675-8e45-40c4-8bcc-7db5b25c569c.jpg"
+      ],
+      "short_description": "“Дангаараа доторх цамц”\n• Хөнгөн жинтэй – Олон давхарласан ч биед хүнд мэдрэмж төрүүлэхгүй.\n• Зөөлөн, торгомсог гадаргуутай – Арьсанд эвтэйхэн, өдөржин тав тухтай.\n• Амьсгалдаг бүтэцтэй – Агаар сайн нэвтрүүлж, бүгчим мэдрэмж үүсгэхгүй.\n• Уян хатан унжицтай – Давхарласан хэсгүүдийг илүү урсгалтай, эмэгтэйлэг харагдуулна.\n• Чийг сайн шингээдэг – Халуун өдөр ч сэрүүн мэдрэмж хадгална.\n• Олон төрлийн стилинг хийх боломжтой – Дангаар нь эсвэл дотуур топ, цамцтай хослуулан өмсөж болно.\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 901175,
+      "name": "Layer tank top",
+      "price": 40000,
+      "sale_price": null,
+      "stock": 1,
+      "image": "https://cdn.zochil.shop/38713ea1-c60a-4237-ac6b-caf3bcb0ee2e.jpg",
+      "images": [
+        "https://cdn.zochil.shop/38713ea1-c60a-4237-ac6b-caf3bcb0ee2e.jpg",
+        "https://cdn.zochil.shop/70874c7f-573d-4033-9228-b0e748934312.jpg",
+        "https://cdn.zochil.shop/11b12a4a-ac60-4928-bad9-0ed882f2b2b9.jpg",
+        "https://cdn.zochil.shop/2e92cde2-d362-470f-81f2-cdd1476912ec.jpg"
+      ],
+      "short_description": "“Дан өргөн мөртэй топ”\n• Хөнгөн жинтэй – Олон давхарласан ч биед хүнд мэдрэмж төрүүлэхгүй.\n• Зөөлөн, торгомсог гадаргуутай – Арьсанд эвтэйхэн, өдөржин тав тухтай.\n• Амьсгалдаг бүтэцтэй – Агаар сайн нэвтрүүлж, бүгчим мэдрэмж үүсгэхгүй.\n• Уян хатан унжицтай – Давхарласан хэсгүүдийг илүү урсгалтай, эмэгтэйлэг харагдуулна.\n• Чийг сайн шингээдэг – Халуун өдөр ч сэрүүн мэдрэмж хадгална.\n• Олон төрлийн стилинг хийх боломжтой – Дангаар нь эсвэл дотуур топ, цамцтай хослуулан өмсөж болно.\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185,
+        207378
+      ],
+      "featured": false
+    },
+    {
+      "id": 901173,
+      "name": "Layer Strap top",
+      "price": 30000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/f6a64687-1874-4fe3-8464-d34df500d8ad.jpg",
+      "images": [
+        "https://cdn.zochil.shop/f6a64687-1874-4fe3-8464-d34df500d8ad.jpg",
+        "https://cdn.zochil.shop/33de4535-e599-4455-bcd0-7324a56e93f5.jpg",
+        "https://cdn.zochil.shop/39c5075b-6af3-48d1-99a6-ffc026c5a503.jpg",
+        "https://cdn.zochil.shop/40f95568-0f05-493d-8a49-210776d778b9.jpg",
+        "https://cdn.zochil.shop/5844c5ef-0948-42ed-9a0b-a8a1fc455d93.jpg"
+      ],
+      "short_description": "Дан нарийн мөртэй топ”\n• Хөнгөн жинтэй – Олон давхарласан ч биед хүнд мэдрэмж төрүүлэхгүй.\n• Зөөлөн, торгомсог гадаргуутай – Арьсанд эвтэйхэн, өдөржин тав тухтай.\n• Амьсгалдаг бүтэцтэй – Агаар сайн нэвтрүүлж, бүгчим мэдрэмж үүсгэхгүй.\n• Уян хатан унжицтай – Давхарласан хэсгүүдийг илүү урсгалтай, эмэгтэйлэг харагдуулна.\n• Чийг сайн шингээдэг – Халуун өдөр ч сэрүүн мэдрэмж хадгална.\n• Олон төрлийн стилинг хийх боломжтой – Дангаар нь эсвэл дотуур топ, цамцтай хослуулан өмсөж болно.\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 901172,
+      "name": "Layer tank top",
+      "price": 40000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/75b830c5-cccc-4ee3-9a34-4906ced5ce61.jpg",
+      "images": [
+        "https://cdn.zochil.shop/75b830c5-cccc-4ee3-9a34-4906ced5ce61.jpg",
+        "https://cdn.zochil.shop/3e4c439b-84b7-41af-a35d-27a3f0603f27.jpg",
+        "https://cdn.zochil.shop/5b71222c-4177-4fbc-b0a0-2e1331a96fc2.jpg",
+        "https://cdn.zochil.shop/6a43ecb8-9aa6-4c7b-aa27-2f8910a9ab16.jpg",
+        "https://cdn.zochil.shop/504987d3-0e1c-4446-8864-28e602b024ad.jpg"
+      ],
+      "short_description": "Дан өргөн мөртэй топ”\n• Хөнгөн жинтэй – Олон давхарласан ч биед хүнд мэдрэмж төрүүлэхгүй.\n• Зөөлөн, торгомсог гадаргуутай – Арьсанд эвтэйхэн, өдөржин тав тухтай.\n• Амьсгалдаг бүтэцтэй – Агаар сайн нэвтрүүлж, бүгчим мэдрэмж үүсгэхгүй.\n• Уян хатан унжицтай – Давхарласан хэсгүүдийг илүү урсгалтай, эмэгтэйлэг харагдуулна.\n• Чийг сайн шингээдэг – Халуун өдөр ч сэрүүн мэдрэмж хадгална.\n• Олон төрлийн стилинг хийх боломжтой – Дангаар нь эсвэл дотуур топ, цамцтай хослуулан өмсөж болно.\nModel 173:52 S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185,
+        207378
+      ],
+      "featured": false
+    },
+    {
+      "id": 895107,
+      "name": "Backless top",
+      "price": 70000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/fc14643e-ba40-44a8-b402-2bc3cf03d1b8.jpg",
+      "images": [
+        "https://cdn.zochil.shop/fc14643e-ba40-44a8-b402-2bc3cf03d1b8.jpg",
+        "https://cdn.zochil.shop/f865cc19-453d-4d8c-81d3-d049229b810d.jpg",
+        "https://cdn.zochil.shop/0aeeea9e-2b2a-4844-8843-bcdc0815d7fe.jpg",
+        "https://cdn.zochil.shop/f92b1ff3-a361-4c42-9866-19dbdf4aadd2.jpg"
+      ],
+      "short_description": "Backless top:\n•  Биеийн галбирыг тодосгож өгөх ба тав тухтай загвартай\n• Мөр унана гэсэн асуудалгүй, биед гоё сууж өгдөг\nБайгальд ээлтэй \n• Lyocell материалын онцлог шинж:\n-Юу ч өмсөөгүй мэт зөөлөн, торгомсог мэдрэмжтэй \n-Чийгийг сайн шингээдэг, арьсыг хуурайшуулахгүй \n-Амьсгалдаг, арьсанд эвтэйхэн  \n-Гөлгөр, тансаг гадаргуутай \n\nАнхааруулга:\n-Хүйтэн усаар угаах \n-Өлгөх эсвэл дэвсэж хатаах \n-Бүлээн индүүгээр болгоомжтой индүүдэх \n\nRina model - 174cm 58kg - S size\nKoinemi model - 170cm 48kg - S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185,
+        207378
+      ],
+      "featured": false
+    },
+    {
+      "id": 895101,
+      "name": "Backless top",
+      "price": 70000,
+      "sale_price": null,
+      "stock": 15,
+      "image": "https://cdn.zochil.shop/72e01081-7663-45b4-91c4-c5fd24ad0e27.jpg",
+      "images": [
+        "https://cdn.zochil.shop/72e01081-7663-45b4-91c4-c5fd24ad0e27.jpg",
+        "https://cdn.zochil.shop/09a981e8-bcf7-41cf-a912-5a8e6a161686.jpg",
+        "https://cdn.zochil.shop/3aadfc7b-e813-4e42-b3bb-785b7a117ae6.jpg",
+        "https://cdn.zochil.shop/eb208b10-8568-4b30-9565-e2a4ed5153cf.jpg"
+      ],
+      "short_description": "Backless top:\n•  Биеийн галбирыг тодосгож өгөх ба тав тухтай загвартай\n• Мөр унана гэсэн асуудалгүй, биед гоё сууж өгдөг\nБайгальд ээлтэй \n• Lyocell материалын онцлог шинж:\n-Юу ч өмсөөгүй мэт зөөлөн, торгомсог мэдрэмжтэй \n-Чийгийг сайн шингээдэг, арьсыг хуурайшуулахгүй \n-Амьсгалдаг, арьсанд эвтэйхэн  \n-Гөлгөр, тансаг гадаргуутай \n\nАнхааруулга:\n-Хүйтэн усаар угаах \n-Өлгөх эсвэл дэвсэж хатаах \n-Бүлээн индүүгээр болгоомжтой индүүдэх \n\nRina model - 174cm 58kg - S size\nKoinemi model - 170cm 48kg - S",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185,
+        207378,
+        233573
+      ],
+      "featured": false
+    },
+    {
+      "id": 887020,
+      "name": "Cotton candy set",
+      "price": 45000,
+      "sale_price": null,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/c825b8ae-bea0-43cd-b804-149076df6fac.jpg",
+      "images": [
+        "https://cdn.zochil.shop/c825b8ae-bea0-43cd-b804-149076df6fac.jpg",
+        "https://cdn.zochil.shop/0f4d808d-8176-4f2d-a80c-df7c8515fda5.jpg",
+        "https://cdn.zochil.shop/4f131422-6358-45f5-8d50-887e61fba70a.jpg",
+        "https://cdn.zochil.shop/3eda6155-8ca7-49a0-950e-68df4020b2a4.jpg"
+      ],
+      "short_description": "- Зөөлөн суналттай цэвэр даавуун материалтай\n- Европ өмсгөлтэй \n- Биед тухтай сууж өгөх өмсгөлтэй\n- Загвар нь өндөр суудалтай, ар нь нарийн Thong загвартай\n-Эгдүүтэй харагдуулана 🥰",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3181
+      ],
+      "featured": false
+    },
+    {
+      "id": 884475,
+      "name": "Cute cotton panty  set 2",
+      "price": 45000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/dc3fcb40-1412-461c-b38a-966d094ae189.jpg",
+      "images": [
+        "https://cdn.zochil.shop/dc3fcb40-1412-461c-b38a-966d094ae189.jpg",
+        "https://cdn.zochil.shop/4c5f6d86-79de-4bcf-8d4b-de08f6f2466e.jpg",
+        "https://cdn.zochil.shop/e39eb160-4de5-4fcf-8ccc-1739dc3f3367.jpg"
+      ],
+      "short_description": "- Зөөлөн суналттай цэвэр даавуун материалтай\n- Европ өмсгөлтэй \n- Биед тухтай сууж өгөх өмсгөлтэй\n- Загвар нь өндөр суудалтай, ар нь нарийн Thong загвартай",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3181
+      ],
+      "featured": false
+    },
+    {
+      "id": 884473,
+      "name": "Cute cotton panty set 1",
+      "price": 45000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/9985d7b8-16c6-4027-9f56-4dcdbe1a029f.jpg",
+      "images": [
+        "https://cdn.zochil.shop/9985d7b8-16c6-4027-9f56-4dcdbe1a029f.jpg",
+        "https://cdn.zochil.shop/6576fe0f-c599-4336-bd45-745d858c2bcc.jpg",
+        "https://cdn.zochil.shop/3cbc0458-0841-407e-880a-fb6819948c60.jpg"
+      ],
+      "short_description": "- Зөөлөн суналттай цэвэр даавуун материалтай\n- Европ өмсгөлтэй \n- Биед тухтай сууж өгөх өмсгөлтэй\n- Загвар нь өндөр суудалтай, ар нь нарийн Thong загвартай",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        3181
+      ],
+      "featured": false
+    },
+    {
+      "id": 798320,
+      "name": "Gift box",
+      "price": 10000,
+      "sale_price": null,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/d74d0df8-eeba-4de9-a426-6f65c92f273a.jpg",
+      "images": [
+        "https://cdn.zochil.shop/d74d0df8-eeba-4de9-a426-6f65c92f273a.jpg",
+        "https://cdn.zochil.shop/32fe4a18-5582-46bf-8672-908ef933da12.jpg"
+      ],
+      "short_description": "Цаасан хайрцаг\n\n- 360х260х60мм харьцаатай\n- Амыг нь наачихдаг тул бэлэг авах хүн лацыг нь тайлах байдлаар онгойлгоно.\n- Нэмэлт туузан чимэглэлтэй.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "OS"
+          ]
+        }
+      ],
+      "category_ids": [
+        12879
+      ],
+      "featured": false
+    },
+    {
+      "id": 774288,
+      "name": "Leather long skirt",
+      "price": 79000,
+      "sale_price": null,
+      "stock": 13,
+      "image": "https://cdn.zochil.shop/bd990b0c-378f-4537-86bb-b0068e88bdf7.jpg",
+      "images": [
+        "https://cdn.zochil.shop/bd990b0c-378f-4537-86bb-b0068e88bdf7.jpg",
+        "https://cdn.zochil.shop/2cce6b46-43cf-495f-a30f-b0aa586d8151.jpg",
+        "https://cdn.zochil.shop/5c37e0a9-8676-4031-806f-fa864d5be4e2.jpg"
+      ],
+      "short_description": "Leather skort                                                                                                                                                \n-Хүйсний доогуур ташаагаар татах low waist загвартай \n-Маш сайн суналттай зөөлөн гөлгөр материалтай \nМатериал: Faux leather \nМодель: M size өмссөн \nӨмсгөл: Europe",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            " XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": false
+    },
+    {
+      "id": 771360,
+      "name": "Headband",
+      "price": 15000,
+      "sale_price": null,
+      "stock": 7,
+      "image": "https://cdn.zochil.shop/cdfc4f63-0b9b-49be-9f86-fabc7feeee30.jpg",
+      "images": [
+        "https://cdn.zochil.shop/cdfc4f63-0b9b-49be-9f86-fabc7feeee30.jpg",
+        "https://cdn.zochil.shop/9bdbe441-8220-4bf4-8386-7e4c28ce75ac.jpg",
+        "https://cdn.zochil.shop/d253e568-4a7f-48d6-9934-b215df658f6e.jpg"
+      ],
+      "short_description": "-2 янзаар зүүх боломжтой\n- Суналттай, зөөлөн материалтай\n- 93%-ийн цэвэр даавуу",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "One size"
+          ]
+        }
+      ],
+      "category_ids": [
+        233570
+      ],
+      "featured": false
+    },
+    {
+      "id": 762529,
+      "name": "Backless maxi dress",
+      "price": 180000,
+      "sale_price": null,
+      "stock": 6,
+      "image": "https://cdn.zochil.shop/f979eddd-d58d-4586-8391-6b33184adbad.jpg",
+      "images": [
+        "https://cdn.zochil.shop/f979eddd-d58d-4586-8391-6b33184adbad.jpg",
+        "https://cdn.zochil.shop/73e77600-1691-4ba2-8d08-811538c91d3c.jpg",
+        "https://cdn.zochil.shop/3c4ec43b-54c7-4711-87e0-34730a8b314a.jpg"
+      ],
+      "short_description": "Backless maxi dress\n\nМатериал\n•  Зөөлөн, гулгасан материалтай ба суналт сайтай. Биед тухтай, гоёмсог сууж өгнө.\n•  Биеийн галбирыг тодосгож өгөх ба сул, тав тухтай загвартай",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 762528,
+      "name": "Backless maxi dress long sleeve",
+      "price": 180000,
+      "sale_price": null,
+      "stock": 4,
+      "image": "https://cdn.zochil.shop/97a8ab98-236c-40a2-84b9-6b41ce0362ed.jpg",
+      "images": [
+        "https://cdn.zochil.shop/97a8ab98-236c-40a2-84b9-6b41ce0362ed.jpg",
+        "https://cdn.zochil.shop/43803812-99ea-4da8-9a9d-82fe6a46e1d8.jpg"
+      ],
+      "short_description": "Backless maxi dress long sleeve\n\nМатериал\n•  Зөөлөн, гулгасан материалтай ба суналт сайтай. Биед тухтай, гоёмсог сууж өгнө.\n•  Биеийн галбирыг тодосгож өгөх ба сул, тав тухтай загвартай",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 760847,
+      "name": "Lace midi dress",
+      "price": 110000,
+      "sale_price": 55000,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/3dfc1df3-c39f-4abb-955c-aa81809c3ce2.jpg",
+      "images": [
+        "https://cdn.zochil.shop/3dfc1df3-c39f-4abb-955c-aa81809c3ce2.jpg",
+        "https://cdn.zochil.shop/4294a6ec-d406-4c17-9ca7-cfcf264090d1.jpg",
+        "https://cdn.zochil.shop/cd459469-6c5e-47d4-9cd4-d5a2c93e0e19.jpg"
+      ],
+      "short_description": "Lace midi dress \n\nСуналттай, торон материалтай.\n\nМодель хэмжээ 176:58",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS-S",
+            "M-L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 757146,
+      "name": "Classy Off shoulder mini dress",
+      "price": 150000,
+      "sale_price": null,
+      "stock": 7,
+      "image": "https://cdn.zochil.shop/6af64529-2e2b-43b4-9ea6-a525617a5dab.jpg",
+      "images": [
+        "https://cdn.zochil.shop/6af64529-2e2b-43b4-9ea6-a525617a5dab.jpg",
+        "https://cdn.zochil.shop/e6a123a8-f72f-4498-a74a-2924659285b9.jpg",
+        "https://cdn.zochil.shop/0991460d-e0ed-4001-b484-4796614d6129.jpg",
+        "https://cdn.zochil.shop/ecf04f5c-7e79-409c-85c8-517ef5d28178.jpg",
+        "https://cdn.zochil.shop/8e6cc958-ac34-4d8d-833e-cd03ddbf86f1.jpg"
+      ],
+      "short_description": "Classy Off shoulder mini dress-хар\n\nМатериал:\nСуналттай даавуун материалтай\n\nӨмсгөл:\nБэлхүүс хэсгээрээ бага зэрэг бариу ба А хэлбэрийн хормой нь галбирыг тэнцвэртэй бөгөөд бэлхүүсийг нарийн харагдуулна.\n\nХүргэлтээр авах бол хөхний даруулгын размераа ашиглан size chart-аас тохирох хэмжээгээ сонгоорой.\nХэрэв боломжтой бол дэлгүүр дээр ирж өмсөж үзээд өөртөө тохирох хамгийн зөв хэмжээг сонгохыг зөвлөж байна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 757145,
+      "name": "Classy Off shoulder mini dress",
+      "price": 150000,
+      "sale_price": null,
+      "stock": 1,
+      "image": "https://cdn.zochil.shop/e01fadf1-490f-4e8d-a987-4bd5b7cec925.jpg",
+      "images": [
+        "https://cdn.zochil.shop/e01fadf1-490f-4e8d-a987-4bd5b7cec925.jpg",
+        "https://cdn.zochil.shop/abeb41d1-058f-4d4e-9bfa-2b02177d513e.jpg",
+        "https://cdn.zochil.shop/5512878f-f547-4401-a035-b440f169afd9.jpg",
+        "https://cdn.zochil.shop/e76d7b55-4f9b-4a50-b369-8bdaa89471db.jpg"
+      ],
+      "short_description": "Classy Off shoulder mini dress-улаан\n\nМатериал:\nСуналттай даавуун материалтай\n\nӨмсгөл:\nБэлхүүс хэсгээрээ бага зэрэг бариу ба А хэлбэрийн хормой нь галбирыг тэнцвэртэй бөгөөд бэлхүүсийг нарийн харагдуулна.\n\nХүргэлтээр авах бол хөхний даруулгын размераа ашиглан size chart-аас тохирох хэмжээгээ сонгоорой.\nХэрэв боломжтой бол дэлгүүр дээр ирж өмсөж үзээд өөртөө тохирох хамгийн зөв хэмжээг сонгохыг зөвлөж байна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 757144,
+      "name": "Classy Off shoulder mini dress",
+      "price": 150000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/b9e703c7-e75b-4776-8bfc-1eb608db3780.jpg",
+      "images": [
+        "https://cdn.zochil.shop/b9e703c7-e75b-4776-8bfc-1eb608db3780.jpg",
+        "https://cdn.zochil.shop/aa5787f5-0a23-41fe-a658-621d490a40bc.jpg",
+        "https://cdn.zochil.shop/f6236a34-41ad-4609-a37f-a9ef5d8576c9.jpg",
+        "https://cdn.zochil.shop/c6730f54-de89-4592-a71c-75c7ca1456b6.jpg",
+        "https://cdn.zochil.shop/d0b94ca0-3793-481f-89e4-5490635f86fb.jpg"
+      ],
+      "short_description": "Classy Off shoulder mini dress-цагаан\n\nМатериал:\nСуналттай даавуун материалтай\n\nӨмсгөл:\nБэлхүүс хэсгээрээ бага зэрэг бариу ба А хэлбэрийн хормой нь галбирыг тэнцвэртэй бөгөөд бэлхүүсийг нарийн харагдуулна.\n\nХүргэлтээр авах бол хөхний даруулгын размераа ашиглан size chart-аас тохирох хэмжээгээ сонгоорой.\nХэрэв боломжтой бол дэлгүүр дээр ирж өмсөж үзээд өөртөө тохирох хамгийн зөв хэмжээг сонгохыг зөвлөж байна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 757143,
+      "name": "Classy Off shoulder mini dress",
+      "price": 150000,
+      "sale_price": null,
+      "stock": 4,
+      "image": "https://cdn.zochil.shop/82b20509-81f2-4d33-a36b-c4666d3f463d.jpg",
+      "images": [
+        "https://cdn.zochil.shop/82b20509-81f2-4d33-a36b-c4666d3f463d.jpg",
+        "https://cdn.zochil.shop/af07aa59-0706-4626-97ac-8d0b7b89a969.jpg",
+        "https://cdn.zochil.shop/d06d4b06-0b73-4d31-a574-9669dec31219.jpg",
+        "https://cdn.zochil.shop/88e77407-279c-4c22-8f3d-2e145273fd10.jpg",
+        "https://cdn.zochil.shop/dca8f91c-af50-4bf1-8e6c-188f6a1bedd1.jpg"
+      ],
+      "short_description": "Classy off shoulder mini dress-ягаан\n\nМатериал:\nСуналттай даавуун материалтай\n\nӨмсгөл:\nБэлхүүс хэсгээрээ бага зэрэг бариу ба А хэлбэрийн хормой нь галбирыг тэнцвэртэй бөгөөд бэлхүүсийг нарийн харагдуулна.\n\nХүргэлтээр авах бол хөхний даруулгын размераа ашиглан size chart-аас тохирох хэмжээгээ сонгоорой.\nХэрэв боломжтой бол дэлгүүр дээр ирж өмсөж үзээд өөртөө тохирох хамгийн зөв хэмжээг сонгохыг зөвлөж байна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 757142,
+      "name": "Shoulder off A line midi dress",
+      "price": 180000,
+      "sale_price": null,
+      "stock": 9,
+      "image": "https://cdn.zochil.shop/ef4a5d88-aa69-4edc-9d52-22994a6e6847.jpg",
+      "images": [
+        "https://cdn.zochil.shop/ef4a5d88-aa69-4edc-9d52-22994a6e6847.jpg",
+        "https://cdn.zochil.shop/8be27cc1-d330-45c0-be74-fc2c6ca651c2.jpg",
+        "https://cdn.zochil.shop/69b63d06-dd4b-4d50-a8ca-40145d6b94df.jpg",
+        "https://cdn.zochil.shop/31adbc97-4d8a-429a-936b-df880cd4cb0c.jpg"
+      ],
+      "short_description": "Shoulder off A line midi dress- хар\n\nМатериал:\nСуналттай даавуун материалтай\n\nӨмсгөл:\nБэлхүүс хэсгээрээ бага зэрэг бариу ба А хэлбэрийн хормой нь галбирыг тэнцвэртэй бөгөөд бэлхүүсийг нарийн харагдуулна.\n\nХүргэлтээр авах бол хөхний даруулгын размераа ашиглан size chart-аас тохирох хэмжээгээ сонгоорой.\nХэрэв боломжтой бол дэлгүүр дээр ирж өмсөж үзээд өөртөө тохирох хамгийн зөв хэмжээг сонгохыг зөвлөж байна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 757141,
+      "name": "Shoulder off A line midi dress",
+      "price": 180000,
+      "sale_price": null,
+      "stock": 7,
+      "image": "https://cdn.zochil.shop/4337896a-4d78-4d17-9a15-4b7796a41392.jpg",
+      "images": [
+        "https://cdn.zochil.shop/4337896a-4d78-4d17-9a15-4b7796a41392.jpg",
+        "https://cdn.zochil.shop/50d3434c-db54-4fb8-a545-26df14b67af1.jpg",
+        "https://cdn.zochil.shop/1dcd1b50-1eee-42b2-9e00-9bdc9ccab46e.jpg",
+        "https://cdn.zochil.shop/c934be52-7a74-43ed-b85a-ea457e34c6b7.jpg",
+        "https://cdn.zochil.shop/cbd3fd2e-00c4-4891-9deb-fbf76fb7a6fe.jpg"
+      ],
+      "short_description": "Shoulder off A line midi dress- цагаан\n\nМатериал:\nСуналттай даавуун материалтай\n\nӨмсгөл:\nБэлхүүс хэсгээрээ бага зэрэг бариу ба А хэлбэрийн хормой нь галбирыг тэнцвэртэй бөгөөд бэлхүүсийг нарийн харагдуулна.\n\nХүргэлтээр авах бол хөхний даруулгын размераа ашиглан size chart-аас тохирох хэмжээгээ сонгоорой.\nХэрэв боломжтой бол дэлгүүр дээр ирж өмсөж үзээд өөртөө тохирох хамгийн зөв хэмжээг сонгохыг зөвлөж байна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 757140,
+      "name": "Shoulder off A line midi dress",
+      "price": 180000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/c030a91c-9f0d-4aaa-8040-ca7e99440c7e.jpg",
+      "images": [
+        "https://cdn.zochil.shop/c030a91c-9f0d-4aaa-8040-ca7e99440c7e.jpg",
+        "https://cdn.zochil.shop/16091932-b699-43aa-a1d1-d6ab31583928.jpg",
+        "https://cdn.zochil.shop/e3824583-67ed-4f74-8fe5-e05c04b85053.jpg",
+        "https://cdn.zochil.shop/247ec897-ef1d-49d5-bef7-3d1f21a06632.jpg"
+      ],
+      "short_description": "Shoulder off A line midi dress- ягаан\n\nМатериал:\nСуналттай даавуун материалтай\n\nӨмсгөл:\nБэлхүүс хэсгээрээ бага зэрэг бариу ба А хэлбэрийн хормой нь галбирыг тэнцвэртэй бөгөөд бэлхүүсийг нарийн харагдуулна.\n\nХүргэлтээр авах бол хөхний даруулгын размераа ашиглан size chart-аас тохирох хэмжээгээ сонгоорой.\nХэрэв боломжтой бол дэлгүүр дээр ирж өмсөж үзээд өөртөө тохирох хамгийн зөв хэмжээг сонгохыг зөвлөж байна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 757139,
+      "name": "Shoulder off A line mini dress",
+      "price": 150000,
+      "sale_price": null,
+      "stock": 1,
+      "image": "https://cdn.zochil.shop/590a6197-4bc0-4a30-a206-cec623e4cf50.jpg",
+      "images": [
+        "https://cdn.zochil.shop/590a6197-4bc0-4a30-a206-cec623e4cf50.jpg",
+        "https://cdn.zochil.shop/e299f774-bb8e-4e3d-b529-74390aaaff5a.jpg",
+        "https://cdn.zochil.shop/d260fcf2-ece5-471d-be72-763f76b5ef7c.jpg",
+        "https://cdn.zochil.shop/3ae9ee50-9003-4c24-b5b8-dc60cba4b98b.jpg"
+      ],
+      "short_description": "Shoulder off A line mini dress- хар\n\nМатериал:\nСуналттай даавуун материалтай\n\nӨмсгөл:\nБэлхүүс хэсгээрээ бага зэрэг бариу ба А хэлбэрийн хормой нь галбирыг тэнцвэртэй бөгөөд бэлхүүсийг нарийн харагдуулна.\n\nХүргэлтээр авах бол хөхний даруулгын размераа ашиглан size chart-аас тохирох хэмжээгээ сонгоорой.\nХэрэв боломжтой бол дэлгүүр дээр ирж өмсөж үзээд өөртөө тохирох хамгийн зөв хэмжээг сонгохыг зөвлөж байна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XS/Зөвхөн урьдчилсан захиалгаар"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 757138,
+      "name": "Shoulder off A line mini dress",
+      "price": 150000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/bcedb1b7-9f7f-4b3a-9380-44f959b7ffda.jpg",
+      "images": [
+        "https://cdn.zochil.shop/bcedb1b7-9f7f-4b3a-9380-44f959b7ffda.jpg",
+        "https://cdn.zochil.shop/796c19ea-caa9-487c-8d2c-b4ffa0790346.jpg",
+        "https://cdn.zochil.shop/7901cd24-2270-4b0a-bc68-8c4607053e9e.jpg",
+        "https://cdn.zochil.shop/ff77a9e6-67fd-4ce0-a02b-b669bc067de0.jpg",
+        "https://cdn.zochil.shop/a8998687-4188-4965-99cb-d13072b7a68b.jpg"
+      ],
+      "short_description": "Shoulder off A line mini dress- цагаан\n\nМатериал:\nСуналттай даавуун материалтай\n\nӨмсгөл:\nБэлхүүс хэсгээрээ бага зэрэг бариу ба А хэлбэрийн хормой нь галбирыг тэнцвэртэй бөгөөд бэлхүүсийг нарийн харагдуулна.\n\nХүргэлтээр авах бол хөхний даруулгын размераа ашиглан size chart-аас тохирох хэмжээгээ сонгоорой.\nХэрэв боломжтой бол дэлгүүр дээр ирж өмсөж үзээд өөртөө тохирох хамгийн зөв хэмжээг сонгохыг зөвлөж байна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XS/Зөвхөн урьдчилсан захиалгаар"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183
+      ],
+      "featured": false
+    },
+    {
+      "id": 757137,
+      "name": "Shoulder off A line mini dress",
+      "price": 150000,
+      "sale_price": null,
+      "stock": 1,
+      "image": "https://cdn.zochil.shop/6e6254ef-c3e7-4d74-b35f-e0130fff5d94.jpg",
+      "images": [
+        "https://cdn.zochil.shop/6e6254ef-c3e7-4d74-b35f-e0130fff5d94.jpg",
+        "https://cdn.zochil.shop/64494171-85f7-478f-9b04-7fd72a880f7b.jpg",
+        "https://cdn.zochil.shop/ae76c521-4c01-4b54-a311-938fcab93a7b.jpg",
+        "https://cdn.zochil.shop/780fbba6-31f9-4852-bbd6-0514bdbba743.jpg"
+      ],
+      "short_description": "Shoulder off A line mini dress - улаан\n\nМатериал:\nСуналттай даавуун материалтай\n\nӨмсгөл:\nБэлхүүс хэсгээрээ бага зэрэг бариу ба А хэлбэрийн хормой нь галбирыг тэнцвэртэй бөгөөд бэлхүүсийг нарийн харагдуулна.\n\nХүргэлтээр авах бол хөхний даруулгын размераа ашиглан size chart-аас тохирох хэмжээгээ сонгоорой.\nХэрэв боломжтой бол дэлгүүр дээр ирж өмсөж үзээд өөртөө тохирох хамгийн зөв хэмжээг сонгохыг зөвлөж байна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183
+      ],
+      "featured": false
+    },
+    {
+      "id": 757124,
+      "name": "Shoulder off A line mini dress",
+      "price": 150000,
+      "sale_price": null,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/a2b0d334-3d56-4f43-8bee-d7a2a8d82479.jpg",
+      "images": [
+        "https://cdn.zochil.shop/a2b0d334-3d56-4f43-8bee-d7a2a8d82479.jpg",
+        "https://cdn.zochil.shop/2e1c37b1-5f40-4315-8169-464386dc4ad2.jpg",
+        "https://cdn.zochil.shop/0536b0a6-7521-48d6-b080-6ecbc9637271.jpg",
+        "https://cdn.zochil.shop/7e9c42e6-1be5-4160-a0e3-604425286856.jpg"
+      ],
+      "short_description": "Shoulder off A line mini dress- ягаан\n\nМатериал:\nСуналттай даавуун материалтай\n\nӨмсгөл:\nБэлхүүс хэсгээрээ бага зэрэг бариу ба А хэлбэрийн хормой нь галбирыг тэнцвэртэй бөгөөд бэлхүүсийг нарийн харагдуулна.\n\nХүргэлтээр авах бол хөхний даруулгын размераа ашиглан size chart-аас тохирох хэмжээгээ сонгоорой.\nХэрэв боломжтой бол дэлгүүр дээр ирж өмсөж үзээд өөртөө тохирох хамгийн зөв хэмжээг сонгохыг зөвлөж байна.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183
+      ],
+      "featured": false
+    },
+    {
+      "id": 757109,
+      "name": "Halterneck maxi dress",
+      "price": 180000,
+      "sale_price": null,
+      "stock": 3,
+      "image": "https://cdn.zochil.shop/5a2c9ab9-4f7c-4457-8da0-380be575ff49.jpg",
+      "images": [
+        "https://cdn.zochil.shop/5a2c9ab9-4f7c-4457-8da0-380be575ff49.jpg",
+        "https://cdn.zochil.shop/55cd792c-5489-43a4-b063-2fcc534426d4.jpg",
+        "https://cdn.zochil.shop/066bb7cd-2d9b-4144-b521-6fe3b9199138.jpg"
+      ],
+      "short_description": "Halterneck maxi dress-хар өнгөтэй\n\n•  Зөөлөн, гулгасан материалтай ба суналт сайтай. Бие дээр тухтай, гоёмсог сууж өгнө.\n•  Биеийн галбирыг тодосгож өгөх ба бэлхүүс хэсгээрээ бага зэрэг бариу өмсгөлтэй.\n\nМодел\n 170:49 S size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS-S",
+            "M-L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183
+      ],
+      "featured": false
+    },
+    {
+      "id": 751249,
+      "name": "Turtleneck long sleeve top",
+      "price": 60000,
+      "sale_price": null,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/4fc0dcf6-fa28-4fd0-b356-bbc509cb5a88.jpg",
+      "images": [
+        "https://cdn.zochil.shop/4fc0dcf6-fa28-4fd0-b356-bbc509cb5a88.jpg",
+        "https://cdn.zochil.shop/52a17b38-5ac3-4340-9984-e4199f86e10c.jpg",
+        "https://cdn.zochil.shop/d95c219e-3960-4495-9653-88da6e841439.jpg"
+      ],
+      "short_description": "Элегант, загварлаг хэрнээ дулаахан загвар. \n\n-Суналттай, зөөлөн материалтай\n-93%-ийн цэвэр даавуу\n\nМодель \n170:49 s size өмссөн\n155:72 l size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        233573
+      ],
+      "featured": false
+    },
+    {
+      "id": 726193,
+      "name": "Thick long skirt",
+      "price": 85000,
+      "sale_price": null,
+      "stock": 8,
+      "image": "https://cdn.zochil.shop/4cad9533-49da-4123-87a0-35235fd5724d.jpg",
+      "images": [
+        "https://cdn.zochil.shop/4cad9533-49da-4123-87a0-35235fd5724d.jpg",
+        "https://cdn.zochil.shop/37a47d74-febb-4478-bd39-4dd7ffa0535d.jpg",
+        "https://cdn.zochil.shop/e53c107b-d4e3-4155-83c8-a4f5357e62e0.jpg"
+      ],
+      "short_description": "Энгийн атлаа тансаг мэдрэмжийг өгөх урт шулуун юбка. \n\nЗузаан, чанартай материал нь хэлбэрээ алдахгүй бөгөөд сэрүүхэн улиралд өмсөхөд тохиромжтой. \n\nЦэвэрхэн, минимал загвар нь өдөр тутмын болон албан ёсны хувцаслалттай гоё зохицно.",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
+      "category_ids": [
+        94733
+      ],
+      "featured": false
+    },
+    {
+      "id": 682846,
+      "name": "Red short",
+      "price": 55000,
+      "sale_price": null,
+      "stock": 2,
+      "image": "https://cdn.zochil.shop/e43ee16d-7765-4cd0-bec4-4d4e635eefbf.jpg",
+      "images": [
+        "https://cdn.zochil.shop/e43ee16d-7765-4cd0-bec4-4d4e635eefbf.jpg",
+        "https://cdn.zochil.shop/9384ff0b-867b-46e5-8afd-8853f6222753.jpg"
+      ],
+      "short_description": "Short - oversized\n\n85%-ийн цэвэр даавуу, зуны улиралд таарсан зөөлөн, хөнгөн материалтай. \n\nМодель 176:52\nM size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        234512
+      ],
+      "featured": false
+    },
+    {
+      "id": 677480,
+      "name": "Midi sleeve polo shirt",
+      "price": 75000,
+      "sale_price": 52500,
+      "stock": 18,
+      "image": "https://cdn.zochil.shop/23452076-b5a9-4de6-8e69-51e05b13f691.jpg",
+      "images": [
+        "https://cdn.zochil.shop/23452076-b5a9-4de6-8e69-51e05b13f691.jpg",
+        "https://cdn.zochil.shop/9771052b-e3aa-4b93-b8b5-a0a13db0c7fc.jpg"
+      ],
+      "short_description": "Midi sleeve polo shirt - oversized\n\n85%-ийн цэвэр даавуу, зуны улиралд таарсан зөөлөн, хөнгөн материалтай. \n\nМодель 176:52\nM size өмссөн",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        207378,
+        331014
+      ],
+      "featured": false
+    },
+    {
+      "id": 675347,
+      "name": "𝘓𝘈 𝘉𝘌𝘓𝘓𝘌 𝘋𝘙𝘌𝘚𝘚",
+      "price": 99000,
+      "sale_price": null,
+      "stock": 9,
+      "image": "https://cdn.zochil.shop/a33c7435-2a5b-4841-9507-2a1ccb82b6b4.jpg",
+      "images": [
+        "https://cdn.zochil.shop/a33c7435-2a5b-4841-9507-2a1ccb82b6b4.jpg",
+        "https://cdn.zochil.shop/9c650f96-e561-4d15-ab4e-e8e8b8d268fe.jpg",
+        "https://cdn.zochil.shop/11e53c77-45e3-4ed8-a256-0705eb075f5d.jpg"
+      ],
+      "short_description": "𝘓𝘈 𝘉𝘌𝘓𝘓𝘌 𝘋𝘙𝘌𝘚𝘚🤍\n\n- Маш хөнгөн зөөлөн материалтай \n- Биед тухтай өмсөгдөхөөр хийгдсэн \n- Модел 163:51",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            " XS-S",
+            "M-L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183
+      ],
+      "featured": false
+    },
+    {
+      "id": 675186,
+      "name": "𝘓𝘈 𝘉𝘌𝘓𝘓𝘌 𝘋𝘙𝘌𝘚𝘚",
+      "price": 99000,
+      "sale_price": null,
+      "stock": 7,
+      "image": "https://cdn.zochil.shop/6e04b192-bce8-4ae0-b02b-de08ed3ced2a.jpg",
+      "images": [
+        "https://cdn.zochil.shop/6e04b192-bce8-4ae0-b02b-de08ed3ced2a.jpg",
+        "https://cdn.zochil.shop/e6c1f31a-391a-48f3-a20a-12923ae41435.jpg"
+      ],
+      "short_description": "𝘓𝘈 𝘉𝘌𝘓𝘓𝘌 𝘋𝘙𝘌𝘚𝘚🤍\n\n- Маш хөнгөн зөөлөн материалтай \n- Биед тухтай өмсөгдөхөөр хийгдсэн \n- Модел 163:49",
+      "options": [
+        {
+          "title": "Size",
+          "values": [
+            "XS-S",
+            "M-L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183
+      ],
+      "featured": false
+    },
+    {
+      "id": 657937,
+      "name": "Mesh top /blue/",
+      "price": 50000,
+      "sale_price": null,
+      "stock": 0,
+      "image": "https://cdn.zochil.shop/fee445d4-038a-491c-8ce2-8b49124a1c8f.jpg",
+      "images": [
+        "https://cdn.zochil.shop/fee445d4-038a-491c-8ce2-8b49124a1c8f.jpg",
+        "https://cdn.zochil.shop/52016224-3d01-4d7b-ac16-43038f2baba3.jpg",
+        "https://cdn.zochil.shop/3e0eab0a-95ee-4977-bffa-5f7a60b70fc2.jpg"
+      ],
+      "short_description": "- Суналттай материалтай\n- XS–S болон M–L гэсэн хоёр хэмжээний сонголттой\n- Нарийн хээ, зөөлөн торон материалын төгс хослол таныг эмэгтэйлэг, дэгжин харагдуулна.\nМодель 173:55, xs-s size өмссөн",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "XS-S",
+            "M-L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3185
+      ],
+      "featured": false
+    },
+    {
+      "id": 571815,
+      "name": "Halter neck midi dress",
+      "price": 90000,
+      "sale_price": 45000,
+      "stock": 5,
+      "image": "https://cdn.zochil.shop/98b138ac-b46b-415f-8c80-b28b0779b5b0.jpg",
+      "images": [
+        "https://cdn.zochil.shop/98b138ac-b46b-415f-8c80-b28b0779b5b0.jpg",
+        "https://cdn.zochil.shop/e278058b-ac78-4e68-994c-68979294918c.jpg",
+        "https://cdn.zochil.shop/30ed1d4b-f8be-4e3e-b44d-86b8b3f91970.jpg",
+        "https://cdn.zochil.shop/1eebaa1b-3f88-4547-bcfe-44d7d4305723.jpg"
+      ],
+      "short_description": "Энгийн бас загварлаг мөн минимал загварын Halter neck dress гарлаа. Суналт сайн, биеийг маш сайн барьж өгөх, шинэ жилээс гадна дулааны улиралд өдөр тутамдаа өмсөх боломжтой даашинз. \n\nХар, хөх, улаан гээд 3 өнгөөр, mini, midi, maxi гээд 3 урттай байгаа. \n\nS size модель 173:55, L size модель 154:70 харьцаатай.",
+      "options": [
+        {
+          "title": "size",
+          "values": [
+            "S",
+            "M",
+            "L"
+          ]
+        }
+      ],
+      "category_ids": [
+        3183,
+        331014,
+        355445
+      ],
+      "featured": false
+    },
+    {
+      "id": 46066,
+      "name": "Gift Box",
+      "price": 10000,
+      "sale_price": null,
+      "stock": 27,
+      "image": "https://cdn.zochil.shop/7ae8811b-2c37-488c-9ba4-918789384d7e.jpg",
+      "images": [
+        "https://cdn.zochil.shop/7ae8811b-2c37-488c-9ba4-918789384d7e.jpg",
+        "https://cdn.zochil.shop/3073fd81-bf9e-4154-8338-897efdd9c7b1.jpg",
+        "https://cdn.zochil.shop/a53aefcd-7f49-45ce-bac6-181069482a6e.jpg",
+        "https://cdn.zochil.shop/7f100943-05ab-4be0-a071-6ef58e4f0648.jpg"
+      ],
+      "short_description": "Цаасан хайрцаг\n\n- 360х280мм харьцаатай\n- Амыг нь наачихдаг тул бэлэг авах хүн лацыг нь тайлах байдлаар онгойлгоно.\n- Just for you гэсэн туузан чимэглэлтэй.",
+      "options": [],
+      "category_ids": [
+        12879
+      ],
+      "featured": false
+    },
+    {
+      "id": 10988,
+      "name": "GIFT CARD",
+      "price": 150000,
+      "sale_price": null,
+      "stock": 10,
+      "image": "https://cdn.zochil.shop/bcf9c656-d3b5-40e5-a06b-4f9467bb91a1.jpg",
+      "images": [
+        "https://cdn.zochil.shop/bcf9c656-d3b5-40e5-a06b-4f9467bb91a1.jpg",
+        "https://cdn.zochil.shop/836e6cb5-f0d9-4979-b581-cd0ec4e80499.jpg"
+      ],
+      "short_description": "",
+      "options": [],
+      "category_ids": [
+        3187
+      ],
+      "featured": false
+    },
+    {
+      "id": 10987,
+      "name": "GIFT CARD",
+      "price": 100000,
+      "sale_price": null,
+      "stock": 8,
+      "image": "https://cdn.zochil.shop/c701fc21-bbf2-4411-a4a2-ca5e5518dbc5.jpg",
+      "images": [
+        "https://cdn.zochil.shop/c701fc21-bbf2-4411-a4a2-ca5e5518dbc5.jpg"
+      ],
+      "short_description": "",
+      "options": [],
+      "category_ids": [
+        3187
+      ],
+      "featured": false
+    },
+    {
+      "id": 10986,
+      "name": "GIFT CARD",
+      "price": 200000,
+      "sale_price": null,
+      "stock": 8,
+      "image": "https://cdn.zochil.shop/dae1b220-399d-4214-9a5b-95b066dced45.jpg",
+      "images": [
+        "https://cdn.zochil.shop/dae1b220-399d-4214-9a5b-95b066dced45.jpg"
+      ],
+      "short_description": "",
+      "options": [
+        {
+          "title": "",
+          "values": [
+            "хар"
+          ]
+        }
+      ],
+      "category_ids": [
+        3187
+      ],
+      "featured": false
+    }
+  ],
+  "total": 160
+}
