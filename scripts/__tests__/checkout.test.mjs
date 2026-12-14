@@ -12,13 +12,16 @@ for (const width of [390, 1440]) {
     t.after(() => browser.close());
     const page = await browser.newPage({
       viewport: { width, height: 900 },
-      reducedMotion: 'reduce',
+      reducedMotion: width === 390 ? 'reduce' : 'no-preference',
     });
     page.setDefaultTimeout(5000);
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.route('**/*', route => {
       const url = route.request().url();
+      if (url.startsWith('https://cdn.zochil.shop/')) {
+        return route.fulfill({ path: fileURLToPath(new URL('images/winter.webp', files)) });
+      }
       if (!url.startsWith(base)) return route.abort();
       const path = fileURLToPath(new URL(url.slice(base.length) || 'index.html', files));
       return route.fulfill({ path });
@@ -27,10 +30,21 @@ for (const width of [390, 1440]) {
     await page.waitForSelector('#featuredGrid .product-card');
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
     assert.equal(await page.locator('#cartCount').isVisible(), false);
+    const motion = await page.locator('.hero-media').evaluate(el => getComputedStyle(el).animationName);
+    assert.equal(motion, width === 390 ? 'none' : 'heroZoom');
+    const first = await page.locator('#productGrid .product-card').first().elementHandle();
+    await page.click('#loadMore');
+    assert.equal(await first.evaluate(el => el.isConnected), true);
+    assert.equal(await page.locator('#productGrid .product-card').count(), 24);
     await page.fill('#searchInput', 'unmatched-0000');
     assert.equal(await page.isVisible('#emptyState'), true);
     await page.fill('#searchInput', 'Oversized Plaid');
     await page.locator('#productGrid .product-card').first().click();
+    const thumb = page.locator('#modalThumbs img').nth(1);
+    const nextImage = await thumb.getAttribute('src');
+    await thumb.click();
+    await page.waitForFunction(src => document.querySelector('#modalMainImg').src === src, nextImage);
+    await page.waitForSelector('.gallery-outgoing', { state: 'detached' });
     await page.click('[data-value="M"]');
     await page.click('#addToCartBtn');
     await page.click('#cartItems [data-act="inc"]');

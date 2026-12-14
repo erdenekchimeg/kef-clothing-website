@@ -194,8 +194,7 @@ function renderCart() {
 
 /* ---------------- Drawers / modals ---------------- */
 function openLayer(overlay, panel) {
-  overlay.hidden = false;
-  requestAnimationFrame(() => overlay.classList.add('open'));
+  overlay.classList.add('open');
   panel.classList.add('open');
   panel.scrollTop = 0;
   panel.setAttribute('aria-hidden', 'false');
@@ -207,9 +206,6 @@ function closeLayer(overlay, panel) {
   panel.classList.remove('open');
   panel.setAttribute('aria-hidden', 'true');
   document.body.classList.remove('no-scroll');
-  window.setTimeout(() => {
-    if (!panel.classList.contains('open')) overlay.hidden = true;
-  }, 300);
 }
 
 function bindLayer(overlayId, panelId, closeId) {
@@ -218,7 +214,12 @@ function bindLayer(overlayId, panelId, closeId) {
   const close = $(closeId);
   const closeFn = () => {
     closeLayer(overlay, panel);
-    if (panelId === '#checkoutModal') $('#checkoutBody').replaceChildren();
+    if (panelId === '#checkoutModal') {
+      const transitions = panel.getAnimations().map(animation => animation.finished);
+      Promise.allSettled(transitions).then(() => {
+        if (!panel.classList.contains('open')) $('#checkoutBody').replaceChildren();
+      });
+    }
   };
   overlay.addEventListener('click', closeFn);
   close.addEventListener('click', closeFn);
@@ -229,6 +230,25 @@ function bindLayer(overlayId, panelId, closeId) {
 }
 
 /* ---------------- Product card ---------------- */
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const revealObserver = 'IntersectionObserver' in window
+  ? new IntersectionObserver((entries, observer) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.replace('reveal-pending', 'reveal');
+        observer.unobserve(entry.target);
+      }
+    }, { rootMargin: '0px 0px 40px' })
+  : null;
+
+function revealOnScroll(elements) {
+  if (reducedMotion.matches || !revealObserver) return;
+  elements.forEach(element => {
+    element.classList.add('reveal-pending');
+    revealObserver.observe(element);
+  });
+}
+
 function cardMarkup(product) {
   const hasSale = product.sale_price && product.sale_price < product.price;
   const thumbnail = (url) => url.replace(/(?<!_t500)\.jpg$/i, '_t500.jpg');
@@ -310,15 +330,21 @@ function filteredProducts() {
   return list;
 }
 
-function renderGrid() {
+function renderGrid(append = false) {
   const list = filteredProducts();
   const grid = $('#productGrid');
   const empty = $('#emptyState');
   const loadMore = $('#loadMore');
   const resultCount = $('#resultCount');
 
-  const visible = list.slice(0, state.shown);
-  grid.innerHTML = visible.map(cardMarkup).join('');
+  if (!append) {
+    for (const card of grid.children) revealObserver?.unobserve(card);
+    grid.replaceChildren();
+  }
+  const start = grid.childElementCount;
+  const visible = list.slice(start, state.shown);
+  grid.insertAdjacentHTML('beforeend', visible.map(cardMarkup).join(''));
+  if (!state.query) revealOnScroll(Array.from(grid.children).slice(start));
   empty.hidden = list.length !== 0;
   resultCount.textContent = `${list.length} бүтээгдэхүүн`;
   loadMore.hidden = false;
@@ -338,7 +364,7 @@ function openProduct(product) {
         ${images
           .map(
             (src, i) =>
-              `<img src="${esc(src)}" alt="" data-src="${esc(src)}" class="${i === 0 ? 'active' : ''}" />`
+              `<img src="${esc(src)}" alt="" class="${i === 0 ? 'active' : ''}" />`
           )
           .join('')}
       </div>
@@ -385,10 +411,29 @@ function openProduct(product) {
 
   // Gallery
   const mainImg = $('#modalMainImg');
-  $$('#modalThumbs img').forEach((thumb) => {
-    thumb.addEventListener('click', () => {
-      mainImg.src = thumb.dataset.src;
-      $$('#modalThumbs img').forEach((t) => t.classList.toggle('active', t === thumb));
+  const thumbs = $$('#modalThumbs img');
+  thumbs.forEach((thumb) => {
+    thumb.addEventListener('click', async () => {
+      thumbs.forEach(t => t.classList.toggle('active', t === thumb));
+      try {
+        await thumb.decode();
+      } catch {
+        toast('Зураг ачаалж чадсангүй.');
+        return;
+      }
+      if (!thumb.isConnected || !thumb.classList.contains('active') || mainImg.src === thumb.src) return;
+      if (!reducedMotion.matches) {
+        const previous = mainImg.cloneNode();
+        previous.removeAttribute('id');
+        previous.alt = '';
+        previous.classList.add('gallery-outgoing');
+        mainImg.after(previous);
+        const fade = previous.animate([{ opacity: 1 }, { opacity: 0 }], {
+          duration: 450, easing: 'ease-in-out',
+        });
+        fade.finished.then(() => previous.remove(), () => previous.remove());
+      }
+      mainImg.src = thumb.src;
     });
   });
 
@@ -677,7 +722,7 @@ function bindCatalog() {
 
   $('#loadMore').addEventListener('click', () => {
     state.shown += 12;
-    renderGrid();
+    renderGrid(true);
   });
 
   document.addEventListener('click', (event) => {
@@ -715,6 +760,7 @@ async function init() {
   bindCatalog();
   renderShopMeta();
   renderFeatured();
+  revealOnScroll($$('#featuredGrid .product-card, .section-head, .about-grid, .info-card, .contact-inner'));
   renderCategories();
   renderGrid();
   renderCart();
